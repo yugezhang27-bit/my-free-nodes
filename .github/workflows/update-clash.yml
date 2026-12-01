@@ -1,0 +1,73 @@
+name: Update Clash subscription
+
+on:
+  schedule:
+    - cron: '17 */6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: clash-subscription
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Check out this repository
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Fetch and validate the latest upstream Clash YAML
+        run: |
+          git clone --quiet --filter=blob:none --single-branch --branch main --no-checkout \
+            https://github.com/ZYFXS/ZYFXS001.git "$RUNNER_TEMP/clash-upstream"
+          python3 -m venv "$RUNNER_TEMP/clash-venv"
+          "$RUNNER_TEMP/clash-venv/bin/pip" -q install PyYAML==6.0.2
+          "$RUNNER_TEMP/clash-venv/bin/python" - <<'PY'
+          import os
+          import re
+          import subprocess
+          from pathlib import Path
+
+          import yaml
+
+          upstream = Path(os.environ["RUNNER_TEMP"]) / "clash-upstream"
+
+          def git(*args):
+              return subprocess.check_output(["git", "-C", str(upstream), *args])
+
+          pattern = re.compile(r"(?:\d+C-+youtube@ZYFXS|youtube@ZYFXS-+\d+C)", re.I)
+          files = [
+              path for path in git("ls-tree", "--name-only", "-z", "HEAD").decode().split("\0")
+              if pattern.fullmatch(path)
+          ]
+          if not files:
+              raise SystemExit("No upstream Clash C file found")
+
+          changes = git("log", "--first-parent", "--diff-merges=first-parent", "--format=", "--name-only", "HEAD", "--", *files)
+          latest = next((name for name in changes.decode().splitlines() if name in files), None)
+          if latest is None:
+              raise SystemExit("Could not determine the latest upstream Clash file")
+
+          data = git("show", "HEAD:" + latest)
+          config = yaml.safe_load(data)
+          if not isinstance(config, dict) or not all(
+              isinstance(config.get(key), list) and config[key]
+              for key in ("proxies", "proxy-groups", "rules")
+          ):
+              raise SystemExit(f"{latest} is missing the required Clash configuration")
+          Path("clash.yaml").write_bytes(data)
+          print(f"Validated {latest} with {len(config['proxies'])} proxies")
+          PY
+      - name: Publish only when the subscription changes
+        run: |
+          git add -- clash.yaml
+          if git diff --cached --quiet -- clash.yaml; then
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update Clash subscription from ZYFXS/ZYFXS001"
+          git push
