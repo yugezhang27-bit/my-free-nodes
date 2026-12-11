@@ -40,377 +40,26 @@ dns:
 proxies:
   - type: vless
     name: 🇭🇰_香港_youtube@资源分享师_01
-    server: 58.152.106.90
+    server: 219.76.13.166
     port: 443
-    uuid: 8d351be1-e2af-4d0d-84d2-0238b5c3382b
-    flow: xtls-rprx-vision
+    uuid: 4859c235-2530-4062-9a0b-ea859cbbf861
     udp: true
     tls: true
-    servername: itunes.apple.com
-    sni: itunes.apple.com
-    skip-cert-verify: false
-    client-fingerprint: chrome
-    reality-opts:
-      public-key: qUAXFPcNIGLf1g-FVxQkYlMlTQGDK3Cs6YMnx5qeJwo
-      short-id: 83f20655176ea489
-  - type: vless
-    name: 🇭🇰_香港_youtube@资源分享师_05
-    server: 58.152.106.90
-    port: 2096
-    uuid: 8d351be1-e2af-4d0d-84d2-0238b5c3382b
-    flow: xtls-rprx-vision
-    udp: true
-    tls: true
-    servername: itunes.apple.com
-    sni: itunes.apple.com
-    skip-cert-verify: false
-    client-fingerprint: chrome
-    reality-opts:
-      public-key: qUAXFPcNIGLf1g-FVxQkYlMlTQGDK3Cs6YMnx5qeJwo
-      short-id: 83f20655176ea489
-  - type: hysteria2
-    name: 🇹🇼_台湾_youtube@资源分享师_06
-    server: 114.26.110.193
-    port: 26051
-    password: 8d351be1-e2af-4d0d-84d2-0238b5c3382b
-    udp: true
-    servername: tw5.mtf.llc
-    sni: tw5.mtf.llc
-    skip-cert-verify: false
-  - type: hysteria2
-    name: 🇹🇼_台湾_youtube@资源分享师_07
-    server: 114.26.106.125
-    port: 23956
-    password: 8d351be1-e2af-4d0d-84d2-0238b5c3382b
-    udp: true
-    servername: tw4.mtf.llc
-    sni: tw4.mtf.llc
-    skip-cert-verify: false
-  - type: vless
-    name: 🇹🇼_台湾_youtube@资源分享师_09
-    server: 114.26.106.125
-    port: 443
-    uuid: 8d351be1-e2af-4d0d-84d2-0238b5c3382b
-    flow: xtls-rprx-vision
-    udp: true
-    tls: true
-    servername: www.cht.com.tw
-    sni: www.cht.com.tw
-    skip-cert-verify: false
-    client-fingerprint: chrome
-    reality-opts:
-      public-key: bpJtQPN7e5Umx2n5syvDiZNsS6ZFP51fI-jYV60OnWU
-      short-id: 77a925f36d18c642
-  - type: hysteria2
-    name: 🇹🇼_台湾_youtube@资源分享师_10
-    server: 114.26.106.125
-    port: 28204
-    password: 8d351be1-e2af-4d0d-84d2-0238b5c3382b
-    udp: true
-    servername: tw4.mtf.llc
-    sni: tw4.mtf.llc
-    skip-cert-verify: false
-  - type: hysteria2
-    name: 🇭🇰_香港_youtube@资源分享师_11
-    server: 58.152.106.90
-    port: 21688
-    password: 8d351be1-e2af-4d0d-84d2-0238b5c3382b
-    udp: true
-    servername: hk5.mtf.llc
-    sni: hk5.mtf.llc
-    skip-cert-verify: false
-  - type: vless
-    name: 🇰🇷_韩国_youtube@资源分享师_16
-    server: 43.155.208.90
-    port: 443
-    uuid: 21096a6d-88df-49c7-8882-d09e73b4da95
-    flow: xtls-rprx-vision
-    udp: true
-    tls: true
-    servername: w.fugui.us
-    sni: w.fugui.us
-    skip-cert-verify: false
-    client-fingerprint: chrome
-    reality-opts:
-      public-key: J2yp_4F_8h4hHTntLf3URZRrdScOhOPOt1ct9LZJ5n4
-      short-id: 9cab9354c40d5f68
-  - type: vless
-    name: 🇯🇵_日本_youtube@资源分享师_18
-    server: 82.22.26.11
-    port: 25680
-    uuid: 999bcd00-5a3f-4f07-959a-498af9687c91
-    flow: xtls-rprx-vision
-    udp: true
-    tls: true
-    servername: apple.com
-    sni: apple.com
-    skip-cert-verify: false
-    client-fingerprint: chrome
-    reality-opts:
-      public-key: hARhHGV09mnEUWA1a7pG6_K4lztUhKCK3iGeboGGP2g
-      short-id: 7ce8c8e1
-  - type: vless
-    name: 🇹🇼_台湾_youtube@资源分享师_19
-    server: 114.26.110.193
-    port: 443
-    uuid: 8d351be1-e2af-4d0d-84d2-0238b5c3382b
-    flow: xtls-rprx-vision
-    udp: true
-    tls: true
-    servername: www.cht.com.tw
-    sni: www.cht.com.tw
-    skip-cert-verify: false
-    client-fingerprint: chrome
-    reality-opts:
-      public-key: VrDJEJws26EQPj36JuXY7qUb_Tgieu60dD6-gT3oo00
-      short-id: df8a43fedf92e30a
-  - type: vless
-    name: 🇩🇪_德国_youtube@资源分享师_20
-    server: 168.119.97.118
-    port: 443
-    uuid: eb5391dc-2b87-4141-9f8a-ce6956d8f979
-    udp: true
-    tls: true
-    servername: images.apple.com
-    sni: images.apple.com
-    skip-cert-verify: false
-    client-fingerprint: chrome
-    reality-opts:
-      public-key: PCJTnX1bXxTj1kovn7SkKDWblbYkT4NAxhbHn_0Xw3E
-      short-id: ef94fb929a
-  - type: hysteria2
-    name: 🇺🇸_美国_youtube@资源分享师_21
-    server: 173.249.207.119
-    port: 443
-    password: eed27b90bb03e8109a86930a70a718b9d4c04cabcc0bf1a4
-    udp: true
-    servername: cfg.summerleaf.me
-    sni: cfg.summerleaf.me
-    skip-cert-verify: false
-  - type: ss
-    name: 🇫🇷_法国_youtube@资源分享师_22
-    server: 13.36.234.143
-    port: 443
-    password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
-    cipher: 2022-blake3-chacha20-poly1305
-    udp: true
-    tls: false
-    skip-cert-verify: false
-  - type: vless
-    name: 🇩🇪_德国_youtube@资源分享师_23
-    server: swe4.mlbaz.ir
-    port: 8880
-    uuid: a0299431-182f-40e1-b25e-73be4ecdb233
-    udp: true
-    tls: false
-    skip-cert-verify: false
-  - type: vless
-    name: 🇩🇪_德国_youtube@资源分享师_24
-    server: 195.62.48.51
-    port: 443
-    uuid: f0c92f6b-7531-4d30-9af5-a663a4936ee9
-    udp: true
-    tls: true
-    servername: dl-cdn.alpinelinux.org
-    sni: dl-cdn.alpinelinux.org
-    skip-cert-verify: false
-    reality-opts:
-      public-key: wfp4jyEksrozyS739zqIsNXySoqeEVtaQlVmeNeLp28
-  - type: vless
-    name: 🇩🇪_德国_youtube@资源分享师_25
-    server: goodpanelfast.subpannelfast.site
-    port: 2053
-    uuid: ad4f0622-1bfb-475a-8191-38c0fbe67e07
-    udp: true
-    tls: true
-    servername: goodpanelfast.subpannelfast.site
-    sni: goodpanelfast.subpannelfast.site
+    servername: 1.proxy2.us.ci.
+    sni: 1.proxy2.us.ci.
     skip-cert-verify: false
     alpn:
-      - h2
-      - http/1.1
-    client-fingerprint: chrome
-  - type: vless
-    name: 🇺🇸_美国_youtube@资源分享师_26
-    server: 144.31.174.8
-    port: 2083
-    uuid: b1704bbb-554d-49bc-94c0-79dc786cd817
-    udp: true
-    tls: true
-    servername: onecloudstream.com
-    sni: onecloudstream.com
-    skip-cert-verify: false
-    alpn:
-      - http/1.1
-    client-fingerprint: firefox
-    network: ws
-    ws-opts:
-      path: /vless-ws
-  - type: vless
-    name: 🇺🇸_美国_youtube@资源分享师_27
-    server: 72.56.53.26
-    port: 443
-    uuid: 1b7f90cf-1fb9-4457-892a-a4c4eef01a9b
-    flow: xtls-rprx-vision
-    udp: true
-    tls: true
-    servername: status74.killershop.shop
-    sni: status74.killershop.shop
-    skip-cert-verify: false
-    client-fingerprint: firefox
-    reality-opts:
-      public-key: JC22U77q6jkMdLSaJHu21s8dhQ-eVqhEYU2zVWmUgR8
-      short-id: 1b2a3f
-  - type: vless
-    name: 🇮🇶_伊拉克_youtube@资源分享师_28
-    server: 193.56.135.132
-    port: 443
-    uuid: f30b0636-e83b-490a-a8cb-00dd40e96395
-    flow: xtls-rprx-vision
-    udp: true
-    tls: true
-    servername: tn.orbivault.ru
-    sni: tn.orbivault.ru
-    skip-cert-verify: false
-    client-fingerprint: firefox
-    reality-opts:
-      public-key: w1mmQKbOEwNNrUA4kNQz3HuHmM_7i_E2viiqPg-Plho
-      short-id: 19fca52f
-  - type: vless
-    name: 🇩🇪_德国_youtube@资源分享师_29
-    server: goodpanelfast.subpannelfast.site
-    port: 8443
-    uuid: ad4f0622-1bfb-475a-8191-38c0fbe67e07
-    udp: true
-    tls: true
-    servername: goodpanelfast.subpannelfast.site
-    sni: goodpanelfast.subpannelfast.site
-    skip-cert-verify: false
-    alpn:
-      - h2
-      - http/1.1
       - h3
-    client-fingerprint: chrome
-    network: grpc
-    grpc-opts:
-      grpc-service-name: grpc
-  - type: vless
-    name: 🇩🇪_德国_youtube@资源分享师_30
-    server: goodpanelfast.subpannelfast.site
-    port: 9443
-    uuid: ad4f0622-1bfb-475a-8191-38c0fbe67e07
-    udp: true
-    tls: true
-    servername: cloudflare.com
-    sni: cloudflare.com
-    skip-cert-verify: false
-    client-fingerprint: chrome
-    reality-opts:
-      public-key: Gv_Bf4j73IPOcshi7XaL87kqRCUcZACtxsuNTMSxlw0
-      short-id: bfbda1a6f3c104
-  - type: ss
-    name: 🇬🇧_英国_youtube@资源分享师_31
-    server: 13.135.169.13
-    port: 443
-    password: Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
-    cipher: 2022-blake3-chacha20-poly1305
-    udp: true
-    tls: false
-    skip-cert-verify: false
-  - type: vless
-    name: 🇸🇬_新加坡_youtube@资源分享师_32
-    server: 66.90.116.135
-    port: 443
-    uuid: 6b9aec02-7ea9-4760-bbfa-738341571e01
-    flow: xtls-rprx-vision
-    udp: true
-    tls: true
-    servername: www.apple.com
-    sni: www.apple.com
-    skip-cert-verify: false
-    client-fingerprint: safari
-    reality-opts:
-      public-key: lRT7oW-CFYOSZ6xr-e3vF4eMb1ieDO05vTpO0CA18wI
-      short-id: 3694f3a8e358a29d
-  - type: vless
-    name: 🇩🇪_德国_youtube@资源分享师_33
-    server: 130.78.23.12
-    port: 443
-    uuid: 2b884bbc-5674-4360-a782-62189b5ec314
-    flow: xtls-rprx-vision
-    udp: true
-    tls: true
-    servername: de3.global-cdn.org
-    sni: de3.global-cdn.org
-    skip-cert-verify: false
-    client-fingerprint: firefox
-    reality-opts:
-      public-key: bg_o5_i-5MSy-t3CB3iyqIeI8Uqyy_wTP2kheJCXngg
-      short-id: f7d0420b8ab26060
-  - type: vless
-    name: 🇵🇱_波兰_youtube@资源分享师_35
-    server: 199.19.77.29
-    port: 443
-    uuid: 0c68b325-5c39-4b0d-b528-cdab82fc767e
-    flow: xtls-rprx-vision
-    udp: true
-    tls: true
-    servername: 6afe6ft.ee1.hopnode.icu
-    sni: 6afe6ft.ee1.hopnode.icu
-    skip-cert-verify: false
-    client-fingerprint: firefox
-    reality-opts:
-      public-key: 8qiB_dtt6ydzp1NL6gz5lv5fhqD3ETXara54NDCUsTU
-      short-id: 83ccdf1a74af46f1
-  - type: vless
-    name: youtube@资源分享师_36
-    server: t2.w-8.de5.net
-    port: 443
-    uuid: 978a52ab-646a-4460-a5a4-8a57e0c2085b
-    udp: true
-    tls: true
-    servername: t2.w-8.de5.net
-    sni: t2.w-8.de5.net
-    skip-cert-verify: false
-    alpn:
+      - h2
       - http/1.1
-    client-fingerprint: chrome
+    client-fingerprint: ios
     network: ws
     ws-opts:
-      path: /cAZEFdwMKxCQ5Ururch94
+      path: /?ed=2560
       headers:
-        Host: t2.w-8.de5.net
-      v2ray-http-upgrade: true
+        Host: 1.proxy2.us.ci.
   - type: vless
-    name: youtube@资源分享师_37
-    server: d5.j-9.de5.net
-    port: 443
-    uuid: 978a52ab-646a-4460-a5a4-8a57e0c2085b
-    udp: true
-    tls: true
-    servername: d5.j-9.de5.net
-    sni: d5.j-9.de5.net
-    skip-cert-verify: false
-    alpn:
-      - http/1.1
-    client-fingerprint: chrome
-    network: ws
-    ws-opts:
-      path: /aIgcduFNcOhAuOC70
-      headers:
-        Host: d5.j-9.de5.net
-      v2ray-http-upgrade: true
-  - type: hysteria2
-    name: 🇸🇪_瑞典_youtube@资源分享师_38
-    server: cdn.zestycider.com
-    port: 443
-    password: a1de2400-8b7f-4ecd-b737-ef58c81fe1b1
-    udp: true
-    servername: zestycider.com
-    sni: zestycider.com
-    skip-cert-verify: false
-  - type: vless
-    name: 🇦🇱_阿尔巴尼亚_youtube@资源分享师_39
+    name: 🇦🇱_阿尔巴尼亚_youtube@资源分享师_02
     server: 144.31.129.48
     port: 443
     uuid: 991a2857-4944-42d7-b5da-cd62e102efee
@@ -425,7 +74,111 @@ proxies:
       public-key: Eu9Z6KZECXrwDMXBiNritZRaAR-O62AyOEh5_w-8xHE
       short-id: e5853a24e1dcb789
   - type: vless
-    name: 🇩🇪_德国_youtube@资源分享师_41
+    name: 🇸🇬_新加坡_youtube@资源分享师_03
+    server: 139.180.152.37
+    port: 443
+    uuid: 4859c235-2530-4062-9a0b-ea859cbbf861
+    udp: true
+    tls: true
+    servername: 1.proxy2.us.ci.
+    sni: 1.proxy2.us.ci.
+    skip-cert-verify: false
+    alpn:
+      - h3
+      - h2
+      - http/1.1
+    client-fingerprint: ios
+    network: ws
+    ws-opts:
+      path: /?ed=2560
+      headers:
+        Host: 1.proxy2.us.ci.
+  - type: vless
+    name: 🇩🇪_德国_youtube@资源分享师_09
+    server: 144.31.164.131
+    port: 443
+    uuid: 8cc52ca2-e621-4db2-b55e-25191e0b9814
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: ger.soulboy.ru
+    sni: ger.soulboy.ru
+    skip-cert-verify: false
+    client-fingerprint: qq
+    reality-opts:
+      public-key: UPvmStz6WaDabe4y2m6tSJqhLcpYGebrAvo7UWCvnTI
+      short-id: 6ba7b810
+  - type: vless
+    name: 🇩🇪_德国_youtube@资源分享师_10
+    server: 192.121.23.85
+    port: 8443
+    uuid: 4859c235-2530-4062-9a0b-ea859cbbf861
+    udp: true
+    tls: true
+    servername: 1.proxy2.us.ci.
+    sni: 1.proxy2.us.ci.
+    skip-cert-verify: false
+    alpn:
+      - h3
+      - h2
+      - http/1.1
+    client-fingerprint: ios
+    network: ws
+    ws-opts:
+      path: /?ed=2560
+      headers:
+        Host: 1.proxy2.us.ci.
+  - type: vless
+    name: 🇸🇬_新加坡_youtube@资源分享师_12
+    server: 116.251.217.107
+    port: 443
+    uuid: 4859c235-2530-4062-9a0b-ea859cbbf861
+    udp: true
+    tls: true
+    servername: 1.proxy2.us.ci.
+    sni: 1.proxy2.us.ci.
+    skip-cert-verify: false
+    alpn:
+      - h3
+      - h2
+      - http/1.1
+    client-fingerprint: ios
+    network: ws
+    ws-opts:
+      path: /?ed=2560
+      headers:
+        Host: 1.proxy2.us.ci.
+  - type: ss
+    name: 🇩🇪_德国_youtube@资源分享师_13
+    server: 18.195.253.192
+    port: 443
+    password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+    cipher: 2022-blake3-chacha20-poly1305
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: vless
+    name: 🇯🇵_日本_youtube@资源分享师_16
+    server: 35.78.243.103
+    port: 443
+    uuid: 4859c235-2530-4062-9a0b-ea859cbbf861
+    udp: true
+    tls: true
+    servername: 1.proxy2.us.ci.
+    sni: 1.proxy2.us.ci.
+    skip-cert-verify: false
+    alpn:
+      - h3
+      - h2
+      - http/1.1
+    client-fingerprint: ios
+    network: ws
+    ws-opts:
+      path: /?ed=2560
+      headers:
+        Host: 1.proxy2.us.ci.
+  - type: vless
+    name: 🇩🇪_德国_youtube@资源分享师_17
     server: 48.102.204.17
     port: 2083
     uuid: 55bd4521-3f45-4749-9855-6f37d0140984
@@ -439,60 +192,7 @@ proxies:
       public-key: YgWl7PTPUyepnWLa9bAy7P5KJP2aAqhBZ8btviIqFEY
       short-id: 28dc0db9e90f71b4
   - type: vless
-    name: 🇺🇸_美国_youtube@资源分享师_42
-    server: 103.17.203.156
-    port: 443
-    uuid: 696a23e6-12b3-43e6-bdfe-e5c0a9d21242
-    flow: xtls-rprx-vision
-    udp: true
-    tls: true
-    servername: pl01.stillgrid.net
-    sni: pl01.stillgrid.net
-    skip-cert-verify: false
-    client-fingerprint: firefox
-    reality-opts:
-      public-key: qTqup8CcM30uUD6WZItyftJnC_BF7R8HGGTjlWRXHSo
-      short-id: 54e6b22bb76580ce
-  - type: vless
-    name: youtube@资源分享师_43
-    server: r0.w-8.de5.net
-    port: 443
-    uuid: 978a52ab-646a-4460-a5a4-8a57e0c2085b
-    udp: true
-    tls: true
-    servername: r0.w-8.de5.net
-    sni: r0.w-8.de5.net
-    skip-cert-verify: false
-    alpn:
-      - http/1.1
-    client-fingerprint: chrome
-    network: ws
-    ws-opts:
-      path: /cAZEFdwMKxCQ5Ururch94
-      headers:
-        Host: r0.w-8.de5.net
-      v2ray-http-upgrade: true
-  - type: vless
-    name: youtube@资源分享师_44
-    server: t5.w-8.de5.net
-    port: 443
-    uuid: 978a52ab-646a-4460-a5a4-8a57e0c2085b
-    udp: true
-    tls: true
-    servername: t5.w-8.de5.net
-    sni: t5.w-8.de5.net
-    skip-cert-verify: false
-    alpn:
-      - http/1.1
-    client-fingerprint: chrome
-    network: ws
-    ws-opts:
-      path: /aIgcduFNcOhAuOC70
-      headers:
-        Host: t5.w-8.de5.net
-      v2ray-http-upgrade: true
-  - type: vless
-    name: 🇺🇸_美国_youtube@资源分享师_45
+    name: 🇺🇸_美国_youtube@资源分享师_18
     server: 191.44.19.47
     port: 443
     uuid: 9fcec32a-65db-45bb-a3bf-5ae3a0b5afff
@@ -507,996 +207,59 @@ proxies:
       public-key: LcxpMyEhHOnoLDsGE8eY8ucHbZ2oByGihDGBnYpH_yo
       short-id: 43e3261006bf44b2
   - type: vless
-    name: youtube@资源分享师_46
-    server: d8.j-9.de5.net
+    name: 🇷🇺_俄罗斯_youtube@资源分享师_22
+    server: 193.233.252.113
     port: 443
-    uuid: 978a52ab-646a-4460-a5a4-8a57e0c2085b
-    udp: true
-    tls: true
-    servername: d8.j-9.de5.net
-    sni: d8.j-9.de5.net
-    skip-cert-verify: false
-    alpn:
-      - http/1.1
-    client-fingerprint: chrome
-    network: ws
-    ws-opts:
-      path: /aIgcduFNcOhAuOC70
-      headers:
-        Host: d8.j-9.de5.net
-      v2ray-http-upgrade: true
-  - type: vless
-    name: youtube@资源分享师_47
-    server: n2.w-8.de5.net
-    port: 443
-    uuid: 978a52ab-646a-4460-a5a4-8a57e0c2085b
-    udp: true
-    tls: true
-    servername: n2.w-8.de5.net
-    sni: n2.w-8.de5.net
-    skip-cert-verify: false
-    alpn:
-      - http/1.1
-    client-fingerprint: chrome
-    network: ws
-    ws-opts:
-      path: /cAZEFdwMKxCQ5Ururch94
-      headers:
-        Host: n2.w-8.de5.net
-      v2ray-http-upgrade: true
-  - type: vless
-    name: 🇭🇰_香港_youtube@资源分享师_48
-    server: 103.219.195.65
-    port: 443
-    uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-    udp: true
-    tls: true
-    servername: jp3.yohototo.top
-    sni: jp3.yohototo.top
-    skip-cert-verify: false
-    client-fingerprint: unsafe
-    network: ws
-    ws-opts:
-      path: /tyxyws
-      headers:
-        Host: jp3.yohototo.top
-  - type: vless
-    name: youtube@资源分享师_49
-    server: r6.w-8.de5.net
-    port: 443
-    uuid: 978a52ab-646a-4460-a5a4-8a57e0c2085b
-    udp: true
-    tls: true
-    servername: r6.w-8.de5.net
-    sni: r6.w-8.de5.net
-    skip-cert-verify: false
-    alpn:
-      - http/1.1
-    client-fingerprint: chrome
-    network: ws
-    ws-opts:
-      path: /cAZEFdwMKxCQ5Ururch94
-      headers:
-        Host: r6.w-8.de5.net
-      v2ray-http-upgrade: true
-  - type: vless
-    name: 🇺🇸_美国_youtube@资源分享师_51
-    server: 103.17.203.156
-    port: 443
-    uuid: 696a23e6-12b3-43e6-bdfe-e5c0a9d21242
+    uuid: 35b980c0-5661-4600-9dea-6cffa4d5745c
     flow: xtls-rprx-vision
     udp: true
     tls: true
-    servername: pl01.stillgrid.net
-    sni: pl01.stillgrid.net
-    skip-cert-verify: false
-    reality-opts:
-      public-key: qTqup8CcM30uUD6WZItyftJnC_BF7R8HGGTjlWRXHSo
-      short-id: 54e6b22bb76580ce
-  - type: vless
-    name: 🇩🇪_德国_youtube@资源分享师_52
-    server: 185.134.203.106
-    port: 443
-    uuid: 688af678-b53f-4759-ac5f-d97b2371527d
-    flow: xtls-rprx-vision
-    udp: true
-    tls: true
-    servername: 1.3.3.7
-    sni: 1.3.3.7
-    skip-cert-verify: false
-    reality-opts:
-      public-key: fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI
-      short-id: db04ce8bdb8900f1
-  - type: vless
-    name: 🇷🇺_俄罗斯_youtube@资源分享师_53
-    server: 45.92.143.22
-    port: 443
-    uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
-    udp: true
-    tls: true
-    servername: 95e489t.pl17.hopnode.icu
-    sni: 95e489t.pl17.hopnode.icu
+    servername: se01.oasisv.su
+    sni: se01.oasisv.su
     skip-cert-verify: false
     client-fingerprint: firefox
     reality-opts:
-      public-key: tLuVW5LqFhQhjS23o7qxFzBABF_wqm_IOz_G9oKcoz4
-      short-id: 1463e3da6fb051f8
-  - type: vmess
-    name: 🇺🇸_美国_youtube@资源分享师_54
-    server: 204.12.225.226
-    port: 443
-    uuid: ee716238-0808-4db5-a6be-145dab475114
-    cipher: auto
-    alterId: 0
-    udp: true
-    tls: true
-    servername: avgobeat.org
-    sni: avgobeat.org
-    skip-cert-verify: false
-    network: ws
-    ws-opts:
-      path: /linkvws
-      headers:
-        Host: avgobeat.org
+      public-key: mv_C6anmb0xLo3au9iO2ScAXg6VUM2e-44mRk76yhhs
+      short-id: e632bdae512b4ccc
   - type: vless
-    name: youtube@资源分享师_55
-    server: x1.j-9.de5.net
-    port: 443
-    uuid: 978a52ab-646a-4460-a5a4-8a57e0c2085b
+    name: 🇳🇱_荷兰_youtube@资源分享师_28
+    server: 103.112.70.144
+    port: 32812
+    uuid: 77fe9ae4-4f51-407e-bfe5-26ea32988f98
     udp: true
     tls: true
-    servername: x1.j-9.de5.net
-    sni: x1.j-9.de5.net
-    skip-cert-verify: false
-    alpn:
-      - http/1.1
-    client-fingerprint: chrome
-    network: ws
-    ws-opts:
-      path: /cAZEFdwMKxCQ5Ururch94
-      headers:
-        Host: x1.j-9.de5.net
-      v2ray-http-upgrade: true
-  - type: vless
-    name: youtube@资源分享师_56
-    server: n0.w-8.de5.net
-    port: 443
-    uuid: 978a52ab-646a-4460-a5a4-8a57e0c2085b
-    udp: true
-    tls: true
-    servername: n0.w-8.de5.net
-    sni: n0.w-8.de5.net
-    skip-cert-verify: false
-    alpn:
-      - http/1.1
-    client-fingerprint: chrome
-    network: ws
-    ws-opts:
-      path: /cAZEFdwMKxCQ5Ururch94
-      headers:
-        Host: n0.w-8.de5.net
-      v2ray-http-upgrade: true
-  - type: vless
-    name: youtube@资源分享师_58
-    server: n6.w-8.de5.net
-    port: 443
-    uuid: 978a52ab-646a-4460-a5a4-8a57e0c2085b
-    udp: true
-    tls: true
-    servername: n6.w-8.de5.net
-    sni: n6.w-8.de5.net
-    skip-cert-verify: false
-    alpn:
-      - http/1.1
-    client-fingerprint: chrome
-    network: ws
-    ws-opts:
-      path: /aIgcduFNcOhAuOC70
-      headers:
-        Host: n6.w-8.de5.net
-      v2ray-http-upgrade: true
-  - type: vless
-    name: 🇳🇱_荷兰_youtube@资源分享师_59
-    server: 135.126.12.213
-    port: 443
-    uuid: cf4bb54a-7b88-4edf-962b-8068c7ecfffa
-    flow: xtls-rprx-vision
-    udp: true
-    tls: true
-    servername: ogbudcl.physics.rest
-    sni: ogbudcl.physics.rest
-    skip-cert-verify: false
-    reality-opts:
-      public-key: CeFYjQBVOcTpdQDQJagTY55Vdei_XP0BqSNvmXo6RlE
-      short-id: bbfacb80d49c72ba
-  - type: vless
-    name: 🇩🇪_德国_youtube@资源分享师_60
-    server: 177.1.187.187
-    port: 443
-    uuid: 5cc1ab60-c507-4dc8-ab31-83b5c2ee5a92
-    flow: xtls-rprx-vision
-    udp: true
-    tls: true
-    servername: mcde.67resserv67.info
-    sni: mcde.67resserv67.info
+    servername: pl2.jetstoreapp.ru
+    sni: pl2.jetstoreapp.ru
     skip-cert-verify: false
     client-fingerprint: firefox
     reality-opts:
-      public-key: 4hvjCaGIMlFeWxMYoAWTNHQOaZkGvGQREOjB3Unn7iE
-      short-id: 29455a3a790acbd0
-  - type: vless
-    name: 🇯🇵_日本_youtube@资源分享师_61
-    server: w394e83be.szf-node.552213.xyz
-    port: 1105
-    uuid: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
-    flow: xtls-rprx-vision
-    udp: true
-    tls: true
-    servername: makona.is
-    sni: makona.is
-    skip-cert-verify: false
-    client-fingerprint: chrome
-    reality-opts:
-      public-key: o1D-9s7_1YruUbZCI-n-Js0ajm8tRhg7Z7OY0UOlKDg
-      short-id: c6c33208
-  - type: vless
-    name: youtube@资源分享师_62
-    server: e7.w-8.de5.net
-    port: 443
-    uuid: 978a52ab-646a-4460-a5a4-8a57e0c2085b
-    udp: true
-    tls: true
-    servername: e7.w-8.de5.net
-    sni: e7.w-8.de5.net
-    skip-cert-verify: false
-    alpn:
-      - http/1.1
-    client-fingerprint: chrome
-    network: ws
-    ws-opts:
-      path: /cAZEFdwMKxCQ5Ururch94
-      headers:
-        Host: e7.w-8.de5.net
-      v2ray-http-upgrade: true
-  - type: vless
-    name: youtube@资源分享师_63
-    server: x4.j-9.de5.net
-    port: 443
-    uuid: 978a52ab-646a-4460-a5a4-8a57e0c2085b
-    udp: true
-    tls: true
-    servername: x4.j-9.de5.net
-    sni: x4.j-9.de5.net
-    skip-cert-verify: false
-    alpn:
-      - http/1.1
-    client-fingerprint: chrome
-    network: ws
-    ws-opts:
-      path: /cAZEFdwMKxCQ5Ururch94
-      headers:
-        Host: x4.j-9.de5.net
-      v2ray-http-upgrade: true
-  - type: ss
-    name: 🇩🇪_德国_youtube@资源分享师_64
-    server: 47.254.149.88
-    port: 443
-    password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-    cipher: 2022-blake3-chacha20-poly1305
-    udp: true
-    tls: false
-    skip-cert-verify: false
-  - type: vless
-    name: youtube@资源分享师_65
-    server: r3.w-8.de5.net
-    port: 443
-    uuid: 978a52ab-646a-4460-a5a4-8a57e0c2085b
-    udp: true
-    tls: true
-    servername: r3.w-8.de5.net
-    sni: r3.w-8.de5.net
-    skip-cert-verify: false
-    alpn:
-      - http/1.1
-    client-fingerprint: chrome
-    network: ws
-    ws-opts:
-      path: /aIgcduFNcOhAuOC70
-      headers:
-        Host: r3.w-8.de5.net
-      v2ray-http-upgrade: true
-  - type: vless
-    name: 🇺🇸_美国_youtube@资源分享师_66
-    server: 154.9.247.40
-    port: 443
-    uuid: 3963f2bd-4aea-4461-b8e5-d485c76de9ce
-    flow: xtls-rprx-vision
-    udp: true
-    tls: true
-    servername: www.cloudflare.com
-    sni: www.cloudflare.com
-    skip-cert-verify: false
-    client-fingerprint: chrome
-    reality-opts:
-      public-key: 5m097eI1NG5Dp1moupuIcsLaBKUJt9EQfk_nW0Qn51I
-      short-id: 67e88077ab331caa
-  - type: vless
-    name: youtube@资源分享师_67
-    server: r7.w-8.de5.net
-    port: 443
-    uuid: 978a52ab-646a-4460-a5a4-8a57e0c2085b
-    udp: true
-    tls: true
-    servername: r7.w-8.de5.net
-    sni: r7.w-8.de5.net
-    skip-cert-verify: false
-    alpn:
-      - http/1.1
-    client-fingerprint: chrome
-    network: ws
-    ws-opts:
-      path: /cAZEFdwMKxCQ5Ururch94
-      headers:
-        Host: r7.w-8.de5.net
-      v2ray-http-upgrade: true
-  - type: trojan
-    name: 🇺🇸_美国_youtube@资源分享师_68
-    server: sclass-c2.catcat321.com
-    port: 20003
-    password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
-    udp: true
-    tls: true
-    servername: hk.catxstar.com
-    sni: hk.catxstar.com
-    skip-cert-verify: false
-  - type: vless
-    name: youtube@资源分享师_69
-    server: r4.w-8.de5.net
-    port: 443
-    uuid: 978a52ab-646a-4460-a5a4-8a57e0c2085b
-    udp: true
-    tls: true
-    servername: r4.w-8.de5.net
-    sni: r4.w-8.de5.net
-    skip-cert-verify: false
-    alpn:
-      - http/1.1
-    client-fingerprint: chrome
-    network: ws
-    ws-opts:
-      path: /cAZEFdwMKxCQ5Ururch94
-      headers:
-        Host: r4.w-8.de5.net
-      v2ray-http-upgrade: true
-  - type: vless
-    name: youtube@资源分享师_70
-    server: r5.w-8.de5.net
-    port: 443
-    uuid: 978a52ab-646a-4460-a5a4-8a57e0c2085b
-    udp: true
-    tls: true
-    servername: r5.w-8.de5.net
-    sni: r5.w-8.de5.net
-    skip-cert-verify: false
-    alpn:
-      - http/1.1
-    client-fingerprint: chrome
-    network: ws
-    ws-opts:
-      path: /aIgcduFNcOhAuOC70
-      headers:
-        Host: r5.w-8.de5.net
-      v2ray-http-upgrade: true
-  - type: vless
-    name: youtube@资源分享师_71
-    server: r2.w-8.de5.net
-    port: 443
-    uuid: 978a52ab-646a-4460-a5a4-8a57e0c2085b
-    udp: true
-    tls: true
-    servername: r2.w-8.de5.net
-    sni: r2.w-8.de5.net
-    skip-cert-verify: false
-    alpn:
-      - http/1.1
-    client-fingerprint: chrome
-    network: ws
-    ws-opts:
-      path: /aIgcduFNcOhAuOC70
-      headers:
-        Host: r2.w-8.de5.net
-      v2ray-http-upgrade: true
-  - type: vless
-    name: 🇯🇵_日本_youtube@资源分享师_72
-    server: 5.104.83.202
-    port: 443
-    uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-    udp: true
-    tls: true
-    servername: jp3.yohototo.top
-    sni: jp3.yohototo.top
-    skip-cert-verify: false
-    client-fingerprint: unsafe
-    network: ws
-    ws-opts:
-      path: /tyxyws
-      headers:
-        Host: jp3.yohototo.top
-  - type: vless
-    name: 🇷🇺_俄罗斯_youtube@资源分享师_73
-    server: 45.92.143.22
-    port: 443
-    uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
-    udp: true
-    tls: true
-    servername: 95e489t.pl17.hopnode.icu
-    sni: 95e489t.pl17.hopnode.icu
-    skip-cert-verify: false
-    client-fingerprint: chrome
-    reality-opts:
-      public-key: tLuVW5LqFhQhjS23o7qxFzBABF_wqm_IOz_G9oKcoz4
-      short-id: 1463e3da6fb051f8
-  - type: vless
-    name: youtube@资源分享师_74
-    server: g9.j-9.de5.net
-    port: 443
-    uuid: 978a52ab-646a-4460-a5a4-8a57e0c2085b
-    udp: true
-    tls: true
-    servername: g9.j-9.de5.net
-    sni: g9.j-9.de5.net
-    skip-cert-verify: false
-    alpn:
-      - http/1.1
-    client-fingerprint: chrome
-    network: ws
-    ws-opts:
-      path: /cAZEFdwMKxCQ5Ururch94
-      headers:
-        Host: g9.j-9.de5.net
-      v2ray-http-upgrade: true
-  - type: vless
-    name: 🇩🇪_德国_youtube@资源分享师_76
-    server: 177.1.187.187
-    port: 443
-    uuid: 5cc1ab60-c507-4dc8-ab31-83b5c2ee5a92
-    flow: xtls-rprx-vision
-    udp: true
-    tls: true
-    servername: mcde.67resserv67.info
-    sni: mcde.67resserv67.info
-    skip-cert-verify: false
-    client-fingerprint: firefox
-    reality-opts:
-      public-key: 4hvjCaGIMlFeWxMYoAWTNHQOaZkGvGQREOjB3Unn7iE
-      short-id: 29455a3a790acbd0
-  - type: vless
-    name: youtube@资源分享师_77
-    server: r1.w-8.de5.net
-    port: 443
-    uuid: 978a52ab-646a-4460-a5a4-8a57e0c2085b
-    udp: true
-    tls: true
-    servername: r1.w-8.de5.net
-    sni: r1.w-8.de5.net
-    skip-cert-verify: false
-    alpn:
-      - http/1.1
-    client-fingerprint: chrome
-    network: ws
-    ws-opts:
-      path: /cAZEFdwMKxCQ5Ururch94
-      headers:
-        Host: r1.w-8.de5.net
-      v2ray-http-upgrade: true
-  - type: vless
-    name: youtube@资源分享师_79
-    server: t0.w-8.de5.net
-    port: 443
-    uuid: 978a52ab-646a-4460-a5a4-8a57e0c2085b
-    udp: true
-    tls: true
-    servername: t0.w-8.de5.net
-    sni: t0.w-8.de5.net
-    skip-cert-verify: false
-    alpn:
-      - http/1.1
-    client-fingerprint: chrome
-    network: ws
-    ws-opts:
-      path: /cAZEFdwMKxCQ5Ururch94
-      headers:
-        Host: t0.w-8.de5.net
-      v2ray-http-upgrade: true
-  - type: vless
-    name: youtube@资源分享师_80
-    server: g1.j-9.de5.net
-    port: 443
-    uuid: 978a52ab-646a-4460-a5a4-8a57e0c2085b
-    udp: true
-    tls: true
-    servername: g1.j-9.de5.net
-    sni: g1.j-9.de5.net
-    skip-cert-verify: false
-    alpn:
-      - http/1.1
-    client-fingerprint: chrome
-    network: ws
-    ws-opts:
-      path: /aIgcduFNcOhAuOC70
-      headers:
-        Host: g1.j-9.de5.net
-      v2ray-http-upgrade: true
-  - type: vless
-    name: youtube@资源分享师_81
-    server: d4.j-9.de5.net
-    port: 443
-    uuid: 978a52ab-646a-4460-a5a4-8a57e0c2085b
-    udp: true
-    tls: true
-    servername: d4.j-9.de5.net
-    sni: d4.j-9.de5.net
-    skip-cert-verify: false
-    alpn:
-      - http/1.1
-    client-fingerprint: chrome
-    network: ws
-    ws-opts:
-      path: /cAZEFdwMKxCQ5Ururch94
-      headers:
-        Host: d4.j-9.de5.net
-      v2ray-http-upgrade: true
-  - type: vless
-    name: youtube@资源分享师_82
-    server: r9.w-9.de5.net
-    port: 443
-    uuid: 978a52ab-646a-4460-a5a4-8a57e0c2085b
-    udp: true
-    tls: true
-    servername: r9.w-9.de5.net
-    sni: r9.w-9.de5.net
-    skip-cert-verify: false
-    alpn:
-      - http/1.1
-    client-fingerprint: chrome
-    network: ws
-    ws-opts:
-      path: /cAZEFdwMKxCQ5Ururch94
-      headers:
-        Host: r9.w-9.de5.net
-      v2ray-http-upgrade: true
-  - type: vless
-    name: youtube@资源分享师_84
-    server: r3.w-8.de5.net
-    port: 443
-    uuid: 978a52ab-646a-4460-a5a4-8a57e0c2085b
-    udp: true
-    tls: true
-    servername: r3.w-8.de5.net
-    sni: r3.w-8.de5.net
-    skip-cert-verify: false
-    alpn:
-      - h2
-      - http/1.1
-    client-fingerprint: chrome
+      public-key: rQ9qSUUEQCECErU7IKTfEg_EQ1ZSyQUoSxiOLACaJ0E
+      short-id: d43a51d6b0196f97
     network: grpc
     grpc-opts:
-      grpc-service-name: 0z4HxFm7G8xMuoHSUKZKQSGPq
+      grpc-service-name: 9d0812dacc59
   - type: vless
-    name: youtube@资源分享师_85
-    server: t3.w-8.de5.net
-    port: 443
-    uuid: 978a52ab-646a-4460-a5a4-8a57e0c2085b
+    name: 🇱🇹_立陶宛_youtube@资源分享师_29
+    server: 213.252.246.17
+    port: 8443
+    uuid: 4859c235-2530-4062-9a0b-ea859cbbf861
     udp: true
     tls: true
-    servername: t3.w-8.de5.net
-    sni: t3.w-8.de5.net
+    servername: 1.proxy2.us.ci.
+    sni: 1.proxy2.us.ci.
     skip-cert-verify: false
     alpn:
+      - h3
       - h2
       - http/1.1
-    client-fingerprint: chrome
-    network: grpc
-    grpc-opts:
-      grpc-service-name: 0z4HxFm7G8xMuoHSUKZKQSGPq
-  - type: vless
-    name: 🇳🇱_荷兰_youtube@资源分享师_86
-    server: mskmmg.dynv6.net
-    port: 443
-    uuid: 31bb50c4-06cf-43f0-a599-71cc3e76dc10
-    udp: true
-    tls: true
-    servername: mskmmg.dynv6.net
-    sni: mskmmg.dynv6.net
-    skip-cert-verify: false
+    client-fingerprint: ios
     network: ws
     ws-opts:
-      path: /ws-msk-de
+      path: /?ed=2560
       headers:
-        Host: mskmmg.dynv6.net
+        Host: 1.proxy2.us.ci.
   - type: vless
-    name: 🇩🇪_德国_youtube@资源分享师_87
-    server: 153.56.229.45
-    port: 443
-    uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
-    udp: true
-    tls: true
-    servername: db66aft.ch1.h1clayd.click
-    sni: db66aft.ch1.h1clayd.click
-    skip-cert-verify: false
-    client-fingerprint: firefox
-    reality-opts:
-      public-key: a2q7VwSkDG3F08gwMePswHnrmklQmTRx37KPIg4H2FY
-      short-id: 8e80a263986b5eac
-  - type: vless
-    name: youtube@资源分享师_89
-    server: t1.w-8.de5.net
-    port: 443
-    uuid: 978a52ab-646a-4460-a5a4-8a57e0c2085b
-    udp: true
-    tls: true
-    servername: t1.w-8.de5.net
-    sni: t1.w-8.de5.net
-    skip-cert-verify: false
-    alpn:
-      - http/1.1
-    client-fingerprint: chrome
-    network: ws
-    ws-opts:
-      path: /aIgcduFNcOhAuOC70
-      headers:
-        Host: t1.w-8.de5.net
-      v2ray-http-upgrade: true
-  - type: vless
-    name: youtube@资源分享师_90
-    server: e9.w-8.de5.net
-    port: 443
-    uuid: 978a52ab-646a-4460-a5a4-8a57e0c2085b
-    udp: true
-    tls: true
-    servername: e9.w-8.de5.net
-    sni: e9.w-8.de5.net
-    skip-cert-verify: false
-    alpn:
-      - http/1.1
-    client-fingerprint: chrome
-    network: ws
-    ws-opts:
-      path: /aIgcduFNcOhAuOC70
-      headers:
-        Host: e9.w-8.de5.net
-      v2ray-http-upgrade: true
-  - type: vless
-    name: youtube@资源分享师_92
-    server: r2.w-8.de5.net
-    port: 443
-    uuid: 978a52ab-646a-4460-a5a4-8a57e0c2085b
-    udp: true
-    tls: true
-    servername: r2.w-8.de5.net
-    sni: r2.w-8.de5.net
-    skip-cert-verify: false
-    alpn:
-      - http/1.1
-    client-fingerprint: chrome
-    network: ws
-    ws-opts:
-      path: /cAZEFdwMKxCQ5Ururch94
-      headers:
-        Host: r2.w-8.de5.net
-      v2ray-http-upgrade: true
-  - type: vless
-    name: youtube@资源分享师_93
-    server: x3.j-9.de5.net
-    port: 443
-    uuid: 978a52ab-646a-4460-a5a4-8a57e0c2085b
-    udp: true
-    tls: true
-    servername: x3.j-9.de5.net
-    sni: x3.j-9.de5.net
-    skip-cert-verify: false
-    alpn:
-      - http/1.1
-    client-fingerprint: chrome
-    network: ws
-    ws-opts:
-      path: /cAZEFdwMKxCQ5Ururch94
-      headers:
-        Host: x3.j-9.de5.net
-      v2ray-http-upgrade: true
-  - type: vless
-    name: 🇳🇱_荷兰_youtube@资源分享师_94
-    server: 37.49.225.71
-    port: 443
-    uuid: 06285b43-b428-4512-9e49-715154406d4a
-    flow: xtls-rprx-vision
-    udp: true
-    tls: true
-    servername: nl-globalcdn.msemse.ru
-    sni: nl-globalcdn.msemse.ru
-    skip-cert-verify: false
-    client-fingerprint: firefox
-    reality-opts:
-      public-key: uFBRHtAheJie6q5FT2yUwIPslSOBwoZb9uZzsolSKTE
-      short-id: c68cb2aa8432aeb8
-  - type: vless
-    name: youtube@资源分享师_95
-    server: t1.w-8.de5.net
-    port: 443
-    uuid: 978a52ab-646a-4460-a5a4-8a57e0c2085b
-    udp: true
-    tls: true
-    servername: t1.w-8.de5.net
-    sni: t1.w-8.de5.net
-    skip-cert-verify: false
-    alpn:
-      - http/1.1
-    client-fingerprint: chrome
-    network: ws
-    ws-opts:
-      path: /cAZEFdwMKxCQ5Ururch94
-      headers:
-        Host: t1.w-8.de5.net
-      v2ray-http-upgrade: true
-  - type: vless
-    name: youtube@资源分享师_97
-    server: e6.w-8.de5.net
-    port: 443
-    uuid: 978a52ab-646a-4460-a5a4-8a57e0c2085b
-    udp: true
-    tls: true
-    servername: e6.w-8.de5.net
-    sni: e6.w-8.de5.net
-    skip-cert-verify: false
-    alpn:
-      - http/1.1
-    client-fingerprint: chrome
-    network: ws
-    ws-opts:
-      path: /aIgcduFNcOhAuOC70
-      headers:
-        Host: e6.w-8.de5.net
-      v2ray-http-upgrade: true
-  - type: vless
-    name: youtube@资源分享师_99
-    server: r5.w-8.de5.net
-    port: 443
-    uuid: 978a52ab-646a-4460-a5a4-8a57e0c2085b
-    udp: true
-    tls: true
-    servername: r5.w-8.de5.net
-    sni: r5.w-8.de5.net
-    skip-cert-verify: false
-    alpn:
-      - h2
-      - http/1.1
-    client-fingerprint: chrome
-    network: grpc
-    grpc-opts:
-      grpc-service-name: NboAYZ3DXZpbcEwECTz4u
-  - type: vless
-    name: youtube@资源分享师_100
-    server: d6.j-9.de5.net
-    port: 443
-    uuid: 978a52ab-646a-4460-a5a4-8a57e0c2085b
-    udp: true
-    tls: true
-    servername: d6.j-9.de5.net
-    sni: d6.j-9.de5.net
-    skip-cert-verify: false
-    alpn:
-      - http/1.1
-    client-fingerprint: chrome
-    network: ws
-    ws-opts:
-      path: /aIgcduFNcOhAuOC70
-      headers:
-        Host: d6.j-9.de5.net
-      v2ray-http-upgrade: true
-  - type: vless
-    name: youtube@资源分享师_101
-    server: r6.w-8.de5.net
-    port: 443
-    uuid: 978a52ab-646a-4460-a5a4-8a57e0c2085b
-    udp: true
-    tls: true
-    servername: r6.w-8.de5.net
-    sni: r6.w-8.de5.net
-    skip-cert-verify: false
-    alpn:
-      - h2
-      - http/1.1
-    client-fingerprint: chrome
-    network: grpc
-    grpc-opts:
-      grpc-service-name: NboAYZ3DXZpbcEwECTz4u
-  - type: vless
-    name: youtube@资源分享师_102
-    server: d1.j-9.de5.net
-    port: 443
-    uuid: 978a52ab-646a-4460-a5a4-8a57e0c2085b
-    udp: true
-    tls: true
-    servername: d1.j-9.de5.net
-    sni: d1.j-9.de5.net
-    skip-cert-verify: false
-    alpn:
-      - http/1.1
-    client-fingerprint: chrome
-    network: ws
-    ws-opts:
-      path: /cAZEFdwMKxCQ5Ururch94
-      headers:
-        Host: d1.j-9.de5.net
-      v2ray-http-upgrade: true
-  - type: vless
-    name: youtube@资源分享师_103
-    server: r8.w-8.de5.net
-    port: 443
-    uuid: 978a52ab-646a-4460-a5a4-8a57e0c2085b
-    udp: true
-    tls: true
-    servername: r8.w-8.de5.net
-    sni: r8.w-8.de5.net
-    skip-cert-verify: false
-    alpn:
-      - http/1.1
-    client-fingerprint: chrome
-    network: ws
-    ws-opts:
-      path: /aIgcduFNcOhAuOC70
-      headers:
-        Host: r8.w-8.de5.net
-      v2ray-http-upgrade: true
-  - type: vless
-    name: youtube@资源分享师_104
-    server: e7.w-8.de5.net
-    port: 443
-    uuid: 978a52ab-646a-4460-a5a4-8a57e0c2085b
-    udp: true
-    tls: true
-    servername: e7.w-8.de5.net
-    sni: e7.w-8.de5.net
-    skip-cert-verify: false
-    alpn:
-      - h2
-      - http/1.1
-    client-fingerprint: chrome
-    network: grpc
-    grpc-opts:
-      grpc-service-name: NboAYZ3DXZpbcEwECTz4u
-  - type: vless
-    name: 🇪🇪_爱沙尼亚_youtube@资源分享师_105
-    server: 212.2.36.103
-    port: 443
-    uuid: 6b15d456-3843-411d-9812-da7a57df4e0a
-    flow: xtls-rprx-vision
-    udp: true
-    tls: true
-    servername: e9cc2et.se-p1.hopnode.icu
-    sni: e9cc2et.se-p1.hopnode.icu
-    skip-cert-verify: false
-    client-fingerprint: firefox
-    reality-opts:
-      public-key: UAsWDaUPLWQszABVQZP4REXqUilr7ML7cuy0jE1ZvT8
-      short-id: a712c20c9ae9fc24
-  - type: vless
-    name: youtube@资源分享师_107
-    server: rab.bsbb.cc
-    port: 443
-    uuid: afa0b6da-c2a7-4938-8de4-671f16fed06e
-    udp: true
-    tls: true
-    servername: rab.bsbb.cc
-    sni: rab.bsbb.cc
-    skip-cert-verify: false
-    client-fingerprint: chrome
-    network: ws
-    ws-opts:
-      path: /vless
-      headers:
-        Host: rab.bsbb.cc
-  - type: vless
-    name: youtube@资源分享师_109
-    server: e6.w-8.de5.net
-    port: 443
-    uuid: 978a52ab-646a-4460-a5a4-8a57e0c2085b
-    udp: true
-    tls: true
-    servername: e6.w-8.de5.net
-    sni: e6.w-8.de5.net
-    skip-cert-verify: false
-    alpn:
-      - http/1.1
-    client-fingerprint: chrome
-    network: ws
-    ws-opts:
-      path: /cAZEFdwMKxCQ5Ururch94
-      headers:
-        Host: e6.w-8.de5.net
-      v2ray-http-upgrade: true
-  - type: vless
-    name: youtube@资源分享师_110
-    server: t1.w-8.de5.net
-    port: 443
-    uuid: 978a52ab-646a-4460-a5a4-8a57e0c2085b
-    udp: true
-    tls: true
-    servername: t1.w-8.de5.net
-    sni: t1.w-8.de5.net
-    skip-cert-verify: false
-    alpn:
-      - h2
-      - http/1.1
-    client-fingerprint: chrome
-    network: grpc
-    grpc-opts:
-      grpc-service-name: 0z4HxFm7G8xMuoHSUKZKQSGPq
-  - type: vless
-    name: 🇩🇪_德国_youtube@资源分享师_111
-    server: 185.134.203.106
-    port: 443
-    uuid: 688af678-b53f-4759-ac5f-d97b2371527d
-    flow: xtls-rprx-vision
-    udp: true
-    tls: true
-    servername: 1.3.3.7
-    sni: 1.3.3.7
-    skip-cert-verify: false
-    client-fingerprint: firefox
-    reality-opts:
-      public-key: fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI
-      short-id: db04ce8bdb8900f1
-  - type: vless
-    name: 🇷🇺_俄罗斯_youtube@资源分享师_114
-    server: 170.168.5.35
-    port: 443
-    uuid: 1f43201f-a694-0017-bf02-7403987c198b
-    udp: true
-    tls: true
-    servername: ru1g.offzaim.online
-    sni: ru1g.offzaim.online
-    skip-cert-verify: false
-    network: ws
-    ws-opts:
-      path: /cd
-      headers:
-        Host: ru1g.offzaim.online
-  - type: vless
-    name: youtube@资源分享师_117
-    server: d8.j-9.de5.net
-    port: 443
-    uuid: 978a52ab-646a-4460-a5a4-8a57e0c2085b
-    udp: true
-    tls: true
-    servername: d8.j-9.de5.net
-    sni: d8.j-9.de5.net
-    skip-cert-verify: false
-    alpn:
-      - http/1.1
-    client-fingerprint: chrome
-    network: ws
-    ws-opts:
-      path: /cAZEFdwMKxCQ5Ururch94
-      headers:
-        Host: d8.j-9.de5.net
-      v2ray-http-upgrade: true
-  - type: vless
-    name: 🇷🇺_俄罗斯_youtube@资源分享师_118
-    server: 45.92.143.22
-    port: 443
-    uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
-    udp: true
-    tls: true
-    servername: 95e489t.pl17.hopnode.icu
-    sni: 95e489t.pl17.hopnode.icu
-    skip-cert-verify: false
-    client-fingerprint: chrome
-    reality-opts:
-      public-key: tLuVW5LqFhQhjS23o7qxFzBABF_wqm_IOz_G9oKcoz4
-      short-id: 1463e3da6fb051f8
-  - type: vless
-    name: 🇸🇨_塞舌尔_youtube@资源分享师_119
+    name: 🇸🇨_塞舌尔_youtube@资源分享师_33
     server: 196.196.148.227
     port: 443
     uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
@@ -1510,309 +273,61 @@ proxies:
       public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
       short-id: 5d790b096b251cd7
   - type: vless
-    name: 🇩🇪_德国_youtube@资源分享师_121
-    server: 31.76.111.65
-    port: 44444
-    uuid: 696a23e6-12b3-43e6-bdfe-e5c0a9d21242
-    flow: xtls-rprx-vision
-    udp: true
-    tls: true
-    servername: de02.stillgrid.net
-    sni: de02.stillgrid.net
-    skip-cert-verify: false
-    reality-opts:
-      public-key: 2vftF-6DBvA_YW5FwiSTWamAvZWwNNFmNHCNoQGYxCE
-      short-id: 54e6b22bb76580ce
-  - type: vless
-    name: 🇷🇺_俄罗斯_youtube@资源分享师_124
-    server: 170.168.5.35
+    name: 🇬🇪_格鲁吉亚_youtube@资源分享师_46
+    server: 77.91.77.98
     port: 443
-    uuid: 1f43201f-a694-0017-bf02-7403987c198b
+    uuid: 4859c235-2530-4062-9a0b-ea859cbbf861
     udp: true
     tls: true
-    servername: ru1g.offzaim.online
-    sni: ru1g.offzaim.online
+    servername: 1.proxy2.us.ci.
+    sni: 1.proxy2.us.ci.
     skip-cert-verify: false
-    client-fingerprint: firefox
+    alpn:
+      - h3
+      - h2
+      - http/1.1
+    client-fingerprint: ios
     network: ws
     ws-opts:
-      path: /cd
+      path: /?ed=2560
       headers:
-        Host: ru1g.offzaim.online
+        Host: 1.proxy2.us.ci.
   - type: vless
-    name: youtube@资源分享师_126
-    server: r7.w-8.de5.net
-    port: 443
-    uuid: 978a52ab-646a-4460-a5a4-8a57e0c2085b
+    name: 🇺🇸_美国_youtube@资源分享师_52
+    server: 149.104.28.62
+    port: 8443
+    uuid: 4859c235-2530-4062-9a0b-ea859cbbf861
     udp: true
     tls: true
-    servername: r7.w-8.de5.net
-    sni: r7.w-8.de5.net
+    servername: 1.proxy2.us.ci.
+    sni: 1.proxy2.us.ci.
     skip-cert-verify: false
     alpn:
+      - h3
       - h2
       - http/1.1
-    client-fingerprint: chrome
-    network: grpc
-    grpc-opts:
-      grpc-service-name: NboAYZ3DXZpbcEwECTz4u
-  - type: vless
-    name: youtube@资源分享师_127
-    server: t0.w-8.de5.net
-    port: 443
-    uuid: 978a52ab-646a-4460-a5a4-8a57e0c2085b
-    udp: true
-    tls: true
-    servername: t0.w-8.de5.net
-    sni: t0.w-8.de5.net
-    skip-cert-verify: false
-    alpn:
-      - h2
-      - http/1.1
-    client-fingerprint: chrome
-    network: grpc
-    grpc-opts:
-      grpc-service-name: 0z4HxFm7G8xMuoHSUKZKQSGPq
-  - type: vless
-    name: youtube@资源分享师_129
-    server: e6.w-8.de5.net
-    port: 443
-    uuid: 978a52ab-646a-4460-a5a4-8a57e0c2085b
-    udp: true
-    tls: true
-    servername: e6.w-8.de5.net
-    sni: e6.w-8.de5.net
-    skip-cert-verify: false
-    alpn:
-      - h2
-      - http/1.1
-    client-fingerprint: chrome
-    network: grpc
-    grpc-opts:
-      grpc-service-name: 0z4HxFm7G8xMuoHSUKZKQSGPq
-  - type: vless
-    name: 🇫🇮_芬兰_youtube@资源分享师_130
-    server: 164.5.225.125
-    port: 443
-    uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
-    udp: true
-    tls: true
-    servername: 55661dt.nl9.hopnode.icu
-    sni: 55661dt.nl9.hopnode.icu
-    skip-cert-verify: false
-    client-fingerprint: chrome
-    reality-opts:
-      public-key: 9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY
-      short-id: e1fe01eaac657173
-  - type: vless
-    name: youtube@资源分享师_131
-    server: r1.w-8.de5.net
-    port: 443
-    uuid: 978a52ab-646a-4460-a5a4-8a57e0c2085b
-    udp: true
-    tls: true
-    servername: r1.w-8.de5.net
-    sni: r1.w-8.de5.net
-    skip-cert-verify: false
-    alpn:
-      - h2
-      - http/1.1
-    client-fingerprint: chrome
-    network: grpc
-    grpc-opts:
-      grpc-service-name: NboAYZ3DXZpbcEwECTz4u
-  - type: vless
-    name: youtube@资源分享师_132
-    server: r7.w-8.de5.net
-    port: 443
-    uuid: 978a52ab-646a-4460-a5a4-8a57e0c2085b
-    udp: true
-    tls: true
-    servername: r7.w-8.de5.net
-    sni: r7.w-8.de5.net
-    skip-cert-verify: false
-    alpn:
-      - h2
-      - http/1.1
-    client-fingerprint: chrome
-    network: grpc
-    grpc-opts:
-      grpc-service-name: 0z4HxFm7G8xMuoHSUKZKQSGPq
-  - type: vless
-    name: youtube@资源分享师_138
-    server: t0.w-8.de5.net
-    port: 443
-    uuid: 978a52ab-646a-4460-a5a4-8a57e0c2085b
-    udp: true
-    tls: true
-    servername: t0.w-8.de5.net
-    sni: t0.w-8.de5.net
-    skip-cert-verify: false
-    alpn:
-      - h2
-      - http/1.1
-    client-fingerprint: chrome
-    network: grpc
-    grpc-opts:
-      grpc-service-name: NboAYZ3DXZpbcEwECTz4u
-  - type: vless
-    name: youtube@资源分享师_141
-    server: r0.w-8.de5.net
-    port: 443
-    uuid: 978a52ab-646a-4460-a5a4-8a57e0c2085b
-    udp: true
-    tls: true
-    servername: r0.w-8.de5.net
-    sni: r0.w-8.de5.net
-    skip-cert-verify: false
-    alpn:
-      - h2
-      - http/1.1
-    client-fingerprint: chrome
-    network: grpc
-    grpc-opts:
-      grpc-service-name: 0z4HxFm7G8xMuoHSUKZKQSGPq
-  - type: vless
-    name: youtube@资源分享师_144
-    server: r1.w-8.de5.net
-    port: 443
-    uuid: 978a52ab-646a-4460-a5a4-8a57e0c2085b
-    udp: true
-    tls: true
-    servername: r1.w-8.de5.net
-    sni: r1.w-8.de5.net
-    skip-cert-verify: false
-    alpn:
-      - h2
-      - http/1.1
-    client-fingerprint: chrome
-    network: grpc
-    grpc-opts:
-      grpc-service-name: 0z4HxFm7G8xMuoHSUKZKQSGPq
-  - type: vless
-    name: 🇩🇪_德国_youtube@资源分享师_147
-    server: 93.152.217.175
-    port: 443
-    uuid: cb37b50d-6568-0003-a138-793bc34e02ca
-    udp: true
-    tls: true
-    servername: insightfailover.ratethatrestaurant.org
-    sni: insightfailover.ratethatrestaurant.org
-    skip-cert-verify: false
-    client-fingerprint: firefox
+    client-fingerprint: ios
     network: ws
     ws-opts:
-      path: /media/ws/
+      path: /?ed=2560
+      headers:
+        Host: 1.proxy2.us.ci.
   - type: vless
-    name: 🇺🇸_美国_youtube@资源分享师_150
-    server: tt.hysenvedio.top
+    name: 🇩🇪_德国_youtube@资源分享师_54
+    server: 153.56.229.45
     port: 443
-    uuid: 3fa19440-0e1f-468d-ba4b-fcc5f08d4573
+    uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
     udp: true
     tls: true
-    servername: tt.hysenvedio.top
-    sni: tt.hysenvedio.top
-    skip-cert-verify: false
-  - type: vless
-    name: youtube@资源分享师_155
-    server: r4.w-8.de5.net
-    port: 443
-    uuid: 978a52ab-646a-4460-a5a4-8a57e0c2085b
-    udp: true
-    tls: true
-    servername: r4.w-8.de5.net
-    sni: r4.w-8.de5.net
-    skip-cert-verify: false
-    alpn:
-      - h2
-      - http/1.1
-    client-fingerprint: chrome
-    network: grpc
-    grpc-opts:
-      grpc-service-name: NboAYZ3DXZpbcEwECTz4u
-  - type: vless
-    name: youtube@资源分享师_156
-    server: r8.w-8.de5.net
-    port: 443
-    uuid: 978a52ab-646a-4460-a5a4-8a57e0c2085b
-    udp: true
-    tls: true
-    servername: r8.w-8.de5.net
-    sni: r8.w-8.de5.net
-    skip-cert-verify: false
-    alpn:
-      - h2
-      - http/1.1
-    client-fingerprint: chrome
-    network: grpc
-    grpc-opts:
-      grpc-service-name: 0z4HxFm7G8xMuoHSUKZKQSGPq
-  - type: vless
-    name: 🇮🇷_伊朗_youtube@资源分享师_157
-    server: login.arakphone.ir
-    port: 9742
-    uuid: f5e7246e-cadf-41d7-b34e-3729e45daa3e
-    flow: xtls-rprx-vision
-    udp: true
-    tls: true
-    servername: aparat.com
-    sni: aparat.com
-    skip-cert-verify: false
-    client-fingerprint: chrome
-    reality-opts:
-      public-key: 9vk1BvnZqHWrUlnzhW1YaVMXc1XJDnLYxvcyokwOUWU
-      short-id: 714b998e91fb2476
-  - type: vless
-    name: 🇰🇷_韩国_youtube@资源分享师_158
-    server: 43.155.208.90
-    port: 443
-    uuid: 21096a6d-88df-49c7-8882-d09e73b4da95
-    flow: xtls-rprx-vision
-    udp: true
-    tls: true
-    servername: w.fugui.us
-    sni: w.fugui.us
+    servername: db66aft.ch1.h1clayd.click
+    sni: db66aft.ch1.h1clayd.click
     skip-cert-verify: false
     client-fingerprint: firefox
     reality-opts:
-      public-key: J2yp_4F_8h4hHTntLf3URZRrdScOhOPOt1ct9LZJ5n4
-      short-id: 9cab9354c40d5f68
+      public-key: a2q7VwSkDG3F08gwMePswHnrmklQmTRx37KPIg4H2FY
+      short-id: 8e80a263986b5eac
   - type: vless
-    name: youtube@资源分享师_162
-    server: r5.w-8.de5.net
-    port: 443
-    uuid: 978a52ab-646a-4460-a5a4-8a57e0c2085b
-    udp: true
-    tls: true
-    servername: r5.w-8.de5.net
-    sni: r5.w-8.de5.net
-    skip-cert-verify: false
-    alpn:
-      - h2
-      - http/1.1
-    client-fingerprint: chrome
-    network: grpc
-    grpc-opts:
-      grpc-service-name: 0z4HxFm7G8xMuoHSUKZKQSGPq
-  - type: vless
-    name: youtube@资源分享师_165
-    server: r9.w-8.de5.net
-    port: 443
-    uuid: 978a52ab-646a-4460-a5a4-8a57e0c2085b
-    udp: true
-    tls: true
-    servername: r9.w-8.de5.net
-    sni: r9.w-8.de5.net
-    skip-cert-verify: false
-    alpn:
-      - h2
-      - http/1.1
-    client-fingerprint: chrome
-    network: grpc
-    grpc-opts:
-      grpc-service-name: NboAYZ3DXZpbcEwECTz4u
-  - type: vless
-    name: 🇸🇨_塞舌尔_youtube@资源分享师_169
+    name: 🇸🇨_塞舌尔_youtube@资源分享师_59
     server: 196.196.148.234
     port: 443
     uuid: 45e66283-51ea-4184-8104-bef27b73b989
@@ -1827,582 +342,27 @@ proxies:
       public-key: 7rABrs8l4TeQlyUefECf3FZ4nj4qoTIM8lsgKQ6UpjI
       short-id: 0fce982486ad9e62
   - type: vless
-    name: 🇩🇪_德国_youtube@资源分享师_184
-    server: de01.stillgrid.net
+    name: youtube@资源分享师_68
+    server: 172.67.67.89
     port: 443
-    uuid: 696a23e6-12b3-43e6-bdfe-e5c0a9d21242
-    flow: xtls-rprx-vision
+    uuid: 4859c235-2530-4062-9a0b-ea859cbbf861
     udp: true
     tls: true
-    servername: de01.stillgrid.net
-    sni: de01.stillgrid.net
-    skip-cert-verify: false
-    client-fingerprint: firefox
-    reality-opts:
-      public-key: qTqup8CcM30uUD6WZItyftJnC_BF7R8HGGTjlWRXHSo
-      short-id: 54e6b22bb76580ce
-  - type: vless
-    name: 🇩🇪_德国_youtube@资源分享师_188
-    server: 178.214.125.5
-    port: 443
-    uuid: b97f0812-31dd-4855-9e6d-c27d235e7637
-    flow: xtls-rprx-vision
-    udp: true
-    tls: true
-    servername: 7k2mx9qvwp.mail.ru
-    sni: 7k2mx9qvwp.mail.ru
-    skip-cert-verify: false
-    client-fingerprint: firefox
-    reality-opts:
-      public-key: ZxCwJxbsZWJYYCPzeWj7_fxJMVhwh4XGfpvjmEIQjHY
-      short-id: 6172ba9cffe9c22f
-  - type: vless
-    name: 🇷🇺_俄罗斯_youtube@资源分享师_201
-    server: 45.15.179.54
-    port: 443
-    uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
-    udp: true
-    tls: true
-    servername: bdc5a0t.lt4.h1clayd.click
-    sni: bdc5a0t.lt4.h1clayd.click
-    skip-cert-verify: false
-    client-fingerprint: chrome
-    reality-opts:
-      public-key: I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo
-      short-id: 0b7a02ad3ef5b4e3
-  - type: vless
-    name: youtube@资源分享师_205
-    server: e3.w-8.de5.net
-    port: 443
-    uuid: 978a52ab-646a-4460-a5a4-8a57e0c2085b
-    udp: true
-    tls: true
-    servername: e3.w-8.de5.net
-    sni: e3.w-8.de5.net
+    servername: 1.proxy2.us.ci.
+    sni: 1.proxy2.us.ci.
     skip-cert-verify: false
     alpn:
+      - h3
       - h2
       - http/1.1
-    client-fingerprint: chrome
-    network: grpc
-    grpc-opts:
-      grpc-service-name: 0z4HxFm7G8xMuoHSUKZKQSGPq
-  - type: vless
-    name: youtube@资源分享师_209
-    server: r2.w-8.de5.net
-    port: 443
-    uuid: 978a52ab-646a-4460-a5a4-8a57e0c2085b
-    udp: true
-    tls: true
-    servername: r2.w-8.de5.net
-    sni: r2.w-8.de5.net
-    skip-cert-verify: false
-    alpn:
-      - h2
-      - http/1.1
-    client-fingerprint: chrome
-    network: grpc
-    grpc-opts:
-      grpc-service-name: 0z4HxFm7G8xMuoHSUKZKQSGPq
-  - type: vless
-    name: youtube@资源分享师_210
-    server: n6.w-8.de5.net
-    port: 443
-    uuid: 978a52ab-646a-4460-a5a4-8a57e0c2085b
-    udp: true
-    tls: true
-    servername: n6.w-8.de5.net
-    sni: n6.w-8.de5.net
-    skip-cert-verify: false
-    alpn:
-      - h2
-      - http/1.1
-    client-fingerprint: chrome
-    network: grpc
-    grpc-opts:
-      grpc-service-name: 0z4HxFm7G8xMuoHSUKZKQSGPq
-  - type: vless
-    name: youtube@资源分享师_217
-    server: 104.18.47.151
-    port: 443
-    uuid: 8d351be1-e2af-4d0d-84d2-0238b5c3382b
-    udp: true
-    tls: true
-    servername: usc1-cdn.nomtf.com
-    sni: usc1-cdn.nomtf.com
-    skip-cert-verify: false
-    client-fingerprint: chrome
+    client-fingerprint: ios
     network: ws
     ws-opts:
-      path: /d331b1b3145a184565f33eca817fe15bab68
+      path: /?ed=2560
       headers:
-        Host: usc1-cdn.nomtf.com
+        Host: 1.proxy2.us.ci.
   - type: vless
-    name: youtube@资源分享师_224
-    server: g1.j-9.de5.net
-    port: 443
-    uuid: 978a52ab-646a-4460-a5a4-8a57e0c2085b
-    udp: true
-    tls: true
-    servername: g1.j-9.de5.net
-    sni: g1.j-9.de5.net
-    skip-cert-verify: false
-    alpn:
-      - h2
-      - http/1.1
-    client-fingerprint: chrome
-    network: grpc
-    grpc-opts:
-      grpc-service-name: NboAYZ3DXZpbcEwECTz4u
-  - type: vless
-    name: youtube@资源分享师_229
-    server: r8.w-8.de5.net
-    port: 443
-    uuid: 978a52ab-646a-4460-a5a4-8a57e0c2085b
-    udp: true
-    tls: true
-    servername: r8.w-8.de5.net
-    sni: r8.w-8.de5.net
-    skip-cert-verify: false
-    alpn:
-      - h2
-      - http/1.1
-    client-fingerprint: chrome
-    network: grpc
-    grpc-opts:
-      grpc-service-name: NboAYZ3DXZpbcEwECTz4u
-  - type: vless
-    name: youtube@资源分享师_242
-    server: d7.j-9.de5.net
-    port: 443
-    uuid: 978a52ab-646a-4460-a5a4-8a57e0c2085b
-    udp: true
-    tls: true
-    servername: d7.j-9.de5.net
-    sni: d7.j-9.de5.net
-    skip-cert-verify: false
-    alpn:
-      - http/1.1
-    client-fingerprint: chrome
-    network: ws
-    ws-opts:
-      path: /cAZEFdwMKxCQ5Ururch94
-      headers:
-        Host: d7.j-9.de5.net
-      v2ray-http-upgrade: true
-  - type: vless
-    name: youtube@资源分享师_248
-    server: r9.w-8.de5.net
-    port: 443
-    uuid: 978a52ab-646a-4460-a5a4-8a57e0c2085b
-    udp: true
-    tls: true
-    servername: r9.w-8.de5.net
-    sni: r9.w-8.de5.net
-    skip-cert-verify: false
-    alpn:
-      - h2
-      - http/1.1
-    client-fingerprint: chrome
-    network: grpc
-    grpc-opts:
-      grpc-service-name: 0z4HxFm7G8xMuoHSUKZKQSGPq
-  - type: vless
-    name: youtube@资源分享师_250
-    server: 104.18.47.151
-    port: 443
-    uuid: 8d351be1-e2af-4d0d-84d2-0238b5c3382b
-    udp: true
-    tls: true
-    servername: sg5-cdn.mtflevel.com
-    sni: sg5-cdn.mtflevel.com
-    skip-cert-verify: false
-    client-fingerprint: chrome
-    network: ws
-    ws-opts:
-      path: /yn-sgora-7900aa59a2ec7bad755a495c
-      headers:
-        Host: sg5-cdn.mtflevel.com
-  - type: vless
-    name: 🇸🇨_塞舌尔_youtube@资源分享师_256
-    server: 196.242.10.27
-    port: 443
-    uuid: 2d6b68d0-8376-4338-8225-db1c8226a6eb
-    udp: true
-    tls: true
-    servername: 8d3887t.nl25.h1clayd.shop
-    sni: 8d3887t.nl25.h1clayd.shop
-    skip-cert-verify: false
-    client-fingerprint: chrome
-    reality-opts:
-      public-key: U7ImjCYEBT1tWOuNwz06qezlLVXsXDkcwVUKfIwV6BM
-      short-id: 3c32e1d148f1b29c
-  - type: vless
-    name: youtube@资源分享师_259
-    server: 104.18.47.151
-    port: 443
-    uuid: 8d351be1-e2af-4d0d-84d2-0238b5c3382b
-    udp: true
-    tls: true
-    servername: tw5-cdn.rip.lgbt
-    sni: tw5-cdn.rip.lgbt
-    skip-cert-verify: false
-    client-fingerprint: chrome
-    network: ws
-    ws-opts:
-      path: /d056fe538e980c54a0dcb265b9f6
-      headers:
-        Host: tw5-cdn.rip.lgbt
-  - type: vless
-    name: youtube@资源分享师_260
-    server: r0.w-8.de5.net
-    port: 443
-    uuid: 978a52ab-646a-4460-a5a4-8a57e0c2085b
-    udp: true
-    tls: true
-    servername: r0.w-8.de5.net
-    sni: r0.w-8.de5.net
-    skip-cert-verify: false
-    alpn:
-      - http/1.1
-    client-fingerprint: chrome
-    network: ws
-    ws-opts:
-      path: /aIgcduFNcOhAuOC70
-      headers:
-        Host: r0.w-8.de5.net
-      v2ray-http-upgrade: true
-  - type: vless
-    name: youtube@资源分享师_263
-    server: 104.18.47.151
-    port: 443
-    uuid: 8d351be1-e2af-4d0d-84d2-0238b5c3382b
-    udp: true
-    tls: true
-    servername: hk5-cdn.xyn.lgbt
-    sni: hk5-cdn.xyn.lgbt
-    skip-cert-verify: false
-    client-fingerprint: chrome
-    network: ws
-    ws-opts:
-      path: /0e188904-0919-4ce7-b017-a83dfd14f308
-      headers:
-        Host: hk5-cdn.xyn.lgbt
-  - type: vless
-    name: youtube@资源分享师_267
-    server: 104.18.47.151
-    port: 443
-    uuid: 8d351be1-e2af-4d0d-84d2-0238b5c3382b
-    udp: true
-    tls: true
-    servername: jp4-cdn.nomtf.com
-    sni: jp4-cdn.nomtf.com
-    skip-cert-verify: false
-    client-fingerprint: chrome
-    network: ws
-    ws-opts:
-      path: /yn-jp-c31bb94b64f5a54d
-      headers:
-        Host: jp4-cdn.nomtf.com
-  - type: vless
-    name: youtube@资源分享师_268
-    server: 104.18.47.151
-    port: 443
-    uuid: 8d351be1-e2af-4d0d-84d2-0238b5c3382b
-    udp: true
-    tls: true
-    servername: jp7-cdn.rip.lgbt
-    sni: jp7-cdn.rip.lgbt
-    skip-cert-verify: false
-    client-fingerprint: chrome
-    network: ws
-    ws-opts:
-      path: /yn-osaka-92dc297651589d772d83a712
-      headers:
-        Host: jp7-cdn.rip.lgbt
-  - type: vless
-    name: youtube@资源分享师_271
-    server: 104.18.47.151
-    port: 443
-    uuid: 8d351be1-e2af-4d0d-84d2-0238b5c3382b
-    udp: true
-    tls: true
-    servername: hk3-cdn.nomtf.com
-    sni: hk3-cdn.nomtf.com
-    skip-cert-verify: false
-    client-fingerprint: chrome
-    network: ws
-    ws-opts:
-      path: /yn-c51a4c0aa4c1
-      headers:
-        Host: hk3-cdn.nomtf.com
-  - type: vless
-    name: 🇯🇵_日本_youtube@资源分享师_278
-    server: 13.196.179.169
-    port: 443
-    uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-    udp: true
-    tls: true
-    servername: jp3.yohototo.top
-    sni: jp3.yohototo.top
-    skip-cert-verify: false
-    client-fingerprint: unsafe
-    network: ws
-    ws-opts:
-      path: /tyxyws
-      headers:
-        Host: jp3.yohototo.top
-  - type: vless
-    name: youtube@资源分享师_285
-    server: g3.j-9.de5.net
-    port: 443
-    uuid: 978a52ab-646a-4460-a5a4-8a57e0c2085b
-    udp: true
-    tls: true
-    servername: g3.j-9.de5.net
-    sni: g3.j-9.de5.net
-    skip-cert-verify: false
-    alpn:
-      - http/1.1
-    client-fingerprint: chrome
-    network: ws
-    ws-opts:
-      path: /aIgcduFNcOhAuOC70
-      headers:
-        Host: g3.j-9.de5.net
-      v2ray-http-upgrade: true
-  - type: vless
-    name: youtube@资源分享师_288
-    server: r0.w-8.de5.net
-    port: 443
-    uuid: 978a52ab-646a-4460-a5a4-8a57e0c2085b
-    udp: true
-    tls: true
-    servername: r0.w-8.de5.net
-    sni: r0.w-8.de5.net
-    skip-cert-verify: false
-    alpn:
-      - h2
-      - http/1.1
-    client-fingerprint: chrome
-    network: grpc
-    grpc-opts:
-      grpc-service-name: NboAYZ3DXZpbcEwECTz4u
-  - type: vless
-    name: youtube@资源分享师_290
-    server: r8.w-8.de5.net
-    port: 443
-    uuid: 978a52ab-646a-4460-a5a4-8a57e0c2085b
-    udp: true
-    tls: true
-    servername: r8.w-8.de5.net
-    sni: r8.w-8.de5.net
-    skip-cert-verify: false
-    alpn:
-      - http/1.1
-    client-fingerprint: chrome
-    network: ws
-    ws-opts:
-      path: /cAZEFdwMKxCQ5Ururch94
-      headers:
-        Host: r8.w-8.de5.net
-      v2ray-http-upgrade: true
-  - type: vless
-    name: youtube@资源分享师_310
-    server: 104.18.47.151
-    port: 443
-    uuid: 8d351be1-e2af-4d0d-84d2-0238b5c3382b
-    udp: true
-    tls: true
-    servername: sj1-cdn.nomtf.com
-    sni: sj1-cdn.nomtf.com
-    skip-cert-verify: false
-    client-fingerprint: chrome
-    network: ws
-    ws-opts:
-      path: /yn-sjora-74cd07ae9705233325a79773
-      headers:
-        Host: sj1-cdn.nomtf.com
-  - type: vless
-    name: 🇳🇱_荷兰_youtube@资源分享师_313
-    server: 13.141.51.162
-    port: 443
-    uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
-    udp: true
-    tls: true
-    servername: 55661dt.nl9.hopnode.icu
-    sni: 55661dt.nl9.hopnode.icu
-    skip-cert-verify: false
-    client-fingerprint: firefox
-    reality-opts:
-      public-key: 9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY
-      short-id: e1fe01eaac657173
-  - type: vless
-    name: youtube@资源分享师_316
-    server: x3.j-9.de5.net
-    port: 443
-    uuid: 978a52ab-646a-4460-a5a4-8a57e0c2085b
-    udp: true
-    tls: true
-    servername: x3.j-9.de5.net
-    sni: x3.j-9.de5.net
-    skip-cert-verify: false
-    alpn:
-      - http/1.1
-    client-fingerprint: chrome
-    network: ws
-    ws-opts:
-      path: /aIgcduFNcOhAuOC70
-      headers:
-        Host: x3.j-9.de5.net
-      v2ray-http-upgrade: true
-  - type: vless
-    name: youtube@资源分享师_317
-    server: d8.j-9.de5.net
-    port: 443
-    uuid: 978a52ab-646a-4460-a5a4-8a57e0c2085b
-    udp: true
-    tls: true
-    servername: d8.j-9.de5.net
-    sni: d8.j-9.de5.net
-    skip-cert-verify: false
-    alpn:
-      - h2
-      - http/1.1
-    client-fingerprint: chrome
-    network: grpc
-    grpc-opts:
-      grpc-service-name: NboAYZ3DXZpbcEwECTz4u
-  - type: vless
-    name: youtube@资源分享师_322
-    server: r6.w-8.de5.net
-    port: 443
-    uuid: 978a52ab-646a-4460-a5a4-8a57e0c2085b
-    udp: true
-    tls: true
-    servername: r6.w-8.de5.net
-    sni: r6.w-8.de5.net
-    skip-cert-verify: false
-    alpn:
-      - http/1.1
-    client-fingerprint: chrome
-    network: ws
-    ws-opts:
-      path: /aIgcduFNcOhAuOC70
-      headers:
-        Host: r6.w-8.de5.net
-      v2ray-http-upgrade: true
-  - type: vless
-    name: youtube@资源分享师_327
-    server: n2.w-9.de5.net
-    port: 443
-    uuid: 978a52ab-646a-4460-a5a4-8a57e0c2085b
-    udp: true
-    tls: true
-    servername: n2.w-9.de5.net
-    sni: n2.w-9.de5.net
-    skip-cert-verify: false
-    alpn:
-      - h2
-      - http/1.1
-    client-fingerprint: chrome
-    network: grpc
-    grpc-opts:
-      grpc-service-name: 0z4HxFm7G8xMuoHSUKZKQSGPq
-  - type: vless
-    name: youtube@资源分享师_330
-    server: n1.w-8.de5.net
-    port: 443
-    uuid: 978a52ab-646a-4460-a5a4-8a57e0c2085b
-    udp: true
-    tls: true
-    servername: n1.w-8.de5.net
-    sni: n1.w-8.de5.net
-    skip-cert-verify: false
-    alpn:
-      - http/1.1
-    client-fingerprint: chrome
-    network: ws
-    ws-opts:
-      path: /aIgcduFNcOhAuOC70
-      headers:
-        Host: n1.w-8.de5.net
-      v2ray-http-upgrade: true
-  - type: vless
-    name: youtube@资源分享师_331
-    server: crazy.nursatkurylys.kz
-    port: 443
-    uuid: 83fa2b85-20ae-4905-ae8d-1f5487918612
-    udp: true
-    tls: true
-    servername: crazy.nursatkurylys.kz
-    sni: crazy.nursatkurylys.kz
-    skip-cert-verify: false
-    alpn:
-      - http/1.1
-    client-fingerprint: chrome
-    network: ws
-    ws-opts:
-      path: /api/v4/f9853951e81cad0a
-      headers:
-        Host: crazy.nursatkurylys.kz
-  - type: vless
-    name: youtube@资源分享师_332
-    server: r7.w-8.de5.net
-    port: 443
-    uuid: 978a52ab-646a-4460-a5a4-8a57e0c2085b
-    udp: true
-    tls: true
-    servername: r7.w-8.de5.net
-    sni: r7.w-8.de5.net
-    skip-cert-verify: false
-    alpn:
-      - http/1.1
-    client-fingerprint: chrome
-    network: ws
-    ws-opts:
-      path: /aIgcduFNcOhAuOC70
-      headers:
-        Host: r7.w-8.de5.net
-      v2ray-http-upgrade: true
-  - type: vless
-    name: youtube@资源分享师_336
-    server: r4.w-8.de5.net
-    port: 443
-    uuid: 978a52ab-646a-4460-a5a4-8a57e0c2085b
-    udp: true
-    tls: true
-    servername: r4.w-8.de5.net
-    sni: r4.w-8.de5.net
-    skip-cert-verify: false
-    alpn:
-      - h2
-      - http/1.1
-    client-fingerprint: chrome
-    network: grpc
-    grpc-opts:
-      grpc-service-name: 0z4HxFm7G8xMuoHSUKZKQSGPq
-  - type: vless
-    name: youtube@资源分享师_337
-    server: e8.w-8.de5.net
-    port: 443
-    uuid: 978a52ab-646a-4460-a5a4-8a57e0c2085b
-    udp: true
-    tls: true
-    servername: e8.w-8.de5.net
-    sni: e8.w-8.de5.net
-    skip-cert-verify: false
-    alpn:
-      - http/1.1
-    client-fingerprint: chrome
-    network: ws
-    ws-opts:
-      path: /cAZEFdwMKxCQ5Ururch94
-      headers:
-        Host: e8.w-8.de5.net
-      v2ray-http-upgrade: true
-  - type: vless
-    name: 🇩🇪_德国_youtube@资源分享师_338
+    name: 🇩🇪_德国_youtube@资源分享师_70
     server: 153.56.230.6
     port: 443
     uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
@@ -2419,90 +379,217 @@ proxies:
     grpc-opts:
       grpc-service-name: 99f2107b03f8
   - type: vless
-    name: youtube@资源分享师_340
-    server: r1.w-8.de5.net
+    name: 🇸🇨_塞舌尔_youtube@资源分享师_71
+    server: 196.242.10.27
+    port: 443
+    uuid: 2d6b68d0-8376-4338-8225-db1c8226a6eb
+    udp: true
+    tls: true
+    servername: 8d3887t.nl25.h1clayd.shop
+    sni: 8d3887t.nl25.h1clayd.shop
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: U7ImjCYEBT1tWOuNwz06qezlLVXsXDkcwVUKfIwV6BM
+      short-id: 3c32e1d148f1b29c
+  - type: vless
+    name: 🇲🇾_马来西亚_youtube@资源分享师_75
+    server: 216.173.67.59
+    port: 443
+    uuid: 4859c235-2530-4062-9a0b-ea859cbbf861
+    udp: true
+    tls: true
+    servername: 1.proxy2.us.ci.
+    sni: 1.proxy2.us.ci.
+    skip-cert-verify: false
+    alpn:
+      - h3
+      - h2
+      - http/1.1
+    client-fingerprint: ios
+    network: ws
+    ws-opts:
+      path: /?ed=2560
+      headers:
+        Host: 1.proxy2.us.ci.
+  - type: vless
+    name: 🇹🇭_泰国_youtube@资源分享师_79
+    server: 103.224.84.7
+    port: 443
+    uuid: 4859c235-2530-4062-9a0b-ea859cbbf861
+    udp: true
+    tls: true
+    servername: 1.proxy2.us.ci.
+    sni: 1.proxy2.us.ci.
+    skip-cert-verify: false
+    alpn:
+      - h3
+      - h2
+      - http/1.1
+    client-fingerprint: ios
+    network: ws
+    ws-opts:
+      path: /?ed=2560
+      headers:
+        Host: 1.proxy2.us.ci.
+  - type: vless
+    name: youtube@资源分享师_80
+    server: r0.w-8.de5.net
     port: 443
     uuid: 978a52ab-646a-4460-a5a4-8a57e0c2085b
     udp: true
     tls: true
-    servername: r1.w-8.de5.net
-    sni: r1.w-8.de5.net
+    servername: r0.w-8.de5.net
+    sni: r0.w-8.de5.net
+    skip-cert-verify: false
+    alpn:
+      - h2
+      - http/1.1
+    client-fingerprint: chrome
+    network: grpc
+    grpc-opts:
+      grpc-service-name: 0z4HxFm7G8xMuoHSUKZKQSGPq
+  - type: vless
+    name: 🇺🇸_美国_youtube@资源分享师_82
+    server: 203.88.115.20
+    port: 443
+    uuid: 4859c235-2530-4062-9a0b-ea859cbbf861
+    udp: true
+    tls: true
+    servername: 1.proxy2.us.ci.
+    sni: 1.proxy2.us.ci.
+    skip-cert-verify: false
+    alpn:
+      - h3
+      - h2
+      - http/1.1
+    client-fingerprint: ios
+    network: ws
+    ws-opts:
+      path: /?ed=2560
+      headers:
+        Host: 1.proxy2.us.ci.
+  - type: vless
+    name: 🇨🇱_智利_youtube@资源分享师_83
+    server: 148.116.110.12
+    port: 8443
+    uuid: 4859c235-2530-4062-9a0b-ea859cbbf861
+    udp: true
+    tls: true
+    servername: 1.proxy2.us.ci.
+    sni: 1.proxy2.us.ci.
+    skip-cert-verify: false
+    alpn:
+      - h3
+      - h2
+      - http/1.1
+    client-fingerprint: ios
+    network: ws
+    ws-opts:
+      path: /?ed=2560
+      headers:
+        Host: 1.proxy2.us.ci.
+  - type: vless
+    name: 🇦🇪_阿拉伯联合酋长国_youtube@资源分享师_85
+    server: 84.235.245.75
+    port: 8443
+    uuid: 4859c235-2530-4062-9a0b-ea859cbbf861
+    udp: true
+    tls: true
+    servername: 1.proxy2.us.ci.
+    sni: 1.proxy2.us.ci.
+    skip-cert-verify: false
+    alpn:
+      - h3
+      - h2
+      - http/1.1
+    client-fingerprint: ios
+    network: ws
+    ws-opts:
+      path: /?ed=2560
+      headers:
+        Host: 1.proxy2.us.ci.
+  - type: vless
+    name: 🇳🇱_荷兰_youtube@资源分享师_90
+    server: 192.142.46.123
+    port: 443
+    uuid: 4859c235-2530-4062-9a0b-ea859cbbf861
+    udp: true
+    tls: true
+    servername: 1.proxy2.us.ci.
+    sni: 1.proxy2.us.ci.
+    skip-cert-verify: false
+    alpn:
+      - h3
+      - h2
+      - http/1.1
+    client-fingerprint: ios
+    network: ws
+    ws-opts:
+      path: /?ed=2560
+      headers:
+        Host: 1.proxy2.us.ci.
+  - type: vless
+    name: 🇰🇿_哈萨克斯坦_youtube@资源分享师_91
+    server: 45.43.159.177
+    port: 443
+    uuid: 4859c235-2530-4062-9a0b-ea859cbbf861
+    udp: true
+    tls: true
+    servername: 1.proxy2.us.ci.
+    sni: 1.proxy2.us.ci.
+    skip-cert-verify: false
+    alpn:
+      - h3
+      - h2
+      - http/1.1
+    client-fingerprint: ios
+    network: ws
+    ws-opts:
+      path: /?ed=2560
+      headers:
+        Host: 1.proxy2.us.ci.
+  - type: vless
+    name: 🇪🇬_埃及_youtube@资源分享师_94
+    server: 38.54.59.70
+    port: 443
+    uuid: 4859c235-2530-4062-9a0b-ea859cbbf861
+    udp: true
+    tls: true
+    servername: 1.proxy2.us.ci.
+    sni: 1.proxy2.us.ci.
+    skip-cert-verify: false
+    alpn:
+      - h3
+      - h2
+      - http/1.1
+    client-fingerprint: ios
+    network: ws
+    ws-opts:
+      path: /?ed=2560
+      headers:
+        Host: 1.proxy2.us.ci.
+  - type: vless
+    name: youtube@资源分享师_95
+    server: v0.fi-9.ccwu.cc
+    port: 443
+    uuid: 12f1493e-d731-481d-848e-e4c5ecbcfcc6
+    udp: true
+    tls: true
+    servername: v0.fi-9.ccwu.cc
+    sni: v0.fi-9.ccwu.cc
     skip-cert-verify: false
     alpn:
       - http/1.1
     client-fingerprint: chrome
     network: ws
     ws-opts:
-      path: /aIgcduFNcOhAuOC70
+      path: /q9WtwvD6zYYH36n
       headers:
-        Host: r1.w-8.de5.net
+        Host: v0.fi-9.ccwu.cc
       v2ray-http-upgrade: true
   - type: vless
-    name: youtube@资源分享师_342
-    server: t1.w-8.de5.net
-    port: 443
-    uuid: 978a52ab-646a-4460-a5a4-8a57e0c2085b
-    udp: true
-    tls: true
-    servername: t1.w-8.de5.net
-    sni: t1.w-8.de5.net
-    skip-cert-verify: false
-    alpn:
-      - h2
-      - http/1.1
-    client-fingerprint: chrome
-    network: grpc
-    grpc-opts:
-      grpc-service-name: NboAYZ3DXZpbcEwECTz4u
-  - type: vless
-    name: youtube@资源分享师_344
-    server: r2.w-8.de5.net
-    port: 443
-    uuid: 978a52ab-646a-4460-a5a4-8a57e0c2085b
-    udp: true
-    tls: true
-    servername: r2.w-8.de5.net
-    sni: r2.w-8.de5.net
-    skip-cert-verify: false
-    alpn:
-      - h2
-      - http/1.1
-    client-fingerprint: chrome
-    network: grpc
-    grpc-opts:
-      grpc-service-name: NboAYZ3DXZpbcEwECTz4u
-  - type: vless
-    name: 🇺🇸_美国_youtube@资源分享师_345
-    server: 103.17.203.116
-    port: 443
-    uuid: 696a23e6-12b3-43e6-bdfe-e5c0a9d21242
-    flow: xtls-rprx-vision
-    udp: true
-    tls: true
-    servername: pl02.stillgrid.net
-    sni: pl02.stillgrid.net
-    skip-cert-verify: false
-    client-fingerprint: firefox
-    reality-opts:
-      public-key: qTqup8CcM30uUD6WZItyftJnC_BF7R8HGGTjlWRXHSo
-      short-id: 54e6b22bb76580ce
-  - type: vless
-    name: 🇺🇸_美国_youtube@资源分享师_346
-    server: pl02.stillgrid.net
-    port: 443
-    uuid: 696a23e6-12b3-43e6-bdfe-e5c0a9d21242
-    flow: xtls-rprx-vision
-    udp: true
-    tls: true
-    servername: pl02.stillgrid.net
-    sni: pl02.stillgrid.net
-    skip-cert-verify: false
-    client-fingerprint: firefox
-    reality-opts:
-      public-key: qTqup8CcM30uUD6WZItyftJnC_BF7R8HGGTjlWRXHSo
-      short-id: 54e6b22bb76580ce
-  - type: vless
-    name: 🇷🇺_俄罗斯_youtube@资源分享师_352
+    name: 🇷🇺_俄罗斯_youtube@资源分享师_96
     server: 45.15.179.54
     port: 443
     uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
@@ -2516,24 +603,153 @@ proxies:
       public-key: I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo
       short-id: 0b7a02ad3ef5b4e3
   - type: vless
-    name: youtube@资源分享师_354
-    server: r3.w-8.de5.net
+    name: youtube@资源分享师_99
+    server: v4.fi-9.ccwu.cc
     port: 443
-    uuid: 978a52ab-646a-4460-a5a4-8a57e0c2085b
+    uuid: 12f1493e-d731-481d-848e-e4c5ecbcfcc6
     udp: true
     tls: true
-    servername: r3.w-8.de5.net
-    sni: r3.w-8.de5.net
+    servername: v4.fi-9.ccwu.cc
+    sni: v4.fi-9.ccwu.cc
     skip-cert-verify: false
     alpn:
-      - h2
       - http/1.1
     client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: /KLERC0A9j2LhhX7
+      headers:
+        Host: v4.fi-9.ccwu.cc
+      v2ray-http-upgrade: true
+  - type: vless
+    name: youtube@资源分享师_100
+    server: g5.fi-9.ccwu.cc
+    port: 443
+    uuid: 12f1493e-d731-481d-848e-e4c5ecbcfcc6
+    udp: true
+    tls: true
+    servername: g5.fi-9.ccwu.cc
+    sni: g5.fi-9.ccwu.cc
+    skip-cert-verify: false
+    alpn:
+      - http/1.1
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: /q9WtwvD6zYYH36n
+      headers:
+        Host: g5.fi-9.ccwu.cc
+      v2ray-http-upgrade: true
+  - type: vless
+    name: 🇧🇪_比利时_youtube@资源分享师_101
+    server: 35.241.172.224
+    port: 443
+    uuid: 4859c235-2530-4062-9a0b-ea859cbbf861
+    udp: true
+    tls: true
+    servername: 1.proxy2.us.ci.
+    sni: 1.proxy2.us.ci.
+    skip-cert-verify: false
+    alpn:
+      - h3
+      - h2
+      - http/1.1
+    client-fingerprint: ios
+    network: ws
+    ws-opts:
+      path: /?ed=2560
+      headers:
+        Host: 1.proxy2.us.ci.
+  - type: vless
+    name: 🇹🇼_台湾_youtube@资源分享师_102
+    server: 85.237.207.141
+    port: 443
+    uuid: 4859c235-2530-4062-9a0b-ea859cbbf861
+    udp: true
+    tls: true
+    servername: 1.proxy2.us.ci.
+    sni: 1.proxy2.us.ci.
+    skip-cert-verify: false
+    alpn:
+      - h3
+      - h2
+      - http/1.1
+    client-fingerprint: ios
+    network: ws
+    ws-opts:
+      path: /?ed=2560
+      headers:
+        Host: 1.proxy2.us.ci.
+  - type: vless
+    name: 🇸🇬_新加坡_youtube@资源分享师_103
+    server: 209.97.175.102
+    port: 443
+    uuid: 4859c235-2530-4062-9a0b-ea859cbbf861
+    udp: true
+    tls: true
+    servername: 1.proxy2.us.ci.
+    sni: 1.proxy2.us.ci.
+    skip-cert-verify: false
+    alpn:
+      - h3
+      - h2
+      - http/1.1
+    client-fingerprint: ios
+    network: ws
+    ws-opts:
+      path: /?ed=2560
+      headers:
+        Host: 1.proxy2.us.ci.
+  - type: vless
+    name: 🇸🇪_瑞典_youtube@资源分享师_104
+    server: 89.22.232.140
+    port: 8443
+    uuid: 4859c235-2530-4062-9a0b-ea859cbbf861
+    udp: true
+    tls: true
+    servername: 1.proxy2.us.ci.
+    sni: 1.proxy2.us.ci.
+    skip-cert-verify: false
+    alpn:
+      - h3
+      - h2
+      - http/1.1
+    client-fingerprint: ios
+    network: ws
+    ws-opts:
+      path: /?ed=2560
+      headers:
+        Host: 1.proxy2.us.ci.
+  - type: vless
+    name: 🇺🇸_美国_youtube@资源分享师_105
+    server: 222.167.237.236
+    port: 443
+    uuid: c8e7e1f9-64b3-41bf-a3f8-43bf297137b5
+    udp: true
+    tls: true
+    servername: tansy-crest.cdn.cachefleet.com
+    sni: tansy-crest.cdn.cachefleet.com
+    skip-cert-verify: false
+    client-fingerprint: qq
     network: grpc
     grpc-opts:
-      grpc-service-name: NboAYZ3DXZpbcEwECTz4u
+      grpc-service-name: 3fa1cdac1830d911
   - type: vless
-    name: 🇪🇪_爱沙尼亚_youtube@资源分享师_355
+    name: 🇳🇱_荷兰_youtube@资源分享师_106
+    server: 135.126.12.213
+    port: 443
+    uuid: cf4bb54a-7b88-4edf-962b-8068c7ecfffa
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: ogbudcl.physics.rest
+    sni: ogbudcl.physics.rest
+    skip-cert-verify: false
+    reality-opts:
+      public-key: CeFYjQBVOcTpdQDQJagTY55Vdei_XP0BqSNvmXo6RlE
+      short-id: bbfacb80d49c72ba
+  - type: vless
+    name: 🇪🇪_爱沙尼亚_youtube@资源分享师_107
     server: 77.83.198.35
     port: 443
     uuid: 69c4d58e-b232-4668-97d7-b43d96b739fb
@@ -2547,25 +763,72 @@ proxies:
     reality-opts:
       public-key: zb7e7wBLOKv3Ow-N1KB15TKVTB886ZPsigbK-25h0TA
       short-id: ade1cf236f098397
-  - type: vless
-    name: youtube@资源分享师_356
-    server: f5.w-2.de5.net
-    port: 443
-    uuid: 2150219e-b4fa-461e-8d78-ff1db3f05184
+  - type: trojan
+    name: 🇺🇸_美国_youtube@资源分享师_108
+    server: sclass-c2.catcat321.com
+    port: 20003
+    password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
     udp: true
     tls: true
-    servername: f5.w-2.de5.net
-    sni: f5.w-2.de5.net
+    servername: hk.catxstar.com
+    sni: hk.catxstar.com
+    skip-cert-verify: false
+  - type: vless
+    name: 🇷🇺_俄罗斯_youtube@资源分享师_109
+    server: 45.92.143.22
+    port: 443
+    uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+    udp: true
+    tls: true
+    servername: 95e489t.pl17.hopnode.icu
+    sni: 95e489t.pl17.hopnode.icu
+    skip-cert-verify: false
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: tLuVW5LqFhQhjS23o7qxFzBABF_wqm_IOz_G9oKcoz4
+      short-id: 1463e3da6fb051f8
+  - type: vless
+    name: youtube@资源分享师_110
+    server: 104.17.145.43
+    port: 443
+    uuid: 4859c235-2530-4062-9a0b-ea859cbbf861
+    udp: true
+    tls: true
+    servername: 1.proxy2.us.ci.
+    sni: 1.proxy2.us.ci.
     skip-cert-verify: false
     alpn:
+      - h3
       - h2
       - http/1.1
-    client-fingerprint: chrome
-    network: grpc
-    grpc-opts:
-      grpc-service-name: ZCriNkDOZju7o6
+    client-fingerprint: ios
+    network: ws
+    ws-opts:
+      path: /?ed=2560
+      headers:
+        Host: 1.proxy2.us.ci.
   - type: vless
-    name: 🇷🇺_俄罗斯_youtube@资源分享师_359
+    name: 🇵🇭_菲律宾_youtube@资源分享师_111
+    server: 111.125.75.92
+    port: 443
+    uuid: 4859c235-2530-4062-9a0b-ea859cbbf861
+    udp: true
+    tls: true
+    servername: 1.proxy2.us.ci.
+    sni: 1.proxy2.us.ci.
+    skip-cert-verify: false
+    alpn:
+      - h3
+      - h2
+      - http/1.1
+    client-fingerprint: ios
+    network: ws
+    ws-opts:
+      path: /?ed=2560
+      headers:
+        Host: 1.proxy2.us.ci.
+  - type: vless
+    name: 🇷🇺_俄罗斯_youtube@资源分享师_112
     server: 45.92.143.22
     port: 443
     uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
@@ -2578,32 +841,754 @@ proxies:
       public-key: tLuVW5LqFhQhjS23o7qxFzBABF_wqm_IOz_G9oKcoz4
       short-id: 1463e3da6fb051f8
   - type: vless
-    name: youtube@资源分享师_363
-    server: 104.18.47.151
-    port: 443
-    uuid: 8d351be1-e2af-4d0d-84d2-0238b5c3382b
+    name: 🇪🇪_爱沙尼亚_youtube@资源分享师_113
+    server: 5.45.119.170
+    port: 8443
+    uuid: 4859c235-2530-4062-9a0b-ea859cbbf861
     udp: true
     tls: true
-    servername: tw4-cdn.nomtf.com
-    sni: tw4-cdn.nomtf.com
+    servername: 1.proxy2.us.ci.
+    sni: 1.proxy2.us.ci.
     skip-cert-verify: false
+    alpn:
+      - h3
+      - h2
+      - http/1.1
+    client-fingerprint: ios
+    network: ws
+    ws-opts:
+      path: /?ed=2560
+      headers:
+        Host: 1.proxy2.us.ci.
+  - type: vless
+    name: 🇩🇪_德国_youtube@资源分享师_114
+    server: 179.254.166.3
+    port: 443
+    uuid: 1c8a8bf6-f6a6-40a4-a573-4db5010b2bd2
+    udp: true
+    tls: true
+    servername: graphregion.cleanfoodshop.org
+    sni: graphregion.cleanfoodshop.org
+    skip-cert-verify: false
+    client-fingerprint: firefox
+    network: grpc
+    grpc-opts:
+      grpc-service-name: /grpc.reflection.v1alpha.ServerReflection/ServerReflectionInfo/
+  - type: vless
+    name: 🇷🇺_俄罗斯_youtube@资源分享师_115
+    server: 188.120.242.217
+    port: 2053
+    uuid: 4859c235-2530-4062-9a0b-ea859cbbf861
+    udp: true
+    tls: true
+    servername: 1.proxy2.us.ci.
+    sni: 1.proxy2.us.ci.
+    skip-cert-verify: false
+    alpn:
+      - h3
+      - h2
+      - http/1.1
+    client-fingerprint: ios
+    network: ws
+    ws-opts:
+      path: /?ed=2560
+      headers:
+        Host: 1.proxy2.us.ci.
+  - type: vless
+    name: 🇩🇪_德国_youtube@资源分享师_116
+    server: 89.208.96.174
+    port: 443
+    uuid: 4859c235-2530-4062-9a0b-ea859cbbf861
+    udp: true
+    tls: true
+    servername: 1.proxy2.us.ci.
+    sni: 1.proxy2.us.ci.
+    skip-cert-verify: false
+    alpn:
+      - h3
+      - h2
+      - http/1.1
+    client-fingerprint: ios
+    network: ws
+    ws-opts:
+      path: /?ed=2560
+      headers:
+        Host: 1.proxy2.us.ci.
+  - type: vless
+    name: 🇮🇹_意大利_youtube@资源分享师_117
+    server: 172.238.238.203
+    port: 2053
+    uuid: 4859c235-2530-4062-9a0b-ea859cbbf861
+    udp: true
+    tls: true
+    servername: 1.proxy2.us.ci.
+    sni: 1.proxy2.us.ci.
+    skip-cert-verify: false
+    alpn:
+      - h3
+      - h2
+      - http/1.1
+    client-fingerprint: ios
+    network: ws
+    ws-opts:
+      path: /?ed=2560
+      headers:
+        Host: 1.proxy2.us.ci.
+  - type: vless
+    name: youtube@资源分享师_119
+    server: mskmmg.dynv6.net
+    port: 443
+    uuid: 31bb50c4-06cf-43f0-a599-71cc3e76dc10
+    udp: true
+    tls: true
+    servername: mskmmg.dynv6.net
+    sni: mskmmg.dynv6.net
+    skip-cert-verify: false
+    network: ws
+    ws-opts:
+      path: /ws-msk-de
+      headers:
+        Host: mskmmg.dynv6.net
+  - type: vless
+    name: 🇺🇸_美国_youtube@资源分享师_120
+    server: 187.55.160.52
+    port: 443
+    uuid: 7ea5cbf3-79eb-40f2-98d1-d50e51a6e3e5
+    udp: true
+    tls: true
+    servername: thistle-reach.cdn.cachefleet.com
+    sni: thistle-reach.cdn.cachefleet.com
+    skip-cert-verify: false
+    alpn:
+      - h2
+    client-fingerprint: qq
+    network: grpc
+    grpc-opts:
+      grpc-service-name: 67h2o3erm0t9imsj
+  - type: vless
+    name: 🇺🇸_美国_youtube@资源分享师_121
+    server: 129.159.84.71
+    port: 443
+    uuid: 4859c235-2530-4062-9a0b-ea859cbbf861
+    udp: true
+    tls: true
+    servername: 1.proxy2.us.ci.
+    sni: 1.proxy2.us.ci.
+    skip-cert-verify: false
+    alpn:
+      - h3
+      - h2
+      - http/1.1
+    client-fingerprint: ios
+    network: ws
+    ws-opts:
+      path: /?ed=2560
+      headers:
+        Host: 1.proxy2.us.ci.
+  - type: vless
+    name: 🇦🇺_澳大利亚_youtube@资源分享师_123
+    server: 45.32.243.13
+    port: 443
+    uuid: 4859c235-2530-4062-9a0b-ea859cbbf861
+    udp: true
+    tls: true
+    servername: 1.proxy2.us.ci.
+    sni: 1.proxy2.us.ci.
+    skip-cert-verify: false
+    alpn:
+      - h3
+      - h2
+      - http/1.1
+    client-fingerprint: ios
+    network: ws
+    ws-opts:
+      path: /?ed=2560
+      headers:
+        Host: 1.proxy2.us.ci.
+  - type: vless
+    name: 🇺🇦_乌克兰_youtube@资源分享师_124
+    server: 173.242.63.235
+    port: 8443
+    uuid: 4859c235-2530-4062-9a0b-ea859cbbf861
+    udp: true
+    tls: true
+    servername: 1.proxy2.us.ci.
+    sni: 1.proxy2.us.ci.
+    skip-cert-verify: false
+    alpn:
+      - h3
+      - h2
+      - http/1.1
+    client-fingerprint: ios
+    network: ws
+    ws-opts:
+      path: /?ed=2560
+      headers:
+        Host: 1.proxy2.us.ci.
+  - type: vless
+    name: 🇫🇷_法国_youtube@资源分享师_125
+    server: 147.90.14.132
+    port: 443
+    uuid: 92e8d9dc-8e3b-4f81-a278-d18c6bf1b962
+    udp: true
+    tls: true
+    servername: app-base-njw3ky.pages.dev
+    sni: app-base-njw3ky.pages.dev
+    skip-cert-verify: false
+    network: ws
+    ws-opts:
+      path: /ws?ip=147.90.14.132:443
+      headers:
+        Host: app-base-njw3ky.pages.dev
+  - type: vless
+    name: 🇱🇻_拉脱维亚_youtube@资源分享师_126
+    server: 31.56.197.205
+    port: 443
+    uuid: 4859c235-2530-4062-9a0b-ea859cbbf861
+    udp: true
+    tls: true
+    servername: 1.proxy2.us.ci.
+    sni: 1.proxy2.us.ci.
+    skip-cert-verify: false
+    alpn:
+      - h3
+      - h2
+      - http/1.1
+    client-fingerprint: ios
+    network: ws
+    ws-opts:
+      path: /?ed=2560
+      headers:
+        Host: 1.proxy2.us.ci.
+  - type: vless
+    name: 🇷🇸_塞尔维亚_youtube@资源分享师_127
+    server: 38.180.100.80
+    port: 443
+    uuid: 4859c235-2530-4062-9a0b-ea859cbbf861
+    udp: true
+    tls: true
+    servername: 1.proxy2.us.ci.
+    sni: 1.proxy2.us.ci.
+    skip-cert-verify: false
+    alpn:
+      - h3
+      - h2
+      - http/1.1
+    client-fingerprint: ios
+    network: ws
+    ws-opts:
+      path: /?ed=2560
+      headers:
+        Host: 1.proxy2.us.ci.
+  - type: vless
+    name: 🇪🇪_爱沙尼亚_youtube@资源分享师_128
+    server: 212.2.36.103
+    port: 443
+    uuid: 6b15d456-3843-411d-9812-da7a57df4e0a
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: e9cc2et.se-p1.hopnode.icu
+    sni: e9cc2et.se-p1.hopnode.icu
+    skip-cert-verify: false
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: UAsWDaUPLWQszABVQZP4REXqUilr7ML7cuy0jE1ZvT8
+      short-id: a712c20c9ae9fc24
+  - type: vless
+    name: 🇸🇬_新加坡_youtube@资源分享师_129
+    server: 66.90.116.135
+    port: 443
+    uuid: 6b9aec02-7ea9-4760-bbfa-738341571e01
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: www.apple.com
+    sni: www.apple.com
+    skip-cert-verify: false
+    client-fingerprint: safari
+    reality-opts:
+      public-key: lRT7oW-CFYOSZ6xr-e3vF4eMb1ieDO05vTpO0CA18wI
+      short-id: 3694f3a8e358a29d
+  - type: vless
+    name: 🇸🇬_新加坡_youtube@资源分享师_130
+    server: 161.118.198.6
+    port: 8443
+    uuid: 4859c235-2530-4062-9a0b-ea859cbbf861
+    udp: true
+    tls: true
+    servername: 1.proxy2.us.ci.
+    sni: 1.proxy2.us.ci.
+    skip-cert-verify: false
+    alpn:
+      - h3
+      - h2
+      - http/1.1
+    client-fingerprint: ios
+    network: ws
+    ws-opts:
+      path: /?ed=2560
+      headers:
+        Host: 1.proxy2.us.ci.
+  - type: vless
+    name: 🇸🇬_新加坡_youtube@资源分享师_131
+    server: 168.138.186.126
+    port: 443
+    uuid: 4859c235-2530-4062-9a0b-ea859cbbf861
+    udp: true
+    tls: true
+    servername: 1.proxy2.us.ci.
+    sni: 1.proxy2.us.ci.
+    skip-cert-verify: false
+    alpn:
+      - h3
+      - h2
+      - http/1.1
+    client-fingerprint: ios
+    network: ws
+    ws-opts:
+      path: /?ed=2560
+      headers:
+        Host: 1.proxy2.us.ci.
+  - type: vless
+    name: 🇲🇽_墨西哥_youtube@资源分享师_132
+    server: 216.238.78.167
+    port: 443
+    uuid: 4859c235-2530-4062-9a0b-ea859cbbf861
+    udp: true
+    tls: true
+    servername: 1.proxy2.us.ci.
+    sni: 1.proxy2.us.ci.
+    skip-cert-verify: false
+    alpn:
+      - h3
+      - h2
+      - http/1.1
+    client-fingerprint: ios
+    network: ws
+    ws-opts:
+      path: /?ed=2560
+      headers:
+        Host: 1.proxy2.us.ci.
+  - type: vless
+    name: 🇸🇦_沙特阿拉伯_youtube@资源分享师_133
+    server: 185.253.118.139
+    port: 443
+    uuid: 4859c235-2530-4062-9a0b-ea859cbbf861
+    udp: true
+    tls: true
+    servername: 1.proxy2.us.ci.
+    sni: 1.proxy2.us.ci.
+    skip-cert-verify: false
+    alpn:
+      - h3
+      - h2
+      - http/1.1
+    client-fingerprint: ios
+    network: ws
+    ws-opts:
+      path: /?ed=2560
+      headers:
+        Host: 1.proxy2.us.ci.
+  - type: vless
+    name: 🇸🇬_新加坡_youtube@资源分享师_134
+    server: 116.251.216.12
+    port: 8443
+    uuid: 4859c235-2530-4062-9a0b-ea859cbbf861
+    udp: true
+    tls: true
+    servername: 1.proxy2.us.ci.
+    sni: 1.proxy2.us.ci.
+    skip-cert-verify: false
+    alpn:
+      - h3
+      - h2
+      - http/1.1
+    client-fingerprint: ios
+    network: ws
+    ws-opts:
+      path: /?ed=2560
+      headers:
+        Host: 1.proxy2.us.ci.
+  - type: vless
+    name: 🇺🇸_美国_youtube@资源分享师_135
+    server: 66.154.101.223
+    port: 443
+    uuid: 4859c235-2530-4062-9a0b-ea859cbbf861
+    udp: true
+    tls: true
+    servername: 1.proxy2.us.ci.
+    sni: 1.proxy2.us.ci.
+    skip-cert-verify: false
+    alpn:
+      - h3
+      - h2
+      - http/1.1
+    client-fingerprint: ios
+    network: ws
+    ws-opts:
+      path: /?ed=2560
+      headers:
+        Host: 1.proxy2.us.ci.
+  - type: vless
+    name: 🇩🇪_德国_youtube@资源分享师_137
+    server: 37.221.195.86
+    port: 443
+    uuid: 4859c235-2530-4062-9a0b-ea859cbbf861
+    udp: true
+    tls: true
+    servername: 1.proxy2.us.ci.
+    sni: 1.proxy2.us.ci.
+    skip-cert-verify: false
+    alpn:
+      - h3
+      - h2
+      - http/1.1
+    client-fingerprint: ios
+    network: ws
+    ws-opts:
+      path: /?ed=2560
+      headers:
+        Host: 1.proxy2.us.ci.
+  - type: vless
+    name: 🇰🇷_韩国_youtube@资源分享师_138
+    server: 64.176.230.50
+    port: 443
+    uuid: 4859c235-2530-4062-9a0b-ea859cbbf861
+    udp: true
+    tls: true
+    servername: 1.proxy2.us.ci.
+    sni: 1.proxy2.us.ci.
+    skip-cert-verify: false
+    alpn:
+      - h3
+      - h2
+      - http/1.1
+    client-fingerprint: ios
+    network: ws
+    ws-opts:
+      path: /?ed=2560
+      headers:
+        Host: 1.proxy2.us.ci.
+  - type: vless
+    name: 🇩🇪_德国_youtube@资源分享师_139
+    server: 159.69.179.81
+    port: 443
+    uuid: 4859c235-2530-4062-9a0b-ea859cbbf861
+    udp: true
+    tls: true
+    servername: 1.proxy2.us.ci.
+    sni: 1.proxy2.us.ci.
+    skip-cert-verify: false
+    alpn:
+      - h3
+      - h2
+      - http/1.1
+    client-fingerprint: ios
+    network: ws
+    ws-opts:
+      path: /?ed=2560
+      headers:
+        Host: 1.proxy2.us.ci.
+  - type: vless
+    name: 🇩🇰_丹麦_youtube@资源分享师_140
+    server: 193.180.211.92
+    port: 8443
+    uuid: 4859c235-2530-4062-9a0b-ea859cbbf861
+    udp: true
+    tls: true
+    servername: 1.proxy2.us.ci.
+    sni: 1.proxy2.us.ci.
+    skip-cert-verify: false
+    alpn:
+      - h3
+      - h2
+      - http/1.1
+    client-fingerprint: ios
+    network: ws
+    ws-opts:
+      path: /?ed=2560
+      headers:
+        Host: 1.proxy2.us.ci.
+  - type: vless
+    name: 🇩🇪_德国_youtube@资源分享师_141
+    server: 51.195.60.99
+    port: 8443
+    uuid: 4859c235-2530-4062-9a0b-ea859cbbf861
+    udp: true
+    tls: true
+    servername: 1.proxy2.us.ci.
+    sni: 1.proxy2.us.ci.
+    skip-cert-verify: false
+    alpn:
+      - h3
+      - h2
+      - http/1.1
+    client-fingerprint: ios
+    network: ws
+    ws-opts:
+      path: /?ed=2560
+      headers:
+        Host: 1.proxy2.us.ci.
+  - type: vless
+    name: 🇩🇪_德国_youtube@资源分享师_142
+    server: 139.162.173.194
+    port: 8443
+    uuid: 4859c235-2530-4062-9a0b-ea859cbbf861
+    udp: true
+    tls: true
+    servername: 1.proxy2.us.ci.
+    sni: 1.proxy2.us.ci.
+    skip-cert-verify: false
+    alpn:
+      - h3
+      - h2
+      - http/1.1
+    client-fingerprint: ios
+    network: ws
+    ws-opts:
+      path: /?ed=2560
+      headers:
+        Host: 1.proxy2.us.ci.
+  - type: vless
+    name: 🇫🇷_法国_youtube@资源分享师_143
+    server: 147.90.14.132
+    port: 443
+    uuid: 92e8d9dc-8e3b-4f81-a278-d18c6bf1b962
+    udp: true
+    tls: true
+    servername: app-base-njw3ky.pages.dev
+    sni: app-base-njw3ky.pages.dev
+    skip-cert-verify: false
+    alpn:
+      - http/1.1
     client-fingerprint: chrome
     network: ws
     ws-opts:
-      path: /3dadff189ce11bcf3ba5f65b4ebd18f08133
+      path: /ws?ip=147.90.14.132:443
       headers:
-        Host: tw4-cdn.nomtf.com
-  - type: hysteria2
-    name: 🇹🇼_台湾_youtube@资源分享师_365
-    server: 114.26.110.193
-    port: 23202
-    password: 8d351be1-e2af-4d0d-84d2-0238b5c3382b
+        Host: app-base-njw3ky.pages.dev
+  - type: vless
+    name: 🇺🇸_美国_youtube@资源分享师_144
+    server: 72.56.53.26
+    port: 443
+    uuid: 1b7f90cf-1fb9-4457-892a-a4c4eef01a9b
+    flow: xtls-rprx-vision
     udp: true
-    servername: tw5.mtf.llc
-    sni: tw5.mtf.llc
+    tls: true
+    servername: status74.killershop.shop
+    sni: status74.killershop.shop
+    skip-cert-verify: false
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: JC22U77q6jkMdLSaJHu21s8dhQ-eVqhEYU2zVWmUgR8
+      short-id: 1b2a3f
+  - type: vless
+    name: 🇺🇸_美国_youtube@资源分享师_145
+    server: 185.221.22.239
+    port: 2053
+    uuid: 4859c235-2530-4062-9a0b-ea859cbbf861
+    udp: true
+    tls: true
+    servername: 1.proxy2.us.ci.
+    sni: 1.proxy2.us.ci.
+    skip-cert-verify: false
+    alpn:
+      - h3
+      - h2
+      - http/1.1
+    client-fingerprint: ios
+    network: ws
+    ws-opts:
+      path: /?ed=2560
+      headers:
+        Host: 1.proxy2.us.ci.
+  - type: vless
+    name: 🇯🇵_日本_youtube@资源分享师_146
+    server: 167.179.99.0
+    port: 443
+    uuid: 4859c235-2530-4062-9a0b-ea859cbbf861
+    udp: true
+    tls: true
+    servername: 1.proxy2.us.ci.
+    sni: 1.proxy2.us.ci.
+    skip-cert-verify: false
+    alpn:
+      - h3
+      - h2
+      - http/1.1
+    client-fingerprint: ios
+    network: ws
+    ws-opts:
+      path: /?ed=2560
+      headers:
+        Host: 1.proxy2.us.ci.
+  - type: vless
+    name: 🇯🇵_日本_youtube@资源分享师_147
+    server: 202.182.118.182
+    port: 443
+    uuid: 4859c235-2530-4062-9a0b-ea859cbbf861
+    udp: true
+    tls: true
+    servername: 1.proxy2.us.ci.
+    sni: 1.proxy2.us.ci.
+    skip-cert-verify: false
+    alpn:
+      - h3
+      - h2
+      - http/1.1
+    client-fingerprint: ios
+    network: ws
+    ws-opts:
+      path: /?ed=2560
+      headers:
+        Host: 1.proxy2.us.ci.
+  - type: vless
+    name: youtube@资源分享师_148
+    server: 104.17.22.231
+    port: 443
+    uuid: 4859c235-2530-4062-9a0b-ea859cbbf861
+    udp: true
+    tls: true
+    servername: 1.proxy2.us.ci.
+    sni: 1.proxy2.us.ci.
+    skip-cert-verify: false
+    alpn:
+      - h3
+      - h2
+      - http/1.1
+    client-fingerprint: ios
+    network: ws
+    ws-opts:
+      path: /?ed=2560
+      headers:
+        Host: 1.proxy2.us.ci.
+  - type: vless
+    name: 🇩🇪_德国_youtube@资源分享师_149
+    server: 130.78.23.12
+    port: 443
+    uuid: 2b884bbc-5674-4360-a782-62189b5ec314
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: de3.global-cdn.org
+    sni: de3.global-cdn.org
+    skip-cert-verify: false
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: bg_o5_i-5MSy-t3CB3iyqIeI8Uqyy_wTP2kheJCXngg
+      short-id: f7d0420b8ab26060
+  - type: vless
+    name: 🇺🇸_美国_youtube@资源分享师_150
+    server: 149.248.5.223
+    port: 443
+    uuid: 4859c235-2530-4062-9a0b-ea859cbbf861
+    udp: true
+    tls: true
+    servername: 1.proxy2.us.ci.
+    sni: 1.proxy2.us.ci.
+    skip-cert-verify: false
+    alpn:
+      - h3
+      - h2
+      - http/1.1
+    client-fingerprint: ios
+    network: ws
+    ws-opts:
+      path: /?ed=2560
+      headers:
+        Host: 1.proxy2.us.ci.
+  - type: vless
+    name: 🇰🇷_韩国_youtube@资源分享师_151
+    server: 141.164.44.60
+    port: 2053
+    uuid: 4859c235-2530-4062-9a0b-ea859cbbf861
+    udp: true
+    tls: true
+    servername: 1.proxy2.us.ci.
+    sni: 1.proxy2.us.ci.
+    skip-cert-verify: false
+    alpn:
+      - h3
+      - h2
+      - http/1.1
+    client-fingerprint: ios
+    network: ws
+    ws-opts:
+      path: /?ed=2560
+      headers:
+        Host: 1.proxy2.us.ci.
+  - type: vless
+    name: 🇰🇷_韩国_youtube@资源分享师_152
+    server: 140.245.70.145
+    port: 443
+    uuid: 4859c235-2530-4062-9a0b-ea859cbbf861
+    udp: true
+    tls: true
+    servername: 1.proxy2.us.ci.
+    sni: 1.proxy2.us.ci.
+    skip-cert-verify: false
+    alpn:
+      - h3
+      - h2
+      - http/1.1
+    client-fingerprint: ios
+    network: ws
+    ws-opts:
+      path: /?ed=2560
+      headers:
+        Host: 1.proxy2.us.ci.
+  - type: vless
+    name: 🇯🇵_日本_youtube@资源分享师_153
+    server: 167.148.6.161
+    port: 2083
+    uuid: 4859c235-2530-4062-9a0b-ea859cbbf861
+    udp: true
+    tls: true
+    servername: 1.proxy2.us.ci.
+    sni: 1.proxy2.us.ci.
+    skip-cert-verify: false
+    alpn:
+      - h3
+      - h2
+      - http/1.1
+    client-fingerprint: ios
+    network: ws
+    ws-opts:
+      path: /?ed=2560
+      headers:
+        Host: 1.proxy2.us.ci.
+  - type: vless
+    name: 🇸🇬_新加坡_youtube@资源分享师_154
+    server: 159.223.88.166
+    port: 443
+    uuid: 4859c235-2530-4062-9a0b-ea859cbbf861
+    udp: true
+    tls: true
+    servername: 1.proxy2.us.ci.
+    sni: 1.proxy2.us.ci.
+    skip-cert-verify: false
+    alpn:
+      - h3
+      - h2
+      - http/1.1
+    client-fingerprint: ios
+    network: ws
+    ws-opts:
+      path: /?ed=2560
+      headers:
+        Host: 1.proxy2.us.ci.
+  - type: ss
+    name: 🇫🇷_法国_youtube@资源分享师_156
+    server: 13.36.234.143
+    port: 443
+    password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
+    cipher: 2022-blake3-chacha20-poly1305
+    udp: true
+    tls: false
     skip-cert-verify: false
   - type: trojan
-    name: 🇫🇮_芬兰_youtube@资源分享师_366
+    name: 🇫🇮_芬兰_youtube@资源分享师_157
     server: 31.77.138.59
     port: 443
     password: wmE07TDrSE4z1-c6weJurQP827HLp6wQ
@@ -2619,36 +1604,594 @@ proxies:
     grpc-opts:
       grpc-service-name: ajv
   - type: vless
-    name: 🇮🇷_伊朗_youtube@资源分享师_370
-    server: login.arakphone.ir
-    port: 13323
-    uuid: f5e7246e-cadf-41d7-b34e-3729e45daa3e
-    udp: true
-    tls: true
-    servername: farsroid.ir
-    sni: farsroid.ir
-    skip-cert-verify: false
-    client-fingerprint: chrome
-    reality-opts:
-      public-key: xYXiowxhfgwNogSMqKj_TsGB8xJ7mMcXqJPkWnxhj2o
-      short-id: f1702e9ba388719d
-  - type: vless
-    name: 🇵🇱_波兰_youtube@资源分享师_371
-    server: 185.223.57.105
+    name: 🇷🇺_俄罗斯_youtube@资源分享师_158
+    server: 95.129.236.149
     port: 443
-    uuid: 6b6348fa-990e-4911-ae5d-69e8341ab831
+    uuid: 6bdb99f8-ff57-48de-bc83-f81339e95337
     udp: true
     tls: true
-    servername: b7fc52g.fi16.safetunn.shop
-    sni: b7fc52g.fi16.safetunn.shop
+    servername: d.nehtar.ru
+    sni: d.nehtar.ru
+    skip-cert-verify: false
+    alpn:
+      - http/1.1
+    client-fingerprint: firefox
+    network: ws
+    ws-opts:
+      path: /gateway/v1/ws/ed538a1fa54bd54fb14352a847675357
+  - type: vless
+    name: 🇺🇸_美国_youtube@资源分享师_160
+    server: 8cc3e3t.us12.safetunn.shop
+    port: 443
+    uuid: 45e66283-51ea-4184-8104-bef27b73b989
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: 8cc3e3t.us12.safetunn.shop
+    sni: 8cc3e3t.us12.safetunn.shop
     skip-cert-verify: false
     client-fingerprint: firefox
     reality-opts:
-      public-key: gNzfcjuvYxhC5lvUYrr_c4g4PvM0P8fHPU2onruZWTo
-      short-id: 7876171ef1d2a639
+      public-key: 7rABrs8l4TeQlyUefECf3FZ4nj4qoTIM8lsgKQ6UpjI
+      short-id: 0fce982486ad9e62
+  - type: vless
+    name: 🇸🇪_瑞典_youtube@资源分享师_161
+    server: 136.148.219.215
+    port: 443
+    uuid: d15522ca-4673-47a8-8b05-fdbb00cc2ab1
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: samtalsrum.mooo.com
+    sni: samtalsrum.mooo.com
+    skip-cert-verify: false
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: W_Gh2SipeptUT6nDrxghHTWJRx4Je0A0VWEa3GZZmDc
+  - type: vless
+    name: 🇪🇪_爱沙尼亚_youtube@资源分享师_162
+    server: 6ae0866f.fi23.hopnode.icu
+    port: 443
+    uuid: bb64b41e-e4f8-4ebd-a83d-310fb5543068
+    udp: true
+    tls: true
+    servername: 6ae0866f.fi23.hopnode.icu
+    sni: 6ae0866f.fi23.hopnode.icu
+    skip-cert-verify: false
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: DdqsZ4b8RxJZDLRrHM6tk5uWTGgUzJ7FvutGA-aUFgc
+      short-id: 235fd2228a7b1a19
+  - type: vless
+    name: 🇫🇷_法国_youtube@资源分享师_163
+    server: 213.199.57.127
+    port: 2087
+    uuid: 0f82d566-1273-43c5-a73c-229997b3b4b0
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: blog.api.www.cloudflare.com
+    sni: blog.api.www.cloudflare.com
+    skip-cert-verify: false
+    reality-opts:
+      public-key: Y8U3PhV0K8jT4PBHq-rhCA4eUtOXa1CNB9waCvZbZSc
+      short-id: "42"
+  - type: vless
+    name: 🇷🇺_俄罗斯_youtube@资源分享师_165
+    server: 168.113.137.79
+    port: 443
+    uuid: 3e58f3a5-aac5-44a9-8187-ef13de47d5e7
+    udp: true
+    tls: true
+    servername: ledger79.illustrates.help
+    sni: ledger79.illustrates.help
+    skip-cert-verify: false
+    alpn:
+      - http/1.1
+    client-fingerprint: firefox
+    network: ws
+    ws-opts:
+      path: /api/ledger/v79-nl
+  - type: vless
+    name: 🇩🇪_德国_youtube@资源分享师_167
+    server: xray-vless.apps.opsily.com
+    port: 443
+    uuid: 9c4e1a7b-3f2d-4b8e-9a1c-6d5e4f3a2b10
+    udp: true
+    tls: true
+    servername: xray-vless.apps.opsily.com
+    sni: xray-vless.apps.opsily.com
+    skip-cert-verify: false
+    network: ws
+    ws-opts:
+      path: /vless
+      headers:
+        Host: xray-vless.apps.opsily.com
+  - type: vless
+    name: 🇨🇾_塞浦路斯_youtube@资源分享师_168
+    server: 185.177.73.146
+    port: 443
+    uuid: d5e99617-9ced-4ce6-b245-b29fbde535da
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: www.apple.com
+    sni: www.apple.com
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: 1lERL4boE60Mi0KCBiv-awcVb46_n_n1ksO7wSZhPGg
+      short-id: 288eaa92
+  - type: vless
+    name: 🇳🇱_荷兰_youtube@资源分享师_171
+    server: 5.253.59.103
+    port: 8445
+    uuid: dc91f927-57de-49ea-9d8a-b53a764270b2
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: nl03.oasisv.su
+    sni: nl03.oasisv.su
+    skip-cert-verify: false
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: mv_C6anmb0xLo3au9iO2ScAXg6VUM2e-44mRk76yhhs
+      short-id: e632bdae512b4ccc
+  - type: vless
+    name: 🇮🇷_伊朗_youtube@资源分享师_172
+    server: ser4.plasmoon.ir
+    port: 2070
+    uuid: 01af98a1-d636-45ef-91f7-379392b89d82
+    udp: true
+    tls: true
+    servername: tun2.plasmoon.ir
+    sni: tun2.plasmoon.ir
+    skip-cert-verify: false
+    alpn:
+      - http/1.1
+    client-fingerprint: chrome
+  - type: vless
+    name: 🇩🇪_德国_youtube@资源分享师_174
+    server: 1y1q6-de2.happy-cozy.com
+    port: 443
+    uuid: b8eeb3e8-0049-5247-e2d1-cc1f3bb81928
+    udp: true
+    tls: true
+    servername: deepl.com
+    sni: deepl.com
+    skip-cert-verify: false
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: 7cpxvlf8aR8zwd5mTky86J0oR135SJZ6u6FV59S_SSU
+      short-id: 0b13a6123f41
+  - type: ss
+    name: 🇬🇧_英国_youtube@资源分享师_175
+    server: 3.8.116.72
+    port: 443
+    password: Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
+    cipher: 2022-blake3-chacha20-poly1305
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: 🇬🇧_英国_youtube@资源分享师_176
+    server: 18.133.222.237
+    port: 443
+    password: Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
+    cipher: 2022-blake3-chacha20-poly1305
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: vless
+    name: 🇵🇱_波兰_youtube@资源分享师_177
+    server: 45.198.0.244
+    port: 443
+    uuid: 7eade002-2405-43cd-8702-7c17e78ecbf7
+    udp: true
+    tls: true
+    servername: dl.google.com
+    sni: dl.google.com
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: FiuQgYIDbCD-XwIkJSRNRmzUAlxx2rhfeYgTQlE9mX4
     network: grpc
     grpc-opts:
-      grpc-service-name: a27238d690f1
+      grpc-service-name: grpc
+  - type: vless
+    name: 🇹🇷_土耳其_youtube@资源分享师_178
+    server: opdhly.salamatradio.net
+    port: 443
+    uuid: c3dd00b4-6701-45de-8491-8988bf22d0d2
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: addons.mozilla.org
+    sni: addons.mozilla.org
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: 7-zzxpMNgtLd8Q1pO2nNlncfEi3SZssv5Co1geCu_x0
+      short-id: b9efe110be803f58
+  - type: vless
+    name: 🇺🇸_美国_youtube@资源分享师_179
+    server: 3.16.49.81
+    port: 443
+    uuid: a3277de0-392b-4a9d-baad-17e60cf159b4
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: www.speedtest.net
+    sni: www.speedtest.net
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: 6fHYpU3VUfIpecHwrzQceUUatcirBbb0mQI1Jxy8n0w
+      short-id: 4225256f
+  - type: vless
+    name: 🇷🇺_俄罗斯_youtube@资源分享师_180
+    server: 194.113.106.211
+    port: 20115
+    uuid: 9900b5a6-b584-433b-80f9-6fb63cf28a1d
+    udp: true
+    tls: true
+    servername: multilocation.voskvpn.ru
+    sni: multilocation.voskvpn.ru
+    skip-cert-verify: false
+    alpn:
+      - h2
+    client-fingerprint: firefox
+    network: grpc
+    grpc-opts:
+      grpc-service-name: vosk-grpc
+  - type: vless
+    name: 🇪🇪_爱沙尼亚_youtube@资源分享师_181
+    server: 77.83.198.35
+    port: 443
+    uuid: 69c4d58e-b232-4668-97d7-b43d96b739fb
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: 6a64d6t.pl5.hopnode.icu
+    sni: 6a64d6t.pl5.hopnode.icu
+    skip-cert-verify: false
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: zb7e7wBLOKv3Ow-N1KB15TKVTB886ZPsigbK-25h0TA
+      short-id: ade1cf236f098397
+  - type: vless
+    name: 🇷🇺_俄罗斯_youtube@资源分享师_182
+    server: 87.242.127.127
+    port: 15297
+    uuid: 5b1501f6-e7a5-4a36-b9bc-ee7c883d5c84
+    udp: true
+    tls: true
+    servername: it.amplik.net
+    sni: it.amplik.net
+    skip-cert-verify: false
+    alpn:
+      - h2
+      - http/1.1
+    client-fingerprint: firefox
+    network: grpc
+    grpc-opts:
+      grpc-service-name: grpc
+  - type: vless
+    name: 🇸🇨_塞舌尔_youtube@资源分享师_183
+    server: 196.196.148.85
+    port: 443
+    uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+    udp: true
+    tls: true
+    servername: 5d0319t.nl7.h1clayd.click
+    sni: 5d0319t.nl7.h1clayd.click
+    skip-cert-verify: false
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
+      short-id: 361d0dd59c70516f
+  - type: vless
+    name: 🇪🇪_爱沙尼亚_youtube@资源分享师_184
+    server: 95.85.245.229
+    port: 8444
+    uuid: e8a2d53f-82e9-4f80-ba5b-9157e2e57184
+    udp: true
+    tls: true
+    servername: ya.ru
+    sni: ya.ru
+    skip-cert-verify: false
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: -LZWvYUr-ooypUACWUpguwauiXF1WgyVGHzM6rgxfHc
+      short-id: 1bf4bd6267db4810
+    network: grpc
+    grpc-opts:
+      grpc-service-name: k7f3qx9api
+  - type: vless
+    name: 🇳🇱_荷兰_youtube@资源分享师_185
+    server: 185.231.204.17
+    port: 443
+    uuid: e91a08fa-f796-45e9-a55d-a9c814ccb556
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: luka.roytg.com
+    sni: luka.roytg.com
+    skip-cert-verify: false
+    client-fingerprint: randomized
+    reality-opts:
+      public-key: RhT89A03PdRQI1KKYAOjJXB5MCELz4EK7RoSEmzTNXY
+      short-id: 9a43d4d2b2c7a253
+  - type: vless
+    name: 🇳🇱_荷兰_youtube@资源分享师_186
+    server: 13.141.51.162
+    port: 443
+    uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
+    udp: true
+    tls: true
+    servername: 55661dt.nl9.hopnode.icu
+    sni: 55661dt.nl9.hopnode.icu
+    skip-cert-verify: false
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: 9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY
+      short-id: e1fe01eaac657173
+  - type: vless
+    name: 🇩🇪_德国_youtube@资源分享师_187
+    server: 130.78.23.12
+    port: 443
+    uuid: 2b884bbc-5674-4360-a782-62189b5ec314
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: de3.global-cdn.org
+    sni: de3.global-cdn.org
+    skip-cert-verify: false
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: bg_o5_i-5MSy-t3CB3iyqIeI8Uqyy_wTP2kheJCXngg
+      short-id: f7d0420b8ab26060
+  - type: vless
+    name: 🇩🇪_德国_youtube@资源分享师_188
+    server: 212.17.225.65
+    port: 443
+    uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: ger10.starmy.store
+    sni: ger10.starmy.store
+    skip-cert-verify: false
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: KASPzF7HJ8RvVh__wZLlxOTjBAe0hht2T1Tof-Ib3Bw
+      short-id: 7a0120ca0e48b68d
+  - type: vless
+    name: 🇩🇪_德国_youtube@资源分享师_189
+    server: 153.56.229.45
+    port: 443
+    uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+    udp: true
+    tls: true
+    servername: db66aft.ch1.h1clayd.click
+    sni: db66aft.ch1.h1clayd.click
+    skip-cert-verify: false
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: a2q7VwSkDG3F08gwMePswHnrmklQmTRx37KPIg4H2FY
+      short-id: 8e80a263986b5eac
+  - type: ss
+    name: 🇮🇹_意大利_youtube@资源分享师_190
+    server: 202.50.253.90
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: 🇮🇹_意大利_youtube@资源分享师_191
+    server: 202.50.253.81
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: 🇮🇹_意大利_youtube@资源分享师_192
+    server: 202.50.253.18
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: vless
+    name: 🇸🇪_瑞典_youtube@资源分享师_193
+    server: 136.148.219.215
+    port: 443
+    uuid: d15522ca-4673-47a8-8b05-fdbb00cc2ab1
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: samtalsrum.mooo.com
+    sni: samtalsrum.mooo.com
+    skip-cert-verify: false
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: W_Gh2SipeptUT6nDrxghHTWJRx4Je0A0VWEa3GZZmDc
+  - type: vless
+    name: 🇪🇪_爱沙尼亚_youtube@资源分享师_194
+    server: 212.2.36.103
+    port: 443
+    uuid: 6b15d456-3843-411d-9812-da7a57df4e0a
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: e9cc2et.se-p1.hopnode.icu
+    sni: e9cc2et.se-p1.hopnode.icu
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: UAsWDaUPLWQszABVQZP4REXqUilr7ML7cuy0jE1ZvT8
+      short-id: a712c20c9ae9fc24
+  - type: ss
+    name: 🇮🇹_意大利_youtube@资源分享师_195
+    server: 202.50.253.36
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: vless
+    name: 🇪🇪_爱沙尼亚_youtube@资源分享师_196
+    server: 77.83.198.35
+    port: 443
+    uuid: 69c4d58e-b232-4668-97d7-b43d96b739fb
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: 6a64d6t.pl5.hopnode.icu
+    sni: 6a64d6t.pl5.hopnode.icu
+    skip-cert-verify: false
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: zb7e7wBLOKv3Ow-N1KB15TKVTB886ZPsigbK-25h0TA
+      short-id: ade1cf236f098397
+  - type: vless
+    name: 🇪🇪_爱沙尼亚_youtube@资源分享师_197
+    server: 89.150.40.253
+    port: 443
+    uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+    udp: true
+    tls: true
+    servername: c2a3fcg.de27.hopnode.icu
+    sni: c2a3fcg.de27.hopnode.icu
+    skip-cert-verify: false
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: l9xUk5kMSafuW-cA6mn1lGqS4cgIL58RP-zv90C3j1s
+      short-id: 54a479e84023e8c0
+    network: grpc
+    grpc-opts:
+      grpc-service-name: 7b9452553f64
+  - type: ss
+    name: 🇮🇹_意大利_youtube@资源分享师_198
+    server: 202.50.253.63
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: 🇮🇹_意大利_youtube@资源分享师_199
+    server: 202.50.253.72
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: 🇮🇹_意大利_youtube@资源分享师_200
+    server: 202.50.253.99
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: 🇮🇹_意大利_youtube@资源分享师_201
+    server: 202.50.253.54
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: 🇮🇹_意大利_youtube@资源分享师_202
+    server: 202.50.253.27
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: vless
+    name: 🇸🇨_塞舌尔_youtube@资源分享师_203
+    server: 196.196.148.187
+    port: 443
+    uuid: 55bd4521-3f45-4749-9855-6f37d0140984
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: 33999at.de22.hopnode.icu
+    sni: 33999at.de22.hopnode.icu
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: HTvcrX7gBbvxwZ_0Ok-P8fB_3tYJI_AxdnLi6qzpW2Q
+      short-id: 217d9020b82aa769
+  - type: ss
+    name: 🇮🇹_意大利_youtube@资源分享师_204
+    server: 202.50.253.45
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: vless
+    name: 🇷🇺_俄罗斯_youtube@资源分享师_205
+    server: 45.92.143.22
+    port: 443
+    uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+    udp: true
+    tls: true
+    servername: 95e489t.pl17.hopnode.icu
+    sni: 95e489t.pl17.hopnode.icu
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: tLuVW5LqFhQhjS23o7qxFzBABF_wqm_IOz_G9oKcoz4
+      short-id: 1463e3da6fb051f8
+  - type: vless
+    name: 🇸🇨_塞舌尔_youtube@资源分享师_206
+    server: 196.196.148.234
+    port: 443
+    uuid: 45e66283-51ea-4184-8104-bef27b73b989
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: 8cc3e3t.us12.safetunn.shop
+    sni: 8cc3e3t.us12.safetunn.shop
+    skip-cert-verify: false
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: 7rABrs8l4TeQlyUefECf3FZ4nj4qoTIM8lsgKQ6UpjI
+      short-id: 0fce982486ad9e62
+  - type: vless
+    name: 🇩🇪_德国_youtube@资源分享师_207
+    server: 153.56.230.6
+    port: 443
+    uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+    udp: true
+    tls: true
+    servername: 0592efg.us8.h1clayd.click
+    sni: 0592efg.us8.h1clayd.click
+    skip-cert-verify: false
+    client-fingerprint: edge
+    reality-opts:
+      public-key: cO3wYHISTeorXcM8ffaDCDdqZ-olBQL-GyZqb-W7rTk
+      short-id: bd8f712209a9c283
+    network: grpc
+    grpc-opts:
+      grpc-service-name: 99f2107b03f8
 proxy-groups:
   - name: 🚀 节点选择
     type: select
@@ -2656,334 +2199,270 @@ proxy-groups:
       - ♻️ 自动选择
       - DIRECT
       - 🇭🇰_香港_youtube@资源分享师_01
-      - 🇭🇰_香港_youtube@资源分享师_05
-      - 🇹🇼_台湾_youtube@资源分享师_06
-      - 🇹🇼_台湾_youtube@资源分享师_07
-      - 🇹🇼_台湾_youtube@资源分享师_09
-      - 🇹🇼_台湾_youtube@资源分享师_10
-      - 🇭🇰_香港_youtube@资源分享师_11
-      - 🇰🇷_韩国_youtube@资源分享师_16
-      - 🇯🇵_日本_youtube@资源分享师_18
-      - 🇹🇼_台湾_youtube@资源分享师_19
-      - 🇩🇪_德国_youtube@资源分享师_20
-      - 🇺🇸_美国_youtube@资源分享师_21
-      - 🇫🇷_法国_youtube@资源分享师_22
-      - 🇩🇪_德国_youtube@资源分享师_23
-      - 🇩🇪_德国_youtube@资源分享师_24
-      - 🇩🇪_德国_youtube@资源分享师_25
-      - 🇺🇸_美国_youtube@资源分享师_26
-      - 🇺🇸_美国_youtube@资源分享师_27
-      - 🇮🇶_伊拉克_youtube@资源分享师_28
-      - 🇩🇪_德国_youtube@资源分享师_29
-      - 🇩🇪_德国_youtube@资源分享师_30
-      - 🇬🇧_英国_youtube@资源分享师_31
-      - 🇸🇬_新加坡_youtube@资源分享师_32
-      - 🇩🇪_德国_youtube@资源分享师_33
-      - 🇵🇱_波兰_youtube@资源分享师_35
-      - youtube@资源分享师_36
-      - youtube@资源分享师_37
-      - 🇸🇪_瑞典_youtube@资源分享师_38
-      - 🇦🇱_阿尔巴尼亚_youtube@资源分享师_39
-      - 🇩🇪_德国_youtube@资源分享师_41
-      - 🇺🇸_美国_youtube@资源分享师_42
-      - youtube@资源分享师_43
-      - youtube@资源分享师_44
-      - 🇺🇸_美国_youtube@资源分享师_45
-      - youtube@资源分享师_46
-      - youtube@资源分享师_47
-      - 🇭🇰_香港_youtube@资源分享师_48
-      - youtube@资源分享师_49
-      - 🇺🇸_美国_youtube@资源分享师_51
-      - 🇩🇪_德国_youtube@资源分享师_52
-      - 🇷🇺_俄罗斯_youtube@资源分享师_53
-      - 🇺🇸_美国_youtube@资源分享师_54
-      - youtube@资源分享师_55
-      - youtube@资源分享师_56
-      - youtube@资源分享师_58
-      - 🇳🇱_荷兰_youtube@资源分享师_59
-      - 🇩🇪_德国_youtube@资源分享师_60
-      - 🇯🇵_日本_youtube@资源分享师_61
-      - youtube@资源分享师_62
-      - youtube@资源分享师_63
-      - 🇩🇪_德国_youtube@资源分享师_64
-      - youtube@资源分享师_65
-      - 🇺🇸_美国_youtube@资源分享师_66
-      - youtube@资源分享师_67
-      - 🇺🇸_美国_youtube@资源分享师_68
-      - youtube@资源分享师_69
-      - youtube@资源分享师_70
-      - youtube@资源分享师_71
-      - 🇯🇵_日本_youtube@资源分享师_72
-      - 🇷🇺_俄罗斯_youtube@资源分享师_73
-      - youtube@资源分享师_74
-      - 🇩🇪_德国_youtube@资源分享师_76
-      - youtube@资源分享师_77
-      - youtube@资源分享师_79
+      - 🇦🇱_阿尔巴尼亚_youtube@资源分享师_02
+      - 🇸🇬_新加坡_youtube@资源分享师_03
+      - 🇩🇪_德国_youtube@资源分享师_09
+      - 🇩🇪_德国_youtube@资源分享师_10
+      - 🇸🇬_新加坡_youtube@资源分享师_12
+      - 🇩🇪_德国_youtube@资源分享师_13
+      - 🇯🇵_日本_youtube@资源分享师_16
+      - 🇩🇪_德国_youtube@资源分享师_17
+      - 🇺🇸_美国_youtube@资源分享师_18
+      - 🇷🇺_俄罗斯_youtube@资源分享师_22
+      - 🇳🇱_荷兰_youtube@资源分享师_28
+      - 🇱🇹_立陶宛_youtube@资源分享师_29
+      - 🇸🇨_塞舌尔_youtube@资源分享师_33
+      - 🇬🇪_格鲁吉亚_youtube@资源分享师_46
+      - 🇺🇸_美国_youtube@资源分享师_52
+      - 🇩🇪_德国_youtube@资源分享师_54
+      - 🇸🇨_塞舌尔_youtube@资源分享师_59
+      - youtube@资源分享师_68
+      - 🇩🇪_德国_youtube@资源分享师_70
+      - 🇸🇨_塞舌尔_youtube@资源分享师_71
+      - 🇲🇾_马来西亚_youtube@资源分享师_75
+      - 🇹🇭_泰国_youtube@资源分享师_79
       - youtube@资源分享师_80
-      - youtube@资源分享师_81
-      - youtube@资源分享师_82
-      - youtube@资源分享师_84
-      - youtube@资源分享师_85
-      - 🇳🇱_荷兰_youtube@资源分享师_86
-      - 🇩🇪_德国_youtube@资源分享师_87
-      - youtube@资源分享师_89
-      - youtube@资源分享师_90
-      - youtube@资源分享师_92
-      - youtube@资源分享师_93
-      - 🇳🇱_荷兰_youtube@资源分享师_94
+      - 🇺🇸_美国_youtube@资源分享师_82
+      - 🇨🇱_智利_youtube@资源分享师_83
+      - 🇦🇪_阿拉伯联合酋长国_youtube@资源分享师_85
+      - 🇳🇱_荷兰_youtube@资源分享师_90
+      - 🇰🇿_哈萨克斯坦_youtube@资源分享师_91
+      - 🇪🇬_埃及_youtube@资源分享师_94
       - youtube@资源分享师_95
-      - youtube@资源分享师_97
+      - 🇷🇺_俄罗斯_youtube@资源分享师_96
       - youtube@资源分享师_99
       - youtube@资源分享师_100
-      - youtube@资源分享师_101
-      - youtube@资源分享师_102
-      - youtube@资源分享师_103
-      - youtube@资源分享师_104
-      - 🇪🇪_爱沙尼亚_youtube@资源分享师_105
-      - youtube@资源分享师_107
-      - youtube@资源分享师_109
+      - 🇧🇪_比利时_youtube@资源分享师_101
+      - 🇹🇼_台湾_youtube@资源分享师_102
+      - 🇸🇬_新加坡_youtube@资源分享师_103
+      - 🇸🇪_瑞典_youtube@资源分享师_104
+      - 🇺🇸_美国_youtube@资源分享师_105
+      - 🇳🇱_荷兰_youtube@资源分享师_106
+      - 🇪🇪_爱沙尼亚_youtube@资源分享师_107
+      - 🇺🇸_美国_youtube@资源分享师_108
+      - 🇷🇺_俄罗斯_youtube@资源分享师_109
       - youtube@资源分享师_110
-      - 🇩🇪_德国_youtube@资源分享师_111
-      - 🇷🇺_俄罗斯_youtube@资源分享师_114
-      - youtube@资源分享师_117
-      - 🇷🇺_俄罗斯_youtube@资源分享师_118
-      - 🇸🇨_塞舌尔_youtube@资源分享师_119
-      - 🇩🇪_德国_youtube@资源分享师_121
-      - 🇷🇺_俄罗斯_youtube@资源分享师_124
-      - youtube@资源分享师_126
-      - youtube@资源分享师_127
-      - youtube@资源分享师_129
-      - 🇫🇮_芬兰_youtube@资源分享师_130
-      - youtube@资源分享师_131
-      - youtube@资源分享师_132
-      - youtube@资源分享师_138
-      - youtube@资源分享师_141
-      - youtube@资源分享师_144
-      - 🇩🇪_德国_youtube@资源分享师_147
+      - 🇵🇭_菲律宾_youtube@资源分享师_111
+      - 🇷🇺_俄罗斯_youtube@资源分享师_112
+      - 🇪🇪_爱沙尼亚_youtube@资源分享师_113
+      - 🇩🇪_德国_youtube@资源分享师_114
+      - 🇷🇺_俄罗斯_youtube@资源分享师_115
+      - 🇩🇪_德国_youtube@资源分享师_116
+      - 🇮🇹_意大利_youtube@资源分享师_117
+      - youtube@资源分享师_119
+      - 🇺🇸_美国_youtube@资源分享师_120
+      - 🇺🇸_美国_youtube@资源分享师_121
+      - 🇦🇺_澳大利亚_youtube@资源分享师_123
+      - 🇺🇦_乌克兰_youtube@资源分享师_124
+      - 🇫🇷_法国_youtube@资源分享师_125
+      - 🇱🇻_拉脱维亚_youtube@资源分享师_126
+      - 🇷🇸_塞尔维亚_youtube@资源分享师_127
+      - 🇪🇪_爱沙尼亚_youtube@资源分享师_128
+      - 🇸🇬_新加坡_youtube@资源分享师_129
+      - 🇸🇬_新加坡_youtube@资源分享师_130
+      - 🇸🇬_新加坡_youtube@资源分享师_131
+      - 🇲🇽_墨西哥_youtube@资源分享师_132
+      - 🇸🇦_沙特阿拉伯_youtube@资源分享师_133
+      - 🇸🇬_新加坡_youtube@资源分享师_134
+      - 🇺🇸_美国_youtube@资源分享师_135
+      - 🇩🇪_德国_youtube@资源分享师_137
+      - 🇰🇷_韩国_youtube@资源分享师_138
+      - 🇩🇪_德国_youtube@资源分享师_139
+      - 🇩🇰_丹麦_youtube@资源分享师_140
+      - 🇩🇪_德国_youtube@资源分享师_141
+      - 🇩🇪_德国_youtube@资源分享师_142
+      - 🇫🇷_法国_youtube@资源分享师_143
+      - 🇺🇸_美国_youtube@资源分享师_144
+      - 🇺🇸_美国_youtube@资源分享师_145
+      - 🇯🇵_日本_youtube@资源分享师_146
+      - 🇯🇵_日本_youtube@资源分享师_147
+      - youtube@资源分享师_148
+      - 🇩🇪_德国_youtube@资源分享师_149
       - 🇺🇸_美国_youtube@资源分享师_150
-      - youtube@资源分享师_155
-      - youtube@资源分享师_156
-      - 🇮🇷_伊朗_youtube@资源分享师_157
-      - 🇰🇷_韩国_youtube@资源分享师_158
-      - youtube@资源分享师_162
-      - youtube@资源分享师_165
-      - 🇸🇨_塞舌尔_youtube@资源分享师_169
-      - 🇩🇪_德国_youtube@资源分享师_184
+      - 🇰🇷_韩国_youtube@资源分享师_151
+      - 🇰🇷_韩国_youtube@资源分享师_152
+      - 🇯🇵_日本_youtube@资源分享师_153
+      - 🇸🇬_新加坡_youtube@资源分享师_154
+      - 🇫🇷_法国_youtube@资源分享师_156
+      - 🇫🇮_芬兰_youtube@资源分享师_157
+      - 🇷🇺_俄罗斯_youtube@资源分享师_158
+      - 🇺🇸_美国_youtube@资源分享师_160
+      - 🇸🇪_瑞典_youtube@资源分享师_161
+      - 🇪🇪_爱沙尼亚_youtube@资源分享师_162
+      - 🇫🇷_法国_youtube@资源分享师_163
+      - 🇷🇺_俄罗斯_youtube@资源分享师_165
+      - 🇩🇪_德国_youtube@资源分享师_167
+      - 🇨🇾_塞浦路斯_youtube@资源分享师_168
+      - 🇳🇱_荷兰_youtube@资源分享师_171
+      - 🇮🇷_伊朗_youtube@资源分享师_172
+      - 🇩🇪_德国_youtube@资源分享师_174
+      - 🇬🇧_英国_youtube@资源分享师_175
+      - 🇬🇧_英国_youtube@资源分享师_176
+      - 🇵🇱_波兰_youtube@资源分享师_177
+      - 🇹🇷_土耳其_youtube@资源分享师_178
+      - 🇺🇸_美国_youtube@资源分享师_179
+      - 🇷🇺_俄罗斯_youtube@资源分享师_180
+      - 🇪🇪_爱沙尼亚_youtube@资源分享师_181
+      - 🇷🇺_俄罗斯_youtube@资源分享师_182
+      - 🇸🇨_塞舌尔_youtube@资源分享师_183
+      - 🇪🇪_爱沙尼亚_youtube@资源分享师_184
+      - 🇳🇱_荷兰_youtube@资源分享师_185
+      - 🇳🇱_荷兰_youtube@资源分享师_186
+      - 🇩🇪_德国_youtube@资源分享师_187
       - 🇩🇪_德国_youtube@资源分享师_188
-      - 🇷🇺_俄罗斯_youtube@资源分享师_201
-      - youtube@资源分享师_205
-      - youtube@资源分享师_209
-      - youtube@资源分享师_210
-      - youtube@资源分享师_217
-      - youtube@资源分享师_224
-      - youtube@资源分享师_229
-      - youtube@资源分享师_242
-      - youtube@资源分享师_248
-      - youtube@资源分享师_250
-      - 🇸🇨_塞舌尔_youtube@资源分享师_256
-      - youtube@资源分享师_259
-      - youtube@资源分享师_260
-      - youtube@资源分享师_263
-      - youtube@资源分享师_267
-      - youtube@资源分享师_268
-      - youtube@资源分享师_271
-      - 🇯🇵_日本_youtube@资源分享师_278
-      - youtube@资源分享师_285
-      - youtube@资源分享师_288
-      - youtube@资源分享师_290
-      - youtube@资源分享师_310
-      - 🇳🇱_荷兰_youtube@资源分享师_313
-      - youtube@资源分享师_316
-      - youtube@资源分享师_317
-      - youtube@资源分享师_322
-      - youtube@资源分享师_327
-      - youtube@资源分享师_330
-      - youtube@资源分享师_331
-      - youtube@资源分享师_332
-      - youtube@资源分享师_336
-      - youtube@资源分享师_337
-      - 🇩🇪_德国_youtube@资源分享师_338
-      - youtube@资源分享师_340
-      - youtube@资源分享师_342
-      - youtube@资源分享师_344
-      - 🇺🇸_美国_youtube@资源分享师_345
-      - 🇺🇸_美国_youtube@资源分享师_346
-      - 🇷🇺_俄罗斯_youtube@资源分享师_352
-      - youtube@资源分享师_354
-      - 🇪🇪_爱沙尼亚_youtube@资源分享师_355
-      - youtube@资源分享师_356
-      - 🇷🇺_俄罗斯_youtube@资源分享师_359
-      - youtube@资源分享师_363
-      - 🇹🇼_台湾_youtube@资源分享师_365
-      - 🇫🇮_芬兰_youtube@资源分享师_366
-      - 🇮🇷_伊朗_youtube@资源分享师_370
-      - 🇵🇱_波兰_youtube@资源分享师_371
+      - 🇩🇪_德国_youtube@资源分享师_189
+      - 🇮🇹_意大利_youtube@资源分享师_190
+      - 🇮🇹_意大利_youtube@资源分享师_191
+      - 🇮🇹_意大利_youtube@资源分享师_192
+      - 🇸🇪_瑞典_youtube@资源分享师_193
+      - 🇪🇪_爱沙尼亚_youtube@资源分享师_194
+      - 🇮🇹_意大利_youtube@资源分享师_195
+      - 🇪🇪_爱沙尼亚_youtube@资源分享师_196
+      - 🇪🇪_爱沙尼亚_youtube@资源分享师_197
+      - 🇮🇹_意大利_youtube@资源分享师_198
+      - 🇮🇹_意大利_youtube@资源分享师_199
+      - 🇮🇹_意大利_youtube@资源分享师_200
+      - 🇮🇹_意大利_youtube@资源分享师_201
+      - 🇮🇹_意大利_youtube@资源分享师_202
+      - 🇸🇨_塞舌尔_youtube@资源分享师_203
+      - 🇮🇹_意大利_youtube@资源分享师_204
+      - 🇷🇺_俄罗斯_youtube@资源分享师_205
+      - 🇸🇨_塞舌尔_youtube@资源分享师_206
+      - 🇩🇪_德国_youtube@资源分享师_207
   - name: ♻️ 自动选择
     type: url-test
     proxies:
       - 🇭🇰_香港_youtube@资源分享师_01
-      - 🇭🇰_香港_youtube@资源分享师_05
-      - 🇹🇼_台湾_youtube@资源分享师_06
-      - 🇹🇼_台湾_youtube@资源分享师_07
-      - 🇹🇼_台湾_youtube@资源分享师_09
-      - 🇹🇼_台湾_youtube@资源分享师_10
-      - 🇭🇰_香港_youtube@资源分享师_11
-      - 🇰🇷_韩国_youtube@资源分享师_16
-      - 🇯🇵_日本_youtube@资源分享师_18
-      - 🇹🇼_台湾_youtube@资源分享师_19
-      - 🇩🇪_德国_youtube@资源分享师_20
-      - 🇺🇸_美国_youtube@资源分享师_21
-      - 🇫🇷_法国_youtube@资源分享师_22
-      - 🇩🇪_德国_youtube@资源分享师_23
-      - 🇩🇪_德国_youtube@资源分享师_24
-      - 🇩🇪_德国_youtube@资源分享师_25
-      - 🇺🇸_美国_youtube@资源分享师_26
-      - 🇺🇸_美国_youtube@资源分享师_27
-      - 🇮🇶_伊拉克_youtube@资源分享师_28
-      - 🇩🇪_德国_youtube@资源分享师_29
-      - 🇩🇪_德国_youtube@资源分享师_30
-      - 🇬🇧_英国_youtube@资源分享师_31
-      - 🇸🇬_新加坡_youtube@资源分享师_32
-      - 🇩🇪_德国_youtube@资源分享师_33
-      - 🇵🇱_波兰_youtube@资源分享师_35
-      - youtube@资源分享师_36
-      - youtube@资源分享师_37
-      - 🇸🇪_瑞典_youtube@资源分享师_38
-      - 🇦🇱_阿尔巴尼亚_youtube@资源分享师_39
-      - 🇩🇪_德国_youtube@资源分享师_41
-      - 🇺🇸_美国_youtube@资源分享师_42
-      - youtube@资源分享师_43
-      - youtube@资源分享师_44
-      - 🇺🇸_美国_youtube@资源分享师_45
-      - youtube@资源分享师_46
-      - youtube@资源分享师_47
-      - 🇭🇰_香港_youtube@资源分享师_48
-      - youtube@资源分享师_49
-      - 🇺🇸_美国_youtube@资源分享师_51
-      - 🇩🇪_德国_youtube@资源分享师_52
-      - 🇷🇺_俄罗斯_youtube@资源分享师_53
-      - 🇺🇸_美国_youtube@资源分享师_54
-      - youtube@资源分享师_55
-      - youtube@资源分享师_56
-      - youtube@资源分享师_58
-      - 🇳🇱_荷兰_youtube@资源分享师_59
-      - 🇩🇪_德国_youtube@资源分享师_60
-      - 🇯🇵_日本_youtube@资源分享师_61
-      - youtube@资源分享师_62
-      - youtube@资源分享师_63
-      - 🇩🇪_德国_youtube@资源分享师_64
-      - youtube@资源分享师_65
-      - 🇺🇸_美国_youtube@资源分享师_66
-      - youtube@资源分享师_67
-      - 🇺🇸_美国_youtube@资源分享师_68
-      - youtube@资源分享师_69
-      - youtube@资源分享师_70
-      - youtube@资源分享师_71
-      - 🇯🇵_日本_youtube@资源分享师_72
-      - 🇷🇺_俄罗斯_youtube@资源分享师_73
-      - youtube@资源分享师_74
-      - 🇩🇪_德国_youtube@资源分享师_76
-      - youtube@资源分享师_77
-      - youtube@资源分享师_79
+      - 🇦🇱_阿尔巴尼亚_youtube@资源分享师_02
+      - 🇸🇬_新加坡_youtube@资源分享师_03
+      - 🇩🇪_德国_youtube@资源分享师_09
+      - 🇩🇪_德国_youtube@资源分享师_10
+      - 🇸🇬_新加坡_youtube@资源分享师_12
+      - 🇩🇪_德国_youtube@资源分享师_13
+      - 🇯🇵_日本_youtube@资源分享师_16
+      - 🇩🇪_德国_youtube@资源分享师_17
+      - 🇺🇸_美国_youtube@资源分享师_18
+      - 🇷🇺_俄罗斯_youtube@资源分享师_22
+      - 🇳🇱_荷兰_youtube@资源分享师_28
+      - 🇱🇹_立陶宛_youtube@资源分享师_29
+      - 🇸🇨_塞舌尔_youtube@资源分享师_33
+      - 🇬🇪_格鲁吉亚_youtube@资源分享师_46
+      - 🇺🇸_美国_youtube@资源分享师_52
+      - 🇩🇪_德国_youtube@资源分享师_54
+      - 🇸🇨_塞舌尔_youtube@资源分享师_59
+      - youtube@资源分享师_68
+      - 🇩🇪_德国_youtube@资源分享师_70
+      - 🇸🇨_塞舌尔_youtube@资源分享师_71
+      - 🇲🇾_马来西亚_youtube@资源分享师_75
+      - 🇹🇭_泰国_youtube@资源分享师_79
       - youtube@资源分享师_80
-      - youtube@资源分享师_81
-      - youtube@资源分享师_82
-      - youtube@资源分享师_84
-      - youtube@资源分享师_85
-      - 🇳🇱_荷兰_youtube@资源分享师_86
-      - 🇩🇪_德国_youtube@资源分享师_87
-      - youtube@资源分享师_89
-      - youtube@资源分享师_90
-      - youtube@资源分享师_92
-      - youtube@资源分享师_93
-      - 🇳🇱_荷兰_youtube@资源分享师_94
+      - 🇺🇸_美国_youtube@资源分享师_82
+      - 🇨🇱_智利_youtube@资源分享师_83
+      - 🇦🇪_阿拉伯联合酋长国_youtube@资源分享师_85
+      - 🇳🇱_荷兰_youtube@资源分享师_90
+      - 🇰🇿_哈萨克斯坦_youtube@资源分享师_91
+      - 🇪🇬_埃及_youtube@资源分享师_94
       - youtube@资源分享师_95
-      - youtube@资源分享师_97
+      - 🇷🇺_俄罗斯_youtube@资源分享师_96
       - youtube@资源分享师_99
       - youtube@资源分享师_100
-      - youtube@资源分享师_101
-      - youtube@资源分享师_102
-      - youtube@资源分享师_103
-      - youtube@资源分享师_104
-      - 🇪🇪_爱沙尼亚_youtube@资源分享师_105
-      - youtube@资源分享师_107
-      - youtube@资源分享师_109
+      - 🇧🇪_比利时_youtube@资源分享师_101
+      - 🇹🇼_台湾_youtube@资源分享师_102
+      - 🇸🇬_新加坡_youtube@资源分享师_103
+      - 🇸🇪_瑞典_youtube@资源分享师_104
+      - 🇺🇸_美国_youtube@资源分享师_105
+      - 🇳🇱_荷兰_youtube@资源分享师_106
+      - 🇪🇪_爱沙尼亚_youtube@资源分享师_107
+      - 🇺🇸_美国_youtube@资源分享师_108
+      - 🇷🇺_俄罗斯_youtube@资源分享师_109
       - youtube@资源分享师_110
-      - 🇩🇪_德国_youtube@资源分享师_111
-      - 🇷🇺_俄罗斯_youtube@资源分享师_114
-      - youtube@资源分享师_117
-      - 🇷🇺_俄罗斯_youtube@资源分享师_118
-      - 🇸🇨_塞舌尔_youtube@资源分享师_119
-      - 🇩🇪_德国_youtube@资源分享师_121
-      - 🇷🇺_俄罗斯_youtube@资源分享师_124
-      - youtube@资源分享师_126
-      - youtube@资源分享师_127
-      - youtube@资源分享师_129
-      - 🇫🇮_芬兰_youtube@资源分享师_130
-      - youtube@资源分享师_131
-      - youtube@资源分享师_132
-      - youtube@资源分享师_138
-      - youtube@资源分享师_141
-      - youtube@资源分享师_144
-      - 🇩🇪_德国_youtube@资源分享师_147
+      - 🇵🇭_菲律宾_youtube@资源分享师_111
+      - 🇷🇺_俄罗斯_youtube@资源分享师_112
+      - 🇪🇪_爱沙尼亚_youtube@资源分享师_113
+      - 🇩🇪_德国_youtube@资源分享师_114
+      - 🇷🇺_俄罗斯_youtube@资源分享师_115
+      - 🇩🇪_德国_youtube@资源分享师_116
+      - 🇮🇹_意大利_youtube@资源分享师_117
+      - youtube@资源分享师_119
+      - 🇺🇸_美国_youtube@资源分享师_120
+      - 🇺🇸_美国_youtube@资源分享师_121
+      - 🇦🇺_澳大利亚_youtube@资源分享师_123
+      - 🇺🇦_乌克兰_youtube@资源分享师_124
+      - 🇫🇷_法国_youtube@资源分享师_125
+      - 🇱🇻_拉脱维亚_youtube@资源分享师_126
+      - 🇷🇸_塞尔维亚_youtube@资源分享师_127
+      - 🇪🇪_爱沙尼亚_youtube@资源分享师_128
+      - 🇸🇬_新加坡_youtube@资源分享师_129
+      - 🇸🇬_新加坡_youtube@资源分享师_130
+      - 🇸🇬_新加坡_youtube@资源分享师_131
+      - 🇲🇽_墨西哥_youtube@资源分享师_132
+      - 🇸🇦_沙特阿拉伯_youtube@资源分享师_133
+      - 🇸🇬_新加坡_youtube@资源分享师_134
+      - 🇺🇸_美国_youtube@资源分享师_135
+      - 🇩🇪_德国_youtube@资源分享师_137
+      - 🇰🇷_韩国_youtube@资源分享师_138
+      - 🇩🇪_德国_youtube@资源分享师_139
+      - 🇩🇰_丹麦_youtube@资源分享师_140
+      - 🇩🇪_德国_youtube@资源分享师_141
+      - 🇩🇪_德国_youtube@资源分享师_142
+      - 🇫🇷_法国_youtube@资源分享师_143
+      - 🇺🇸_美国_youtube@资源分享师_144
+      - 🇺🇸_美国_youtube@资源分享师_145
+      - 🇯🇵_日本_youtube@资源分享师_146
+      - 🇯🇵_日本_youtube@资源分享师_147
+      - youtube@资源分享师_148
+      - 🇩🇪_德国_youtube@资源分享师_149
       - 🇺🇸_美国_youtube@资源分享师_150
-      - youtube@资源分享师_155
-      - youtube@资源分享师_156
-      - 🇮🇷_伊朗_youtube@资源分享师_157
-      - 🇰🇷_韩国_youtube@资源分享师_158
-      - youtube@资源分享师_162
-      - youtube@资源分享师_165
-      - 🇸🇨_塞舌尔_youtube@资源分享师_169
-      - 🇩🇪_德国_youtube@资源分享师_184
+      - 🇰🇷_韩国_youtube@资源分享师_151
+      - 🇰🇷_韩国_youtube@资源分享师_152
+      - 🇯🇵_日本_youtube@资源分享师_153
+      - 🇸🇬_新加坡_youtube@资源分享师_154
+      - 🇫🇷_法国_youtube@资源分享师_156
+      - 🇫🇮_芬兰_youtube@资源分享师_157
+      - 🇷🇺_俄罗斯_youtube@资源分享师_158
+      - 🇺🇸_美国_youtube@资源分享师_160
+      - 🇸🇪_瑞典_youtube@资源分享师_161
+      - 🇪🇪_爱沙尼亚_youtube@资源分享师_162
+      - 🇫🇷_法国_youtube@资源分享师_163
+      - 🇷🇺_俄罗斯_youtube@资源分享师_165
+      - 🇩🇪_德国_youtube@资源分享师_167
+      - 🇨🇾_塞浦路斯_youtube@资源分享师_168
+      - 🇳🇱_荷兰_youtube@资源分享师_171
+      - 🇮🇷_伊朗_youtube@资源分享师_172
+      - 🇩🇪_德国_youtube@资源分享师_174
+      - 🇬🇧_英国_youtube@资源分享师_175
+      - 🇬🇧_英国_youtube@资源分享师_176
+      - 🇵🇱_波兰_youtube@资源分享师_177
+      - 🇹🇷_土耳其_youtube@资源分享师_178
+      - 🇺🇸_美国_youtube@资源分享师_179
+      - 🇷🇺_俄罗斯_youtube@资源分享师_180
+      - 🇪🇪_爱沙尼亚_youtube@资源分享师_181
+      - 🇷🇺_俄罗斯_youtube@资源分享师_182
+      - 🇸🇨_塞舌尔_youtube@资源分享师_183
+      - 🇪🇪_爱沙尼亚_youtube@资源分享师_184
+      - 🇳🇱_荷兰_youtube@资源分享师_185
+      - 🇳🇱_荷兰_youtube@资源分享师_186
+      - 🇩🇪_德国_youtube@资源分享师_187
       - 🇩🇪_德国_youtube@资源分享师_188
-      - 🇷🇺_俄罗斯_youtube@资源分享师_201
-      - youtube@资源分享师_205
-      - youtube@资源分享师_209
-      - youtube@资源分享师_210
-      - youtube@资源分享师_217
-      - youtube@资源分享师_224
-      - youtube@资源分享师_229
-      - youtube@资源分享师_242
-      - youtube@资源分享师_248
-      - youtube@资源分享师_250
-      - 🇸🇨_塞舌尔_youtube@资源分享师_256
-      - youtube@资源分享师_259
-      - youtube@资源分享师_260
-      - youtube@资源分享师_263
-      - youtube@资源分享师_267
-      - youtube@资源分享师_268
-      - youtube@资源分享师_271
-      - 🇯🇵_日本_youtube@资源分享师_278
-      - youtube@资源分享师_285
-      - youtube@资源分享师_288
-      - youtube@资源分享师_290
-      - youtube@资源分享师_310
-      - 🇳🇱_荷兰_youtube@资源分享师_313
-      - youtube@资源分享师_316
-      - youtube@资源分享师_317
-      - youtube@资源分享师_322
-      - youtube@资源分享师_327
-      - youtube@资源分享师_330
-      - youtube@资源分享师_331
-      - youtube@资源分享师_332
-      - youtube@资源分享师_336
-      - youtube@资源分享师_337
-      - 🇩🇪_德国_youtube@资源分享师_338
-      - youtube@资源分享师_340
-      - youtube@资源分享师_342
-      - youtube@资源分享师_344
-      - 🇺🇸_美国_youtube@资源分享师_345
-      - 🇺🇸_美国_youtube@资源分享师_346
-      - 🇷🇺_俄罗斯_youtube@资源分享师_352
-      - youtube@资源分享师_354
-      - 🇪🇪_爱沙尼亚_youtube@资源分享师_355
-      - youtube@资源分享师_356
-      - 🇷🇺_俄罗斯_youtube@资源分享师_359
-      - youtube@资源分享师_363
-      - 🇹🇼_台湾_youtube@资源分享师_365
-      - 🇫🇮_芬兰_youtube@资源分享师_366
-      - 🇮🇷_伊朗_youtube@资源分享师_370
-      - 🇵🇱_波兰_youtube@资源分享师_371
+      - 🇩🇪_德国_youtube@资源分享师_189
+      - 🇮🇹_意大利_youtube@资源分享师_190
+      - 🇮🇹_意大利_youtube@资源分享师_191
+      - 🇮🇹_意大利_youtube@资源分享师_192
+      - 🇸🇪_瑞典_youtube@资源分享师_193
+      - 🇪🇪_爱沙尼亚_youtube@资源分享师_194
+      - 🇮🇹_意大利_youtube@资源分享师_195
+      - 🇪🇪_爱沙尼亚_youtube@资源分享师_196
+      - 🇪🇪_爱沙尼亚_youtube@资源分享师_197
+      - 🇮🇹_意大利_youtube@资源分享师_198
+      - 🇮🇹_意大利_youtube@资源分享师_199
+      - 🇮🇹_意大利_youtube@资源分享师_200
+      - 🇮🇹_意大利_youtube@资源分享师_201
+      - 🇮🇹_意大利_youtube@资源分享师_202
+      - 🇸🇨_塞舌尔_youtube@资源分享师_203
+      - 🇮🇹_意大利_youtube@资源分享师_204
+      - 🇷🇺_俄罗斯_youtube@资源分享师_205
+      - 🇸🇨_塞舌尔_youtube@资源分享师_206
+      - 🇩🇪_德国_youtube@资源分享师_207
     url: http://www.gstatic.com/generate_204
     interval: 300
     tolerance: 50
@@ -2994,672 +2473,544 @@ proxy-groups:
       - ♻️ 自动选择
       - 🎯 全球直连
       - 🇭🇰_香港_youtube@资源分享师_01
-      - 🇭🇰_香港_youtube@资源分享师_05
-      - 🇹🇼_台湾_youtube@资源分享师_06
-      - 🇹🇼_台湾_youtube@资源分享师_07
-      - 🇹🇼_台湾_youtube@资源分享师_09
-      - 🇹🇼_台湾_youtube@资源分享师_10
-      - 🇭🇰_香港_youtube@资源分享师_11
-      - 🇰🇷_韩国_youtube@资源分享师_16
-      - 🇯🇵_日本_youtube@资源分享师_18
-      - 🇹🇼_台湾_youtube@资源分享师_19
-      - 🇩🇪_德国_youtube@资源分享师_20
-      - 🇺🇸_美国_youtube@资源分享师_21
-      - 🇫🇷_法国_youtube@资源分享师_22
-      - 🇩🇪_德国_youtube@资源分享师_23
-      - 🇩🇪_德国_youtube@资源分享师_24
-      - 🇩🇪_德国_youtube@资源分享师_25
-      - 🇺🇸_美国_youtube@资源分享师_26
-      - 🇺🇸_美国_youtube@资源分享师_27
-      - 🇮🇶_伊拉克_youtube@资源分享师_28
-      - 🇩🇪_德国_youtube@资源分享师_29
-      - 🇩🇪_德国_youtube@资源分享师_30
-      - 🇬🇧_英国_youtube@资源分享师_31
-      - 🇸🇬_新加坡_youtube@资源分享师_32
-      - 🇩🇪_德国_youtube@资源分享师_33
-      - 🇵🇱_波兰_youtube@资源分享师_35
-      - youtube@资源分享师_36
-      - youtube@资源分享师_37
-      - 🇸🇪_瑞典_youtube@资源分享师_38
-      - 🇦🇱_阿尔巴尼亚_youtube@资源分享师_39
-      - 🇩🇪_德国_youtube@资源分享师_41
-      - 🇺🇸_美国_youtube@资源分享师_42
-      - youtube@资源分享师_43
-      - youtube@资源分享师_44
-      - 🇺🇸_美国_youtube@资源分享师_45
-      - youtube@资源分享师_46
-      - youtube@资源分享师_47
-      - 🇭🇰_香港_youtube@资源分享师_48
-      - youtube@资源分享师_49
-      - 🇺🇸_美国_youtube@资源分享师_51
-      - 🇩🇪_德国_youtube@资源分享师_52
-      - 🇷🇺_俄罗斯_youtube@资源分享师_53
-      - 🇺🇸_美国_youtube@资源分享师_54
-      - youtube@资源分享师_55
-      - youtube@资源分享师_56
-      - youtube@资源分享师_58
-      - 🇳🇱_荷兰_youtube@资源分享师_59
-      - 🇩🇪_德国_youtube@资源分享师_60
-      - 🇯🇵_日本_youtube@资源分享师_61
-      - youtube@资源分享师_62
-      - youtube@资源分享师_63
-      - 🇩🇪_德国_youtube@资源分享师_64
-      - youtube@资源分享师_65
-      - 🇺🇸_美国_youtube@资源分享师_66
-      - youtube@资源分享师_67
-      - 🇺🇸_美国_youtube@资源分享师_68
-      - youtube@资源分享师_69
-      - youtube@资源分享师_70
-      - youtube@资源分享师_71
-      - 🇯🇵_日本_youtube@资源分享师_72
-      - 🇷🇺_俄罗斯_youtube@资源分享师_73
-      - youtube@资源分享师_74
-      - 🇩🇪_德国_youtube@资源分享师_76
-      - youtube@资源分享师_77
-      - youtube@资源分享师_79
+      - 🇦🇱_阿尔巴尼亚_youtube@资源分享师_02
+      - 🇸🇬_新加坡_youtube@资源分享师_03
+      - 🇩🇪_德国_youtube@资源分享师_09
+      - 🇩🇪_德国_youtube@资源分享师_10
+      - 🇸🇬_新加坡_youtube@资源分享师_12
+      - 🇩🇪_德国_youtube@资源分享师_13
+      - 🇯🇵_日本_youtube@资源分享师_16
+      - 🇩🇪_德国_youtube@资源分享师_17
+      - 🇺🇸_美国_youtube@资源分享师_18
+      - 🇷🇺_俄罗斯_youtube@资源分享师_22
+      - 🇳🇱_荷兰_youtube@资源分享师_28
+      - 🇱🇹_立陶宛_youtube@资源分享师_29
+      - 🇸🇨_塞舌尔_youtube@资源分享师_33
+      - 🇬🇪_格鲁吉亚_youtube@资源分享师_46
+      - 🇺🇸_美国_youtube@资源分享师_52
+      - 🇩🇪_德国_youtube@资源分享师_54
+      - 🇸🇨_塞舌尔_youtube@资源分享师_59
+      - youtube@资源分享师_68
+      - 🇩🇪_德国_youtube@资源分享师_70
+      - 🇸🇨_塞舌尔_youtube@资源分享师_71
+      - 🇲🇾_马来西亚_youtube@资源分享师_75
+      - 🇹🇭_泰国_youtube@资源分享师_79
       - youtube@资源分享师_80
-      - youtube@资源分享师_81
-      - youtube@资源分享师_82
-      - youtube@资源分享师_84
-      - youtube@资源分享师_85
-      - 🇳🇱_荷兰_youtube@资源分享师_86
-      - 🇩🇪_德国_youtube@资源分享师_87
-      - youtube@资源分享师_89
-      - youtube@资源分享师_90
-      - youtube@资源分享师_92
-      - youtube@资源分享师_93
-      - 🇳🇱_荷兰_youtube@资源分享师_94
+      - 🇺🇸_美国_youtube@资源分享师_82
+      - 🇨🇱_智利_youtube@资源分享师_83
+      - 🇦🇪_阿拉伯联合酋长国_youtube@资源分享师_85
+      - 🇳🇱_荷兰_youtube@资源分享师_90
+      - 🇰🇿_哈萨克斯坦_youtube@资源分享师_91
+      - 🇪🇬_埃及_youtube@资源分享师_94
       - youtube@资源分享师_95
-      - youtube@资源分享师_97
+      - 🇷🇺_俄罗斯_youtube@资源分享师_96
       - youtube@资源分享师_99
       - youtube@资源分享师_100
-      - youtube@资源分享师_101
-      - youtube@资源分享师_102
-      - youtube@资源分享师_103
-      - youtube@资源分享师_104
-      - 🇪🇪_爱沙尼亚_youtube@资源分享师_105
-      - youtube@资源分享师_107
-      - youtube@资源分享师_109
+      - 🇧🇪_比利时_youtube@资源分享师_101
+      - 🇹🇼_台湾_youtube@资源分享师_102
+      - 🇸🇬_新加坡_youtube@资源分享师_103
+      - 🇸🇪_瑞典_youtube@资源分享师_104
+      - 🇺🇸_美国_youtube@资源分享师_105
+      - 🇳🇱_荷兰_youtube@资源分享师_106
+      - 🇪🇪_爱沙尼亚_youtube@资源分享师_107
+      - 🇺🇸_美国_youtube@资源分享师_108
+      - 🇷🇺_俄罗斯_youtube@资源分享师_109
       - youtube@资源分享师_110
-      - 🇩🇪_德国_youtube@资源分享师_111
-      - 🇷🇺_俄罗斯_youtube@资源分享师_114
-      - youtube@资源分享师_117
-      - 🇷🇺_俄罗斯_youtube@资源分享师_118
-      - 🇸🇨_塞舌尔_youtube@资源分享师_119
-      - 🇩🇪_德国_youtube@资源分享师_121
-      - 🇷🇺_俄罗斯_youtube@资源分享师_124
-      - youtube@资源分享师_126
-      - youtube@资源分享师_127
-      - youtube@资源分享师_129
-      - 🇫🇮_芬兰_youtube@资源分享师_130
-      - youtube@资源分享师_131
-      - youtube@资源分享师_132
-      - youtube@资源分享师_138
-      - youtube@资源分享师_141
-      - youtube@资源分享师_144
-      - 🇩🇪_德国_youtube@资源分享师_147
+      - 🇵🇭_菲律宾_youtube@资源分享师_111
+      - 🇷🇺_俄罗斯_youtube@资源分享师_112
+      - 🇪🇪_爱沙尼亚_youtube@资源分享师_113
+      - 🇩🇪_德国_youtube@资源分享师_114
+      - 🇷🇺_俄罗斯_youtube@资源分享师_115
+      - 🇩🇪_德国_youtube@资源分享师_116
+      - 🇮🇹_意大利_youtube@资源分享师_117
+      - youtube@资源分享师_119
+      - 🇺🇸_美国_youtube@资源分享师_120
+      - 🇺🇸_美国_youtube@资源分享师_121
+      - 🇦🇺_澳大利亚_youtube@资源分享师_123
+      - 🇺🇦_乌克兰_youtube@资源分享师_124
+      - 🇫🇷_法国_youtube@资源分享师_125
+      - 🇱🇻_拉脱维亚_youtube@资源分享师_126
+      - 🇷🇸_塞尔维亚_youtube@资源分享师_127
+      - 🇪🇪_爱沙尼亚_youtube@资源分享师_128
+      - 🇸🇬_新加坡_youtube@资源分享师_129
+      - 🇸🇬_新加坡_youtube@资源分享师_130
+      - 🇸🇬_新加坡_youtube@资源分享师_131
+      - 🇲🇽_墨西哥_youtube@资源分享师_132
+      - 🇸🇦_沙特阿拉伯_youtube@资源分享师_133
+      - 🇸🇬_新加坡_youtube@资源分享师_134
+      - 🇺🇸_美国_youtube@资源分享师_135
+      - 🇩🇪_德国_youtube@资源分享师_137
+      - 🇰🇷_韩国_youtube@资源分享师_138
+      - 🇩🇪_德国_youtube@资源分享师_139
+      - 🇩🇰_丹麦_youtube@资源分享师_140
+      - 🇩🇪_德国_youtube@资源分享师_141
+      - 🇩🇪_德国_youtube@资源分享师_142
+      - 🇫🇷_法国_youtube@资源分享师_143
+      - 🇺🇸_美国_youtube@资源分享师_144
+      - 🇺🇸_美国_youtube@资源分享师_145
+      - 🇯🇵_日本_youtube@资源分享师_146
+      - 🇯🇵_日本_youtube@资源分享师_147
+      - youtube@资源分享师_148
+      - 🇩🇪_德国_youtube@资源分享师_149
       - 🇺🇸_美国_youtube@资源分享师_150
-      - youtube@资源分享师_155
-      - youtube@资源分享师_156
-      - 🇮🇷_伊朗_youtube@资源分享师_157
-      - 🇰🇷_韩国_youtube@资源分享师_158
-      - youtube@资源分享师_162
-      - youtube@资源分享师_165
-      - 🇸🇨_塞舌尔_youtube@资源分享师_169
-      - 🇩🇪_德国_youtube@资源分享师_184
+      - 🇰🇷_韩国_youtube@资源分享师_151
+      - 🇰🇷_韩国_youtube@资源分享师_152
+      - 🇯🇵_日本_youtube@资源分享师_153
+      - 🇸🇬_新加坡_youtube@资源分享师_154
+      - 🇫🇷_法国_youtube@资源分享师_156
+      - 🇫🇮_芬兰_youtube@资源分享师_157
+      - 🇷🇺_俄罗斯_youtube@资源分享师_158
+      - 🇺🇸_美国_youtube@资源分享师_160
+      - 🇸🇪_瑞典_youtube@资源分享师_161
+      - 🇪🇪_爱沙尼亚_youtube@资源分享师_162
+      - 🇫🇷_法国_youtube@资源分享师_163
+      - 🇷🇺_俄罗斯_youtube@资源分享师_165
+      - 🇩🇪_德国_youtube@资源分享师_167
+      - 🇨🇾_塞浦路斯_youtube@资源分享师_168
+      - 🇳🇱_荷兰_youtube@资源分享师_171
+      - 🇮🇷_伊朗_youtube@资源分享师_172
+      - 🇩🇪_德国_youtube@资源分享师_174
+      - 🇬🇧_英国_youtube@资源分享师_175
+      - 🇬🇧_英国_youtube@资源分享师_176
+      - 🇵🇱_波兰_youtube@资源分享师_177
+      - 🇹🇷_土耳其_youtube@资源分享师_178
+      - 🇺🇸_美国_youtube@资源分享师_179
+      - 🇷🇺_俄罗斯_youtube@资源分享师_180
+      - 🇪🇪_爱沙尼亚_youtube@资源分享师_181
+      - 🇷🇺_俄罗斯_youtube@资源分享师_182
+      - 🇸🇨_塞舌尔_youtube@资源分享师_183
+      - 🇪🇪_爱沙尼亚_youtube@资源分享师_184
+      - 🇳🇱_荷兰_youtube@资源分享师_185
+      - 🇳🇱_荷兰_youtube@资源分享师_186
+      - 🇩🇪_德国_youtube@资源分享师_187
       - 🇩🇪_德国_youtube@资源分享师_188
-      - 🇷🇺_俄罗斯_youtube@资源分享师_201
-      - youtube@资源分享师_205
-      - youtube@资源分享师_209
-      - youtube@资源分享师_210
-      - youtube@资源分享师_217
-      - youtube@资源分享师_224
-      - youtube@资源分享师_229
-      - youtube@资源分享师_242
-      - youtube@资源分享师_248
-      - youtube@资源分享师_250
-      - 🇸🇨_塞舌尔_youtube@资源分享师_256
-      - youtube@资源分享师_259
-      - youtube@资源分享师_260
-      - youtube@资源分享师_263
-      - youtube@资源分享师_267
-      - youtube@资源分享师_268
-      - youtube@资源分享师_271
-      - 🇯🇵_日本_youtube@资源分享师_278
-      - youtube@资源分享师_285
-      - youtube@资源分享师_288
-      - youtube@资源分享师_290
-      - youtube@资源分享师_310
-      - 🇳🇱_荷兰_youtube@资源分享师_313
-      - youtube@资源分享师_316
-      - youtube@资源分享师_317
-      - youtube@资源分享师_322
-      - youtube@资源分享师_327
-      - youtube@资源分享师_330
-      - youtube@资源分享师_331
-      - youtube@资源分享师_332
-      - youtube@资源分享师_336
-      - youtube@资源分享师_337
-      - 🇩🇪_德国_youtube@资源分享师_338
-      - youtube@资源分享师_340
-      - youtube@资源分享师_342
-      - youtube@资源分享师_344
-      - 🇺🇸_美国_youtube@资源分享师_345
-      - 🇺🇸_美国_youtube@资源分享师_346
-      - 🇷🇺_俄罗斯_youtube@资源分享师_352
-      - youtube@资源分享师_354
-      - 🇪🇪_爱沙尼亚_youtube@资源分享师_355
-      - youtube@资源分享师_356
-      - 🇷🇺_俄罗斯_youtube@资源分享师_359
-      - youtube@资源分享师_363
-      - 🇹🇼_台湾_youtube@资源分享师_365
-      - 🇫🇮_芬兰_youtube@资源分享师_366
-      - 🇮🇷_伊朗_youtube@资源分享师_370
-      - 🇵🇱_波兰_youtube@资源分享师_371
+      - 🇩🇪_德国_youtube@资源分享师_189
+      - 🇮🇹_意大利_youtube@资源分享师_190
+      - 🇮🇹_意大利_youtube@资源分享师_191
+      - 🇮🇹_意大利_youtube@资源分享师_192
+      - 🇸🇪_瑞典_youtube@资源分享师_193
+      - 🇪🇪_爱沙尼亚_youtube@资源分享师_194
+      - 🇮🇹_意大利_youtube@资源分享师_195
+      - 🇪🇪_爱沙尼亚_youtube@资源分享师_196
+      - 🇪🇪_爱沙尼亚_youtube@资源分享师_197
+      - 🇮🇹_意大利_youtube@资源分享师_198
+      - 🇮🇹_意大利_youtube@资源分享师_199
+      - 🇮🇹_意大利_youtube@资源分享师_200
+      - 🇮🇹_意大利_youtube@资源分享师_201
+      - 🇮🇹_意大利_youtube@资源分享师_202
+      - 🇸🇨_塞舌尔_youtube@资源分享师_203
+      - 🇮🇹_意大利_youtube@资源分享师_204
+      - 🇷🇺_俄罗斯_youtube@资源分享师_205
+      - 🇸🇨_塞舌尔_youtube@资源分享师_206
+      - 🇩🇪_德国_youtube@资源分享师_207
   - name: 📲 电报信息
     type: select
     proxies:
       - 🚀 节点选择
       - 🎯 全球直连
       - 🇭🇰_香港_youtube@资源分享师_01
-      - 🇭🇰_香港_youtube@资源分享师_05
-      - 🇹🇼_台湾_youtube@资源分享师_06
-      - 🇹🇼_台湾_youtube@资源分享师_07
-      - 🇹🇼_台湾_youtube@资源分享师_09
-      - 🇹🇼_台湾_youtube@资源分享师_10
-      - 🇭🇰_香港_youtube@资源分享师_11
-      - 🇰🇷_韩国_youtube@资源分享师_16
-      - 🇯🇵_日本_youtube@资源分享师_18
-      - 🇹🇼_台湾_youtube@资源分享师_19
-      - 🇩🇪_德国_youtube@资源分享师_20
-      - 🇺🇸_美国_youtube@资源分享师_21
-      - 🇫🇷_法国_youtube@资源分享师_22
-      - 🇩🇪_德国_youtube@资源分享师_23
-      - 🇩🇪_德国_youtube@资源分享师_24
-      - 🇩🇪_德国_youtube@资源分享师_25
-      - 🇺🇸_美国_youtube@资源分享师_26
-      - 🇺🇸_美国_youtube@资源分享师_27
-      - 🇮🇶_伊拉克_youtube@资源分享师_28
-      - 🇩🇪_德国_youtube@资源分享师_29
-      - 🇩🇪_德国_youtube@资源分享师_30
-      - 🇬🇧_英国_youtube@资源分享师_31
-      - 🇸🇬_新加坡_youtube@资源分享师_32
-      - 🇩🇪_德国_youtube@资源分享师_33
-      - 🇵🇱_波兰_youtube@资源分享师_35
-      - youtube@资源分享师_36
-      - youtube@资源分享师_37
-      - 🇸🇪_瑞典_youtube@资源分享师_38
-      - 🇦🇱_阿尔巴尼亚_youtube@资源分享师_39
-      - 🇩🇪_德国_youtube@资源分享师_41
-      - 🇺🇸_美国_youtube@资源分享师_42
-      - youtube@资源分享师_43
-      - youtube@资源分享师_44
-      - 🇺🇸_美国_youtube@资源分享师_45
-      - youtube@资源分享师_46
-      - youtube@资源分享师_47
-      - 🇭🇰_香港_youtube@资源分享师_48
-      - youtube@资源分享师_49
-      - 🇺🇸_美国_youtube@资源分享师_51
-      - 🇩🇪_德国_youtube@资源分享师_52
-      - 🇷🇺_俄罗斯_youtube@资源分享师_53
-      - 🇺🇸_美国_youtube@资源分享师_54
-      - youtube@资源分享师_55
-      - youtube@资源分享师_56
-      - youtube@资源分享师_58
-      - 🇳🇱_荷兰_youtube@资源分享师_59
-      - 🇩🇪_德国_youtube@资源分享师_60
-      - 🇯🇵_日本_youtube@资源分享师_61
-      - youtube@资源分享师_62
-      - youtube@资源分享师_63
-      - 🇩🇪_德国_youtube@资源分享师_64
-      - youtube@资源分享师_65
-      - 🇺🇸_美国_youtube@资源分享师_66
-      - youtube@资源分享师_67
-      - 🇺🇸_美国_youtube@资源分享师_68
-      - youtube@资源分享师_69
-      - youtube@资源分享师_70
-      - youtube@资源分享师_71
-      - 🇯🇵_日本_youtube@资源分享师_72
-      - 🇷🇺_俄罗斯_youtube@资源分享师_73
-      - youtube@资源分享师_74
-      - 🇩🇪_德国_youtube@资源分享师_76
-      - youtube@资源分享师_77
-      - youtube@资源分享师_79
+      - 🇦🇱_阿尔巴尼亚_youtube@资源分享师_02
+      - 🇸🇬_新加坡_youtube@资源分享师_03
+      - 🇩🇪_德国_youtube@资源分享师_09
+      - 🇩🇪_德国_youtube@资源分享师_10
+      - 🇸🇬_新加坡_youtube@资源分享师_12
+      - 🇩🇪_德国_youtube@资源分享师_13
+      - 🇯🇵_日本_youtube@资源分享师_16
+      - 🇩🇪_德国_youtube@资源分享师_17
+      - 🇺🇸_美国_youtube@资源分享师_18
+      - 🇷🇺_俄罗斯_youtube@资源分享师_22
+      - 🇳🇱_荷兰_youtube@资源分享师_28
+      - 🇱🇹_立陶宛_youtube@资源分享师_29
+      - 🇸🇨_塞舌尔_youtube@资源分享师_33
+      - 🇬🇪_格鲁吉亚_youtube@资源分享师_46
+      - 🇺🇸_美国_youtube@资源分享师_52
+      - 🇩🇪_德国_youtube@资源分享师_54
+      - 🇸🇨_塞舌尔_youtube@资源分享师_59
+      - youtube@资源分享师_68
+      - 🇩🇪_德国_youtube@资源分享师_70
+      - 🇸🇨_塞舌尔_youtube@资源分享师_71
+      - 🇲🇾_马来西亚_youtube@资源分享师_75
+      - 🇹🇭_泰国_youtube@资源分享师_79
       - youtube@资源分享师_80
-      - youtube@资源分享师_81
-      - youtube@资源分享师_82
-      - youtube@资源分享师_84
-      - youtube@资源分享师_85
-      - 🇳🇱_荷兰_youtube@资源分享师_86
-      - 🇩🇪_德国_youtube@资源分享师_87
-      - youtube@资源分享师_89
-      - youtube@资源分享师_90
-      - youtube@资源分享师_92
-      - youtube@资源分享师_93
-      - 🇳🇱_荷兰_youtube@资源分享师_94
+      - 🇺🇸_美国_youtube@资源分享师_82
+      - 🇨🇱_智利_youtube@资源分享师_83
+      - 🇦🇪_阿拉伯联合酋长国_youtube@资源分享师_85
+      - 🇳🇱_荷兰_youtube@资源分享师_90
+      - 🇰🇿_哈萨克斯坦_youtube@资源分享师_91
+      - 🇪🇬_埃及_youtube@资源分享师_94
       - youtube@资源分享师_95
-      - youtube@资源分享师_97
+      - 🇷🇺_俄罗斯_youtube@资源分享师_96
       - youtube@资源分享师_99
       - youtube@资源分享师_100
-      - youtube@资源分享师_101
-      - youtube@资源分享师_102
-      - youtube@资源分享师_103
-      - youtube@资源分享师_104
-      - 🇪🇪_爱沙尼亚_youtube@资源分享师_105
-      - youtube@资源分享师_107
-      - youtube@资源分享师_109
+      - 🇧🇪_比利时_youtube@资源分享师_101
+      - 🇹🇼_台湾_youtube@资源分享师_102
+      - 🇸🇬_新加坡_youtube@资源分享师_103
+      - 🇸🇪_瑞典_youtube@资源分享师_104
+      - 🇺🇸_美国_youtube@资源分享师_105
+      - 🇳🇱_荷兰_youtube@资源分享师_106
+      - 🇪🇪_爱沙尼亚_youtube@资源分享师_107
+      - 🇺🇸_美国_youtube@资源分享师_108
+      - 🇷🇺_俄罗斯_youtube@资源分享师_109
       - youtube@资源分享师_110
-      - 🇩🇪_德国_youtube@资源分享师_111
-      - 🇷🇺_俄罗斯_youtube@资源分享师_114
-      - youtube@资源分享师_117
-      - 🇷🇺_俄罗斯_youtube@资源分享师_118
-      - 🇸🇨_塞舌尔_youtube@资源分享师_119
-      - 🇩🇪_德国_youtube@资源分享师_121
-      - 🇷🇺_俄罗斯_youtube@资源分享师_124
-      - youtube@资源分享师_126
-      - youtube@资源分享师_127
-      - youtube@资源分享师_129
-      - 🇫🇮_芬兰_youtube@资源分享师_130
-      - youtube@资源分享师_131
-      - youtube@资源分享师_132
-      - youtube@资源分享师_138
-      - youtube@资源分享师_141
-      - youtube@资源分享师_144
-      - 🇩🇪_德国_youtube@资源分享师_147
+      - 🇵🇭_菲律宾_youtube@资源分享师_111
+      - 🇷🇺_俄罗斯_youtube@资源分享师_112
+      - 🇪🇪_爱沙尼亚_youtube@资源分享师_113
+      - 🇩🇪_德国_youtube@资源分享师_114
+      - 🇷🇺_俄罗斯_youtube@资源分享师_115
+      - 🇩🇪_德国_youtube@资源分享师_116
+      - 🇮🇹_意大利_youtube@资源分享师_117
+      - youtube@资源分享师_119
+      - 🇺🇸_美国_youtube@资源分享师_120
+      - 🇺🇸_美国_youtube@资源分享师_121
+      - 🇦🇺_澳大利亚_youtube@资源分享师_123
+      - 🇺🇦_乌克兰_youtube@资源分享师_124
+      - 🇫🇷_法国_youtube@资源分享师_125
+      - 🇱🇻_拉脱维亚_youtube@资源分享师_126
+      - 🇷🇸_塞尔维亚_youtube@资源分享师_127
+      - 🇪🇪_爱沙尼亚_youtube@资源分享师_128
+      - 🇸🇬_新加坡_youtube@资源分享师_129
+      - 🇸🇬_新加坡_youtube@资源分享师_130
+      - 🇸🇬_新加坡_youtube@资源分享师_131
+      - 🇲🇽_墨西哥_youtube@资源分享师_132
+      - 🇸🇦_沙特阿拉伯_youtube@资源分享师_133
+      - 🇸🇬_新加坡_youtube@资源分享师_134
+      - 🇺🇸_美国_youtube@资源分享师_135
+      - 🇩🇪_德国_youtube@资源分享师_137
+      - 🇰🇷_韩国_youtube@资源分享师_138
+      - 🇩🇪_德国_youtube@资源分享师_139
+      - 🇩🇰_丹麦_youtube@资源分享师_140
+      - 🇩🇪_德国_youtube@资源分享师_141
+      - 🇩🇪_德国_youtube@资源分享师_142
+      - 🇫🇷_法国_youtube@资源分享师_143
+      - 🇺🇸_美国_youtube@资源分享师_144
+      - 🇺🇸_美国_youtube@资源分享师_145
+      - 🇯🇵_日本_youtube@资源分享师_146
+      - 🇯🇵_日本_youtube@资源分享师_147
+      - youtube@资源分享师_148
+      - 🇩🇪_德国_youtube@资源分享师_149
       - 🇺🇸_美国_youtube@资源分享师_150
-      - youtube@资源分享师_155
-      - youtube@资源分享师_156
-      - 🇮🇷_伊朗_youtube@资源分享师_157
-      - 🇰🇷_韩国_youtube@资源分享师_158
-      - youtube@资源分享师_162
-      - youtube@资源分享师_165
-      - 🇸🇨_塞舌尔_youtube@资源分享师_169
-      - 🇩🇪_德国_youtube@资源分享师_184
+      - 🇰🇷_韩国_youtube@资源分享师_151
+      - 🇰🇷_韩国_youtube@资源分享师_152
+      - 🇯🇵_日本_youtube@资源分享师_153
+      - 🇸🇬_新加坡_youtube@资源分享师_154
+      - 🇫🇷_法国_youtube@资源分享师_156
+      - 🇫🇮_芬兰_youtube@资源分享师_157
+      - 🇷🇺_俄罗斯_youtube@资源分享师_158
+      - 🇺🇸_美国_youtube@资源分享师_160
+      - 🇸🇪_瑞典_youtube@资源分享师_161
+      - 🇪🇪_爱沙尼亚_youtube@资源分享师_162
+      - 🇫🇷_法国_youtube@资源分享师_163
+      - 🇷🇺_俄罗斯_youtube@资源分享师_165
+      - 🇩🇪_德国_youtube@资源分享师_167
+      - 🇨🇾_塞浦路斯_youtube@资源分享师_168
+      - 🇳🇱_荷兰_youtube@资源分享师_171
+      - 🇮🇷_伊朗_youtube@资源分享师_172
+      - 🇩🇪_德国_youtube@资源分享师_174
+      - 🇬🇧_英国_youtube@资源分享师_175
+      - 🇬🇧_英国_youtube@资源分享师_176
+      - 🇵🇱_波兰_youtube@资源分享师_177
+      - 🇹🇷_土耳其_youtube@资源分享师_178
+      - 🇺🇸_美国_youtube@资源分享师_179
+      - 🇷🇺_俄罗斯_youtube@资源分享师_180
+      - 🇪🇪_爱沙尼亚_youtube@资源分享师_181
+      - 🇷🇺_俄罗斯_youtube@资源分享师_182
+      - 🇸🇨_塞舌尔_youtube@资源分享师_183
+      - 🇪🇪_爱沙尼亚_youtube@资源分享师_184
+      - 🇳🇱_荷兰_youtube@资源分享师_185
+      - 🇳🇱_荷兰_youtube@资源分享师_186
+      - 🇩🇪_德国_youtube@资源分享师_187
       - 🇩🇪_德国_youtube@资源分享师_188
-      - 🇷🇺_俄罗斯_youtube@资源分享师_201
-      - youtube@资源分享师_205
-      - youtube@资源分享师_209
-      - youtube@资源分享师_210
-      - youtube@资源分享师_217
-      - youtube@资源分享师_224
-      - youtube@资源分享师_229
-      - youtube@资源分享师_242
-      - youtube@资源分享师_248
-      - youtube@资源分享师_250
-      - 🇸🇨_塞舌尔_youtube@资源分享师_256
-      - youtube@资源分享师_259
-      - youtube@资源分享师_260
-      - youtube@资源分享师_263
-      - youtube@资源分享师_267
-      - youtube@资源分享师_268
-      - youtube@资源分享师_271
-      - 🇯🇵_日本_youtube@资源分享师_278
-      - youtube@资源分享师_285
-      - youtube@资源分享师_288
-      - youtube@资源分享师_290
-      - youtube@资源分享师_310
-      - 🇳🇱_荷兰_youtube@资源分享师_313
-      - youtube@资源分享师_316
-      - youtube@资源分享师_317
-      - youtube@资源分享师_322
-      - youtube@资源分享师_327
-      - youtube@资源分享师_330
-      - youtube@资源分享师_331
-      - youtube@资源分享师_332
-      - youtube@资源分享师_336
-      - youtube@资源分享师_337
-      - 🇩🇪_德国_youtube@资源分享师_338
-      - youtube@资源分享师_340
-      - youtube@资源分享师_342
-      - youtube@资源分享师_344
-      - 🇺🇸_美国_youtube@资源分享师_345
-      - 🇺🇸_美国_youtube@资源分享师_346
-      - 🇷🇺_俄罗斯_youtube@资源分享师_352
-      - youtube@资源分享师_354
-      - 🇪🇪_爱沙尼亚_youtube@资源分享师_355
-      - youtube@资源分享师_356
-      - 🇷🇺_俄罗斯_youtube@资源分享师_359
-      - youtube@资源分享师_363
-      - 🇹🇼_台湾_youtube@资源分享师_365
-      - 🇫🇮_芬兰_youtube@资源分享师_366
-      - 🇮🇷_伊朗_youtube@资源分享师_370
-      - 🇵🇱_波兰_youtube@资源分享师_371
+      - 🇩🇪_德国_youtube@资源分享师_189
+      - 🇮🇹_意大利_youtube@资源分享师_190
+      - 🇮🇹_意大利_youtube@资源分享师_191
+      - 🇮🇹_意大利_youtube@资源分享师_192
+      - 🇸🇪_瑞典_youtube@资源分享师_193
+      - 🇪🇪_爱沙尼亚_youtube@资源分享师_194
+      - 🇮🇹_意大利_youtube@资源分享师_195
+      - 🇪🇪_爱沙尼亚_youtube@资源分享师_196
+      - 🇪🇪_爱沙尼亚_youtube@资源分享师_197
+      - 🇮🇹_意大利_youtube@资源分享师_198
+      - 🇮🇹_意大利_youtube@资源分享师_199
+      - 🇮🇹_意大利_youtube@资源分享师_200
+      - 🇮🇹_意大利_youtube@资源分享师_201
+      - 🇮🇹_意大利_youtube@资源分享师_202
+      - 🇸🇨_塞舌尔_youtube@资源分享师_203
+      - 🇮🇹_意大利_youtube@资源分享师_204
+      - 🇷🇺_俄罗斯_youtube@资源分享师_205
+      - 🇸🇨_塞舌尔_youtube@资源分享师_206
+      - 🇩🇪_德国_youtube@资源分享师_207
   - name: Ⓜ️ 微软服务
     type: select
     proxies:
       - 🎯 全球直连
       - 🚀 节点选择
       - 🇭🇰_香港_youtube@资源分享师_01
-      - 🇭🇰_香港_youtube@资源分享师_05
-      - 🇹🇼_台湾_youtube@资源分享师_06
-      - 🇹🇼_台湾_youtube@资源分享师_07
-      - 🇹🇼_台湾_youtube@资源分享师_09
-      - 🇹🇼_台湾_youtube@资源分享师_10
-      - 🇭🇰_香港_youtube@资源分享师_11
-      - 🇰🇷_韩国_youtube@资源分享师_16
-      - 🇯🇵_日本_youtube@资源分享师_18
-      - 🇹🇼_台湾_youtube@资源分享师_19
-      - 🇩🇪_德国_youtube@资源分享师_20
-      - 🇺🇸_美国_youtube@资源分享师_21
-      - 🇫🇷_法国_youtube@资源分享师_22
-      - 🇩🇪_德国_youtube@资源分享师_23
-      - 🇩🇪_德国_youtube@资源分享师_24
-      - 🇩🇪_德国_youtube@资源分享师_25
-      - 🇺🇸_美国_youtube@资源分享师_26
-      - 🇺🇸_美国_youtube@资源分享师_27
-      - 🇮🇶_伊拉克_youtube@资源分享师_28
-      - 🇩🇪_德国_youtube@资源分享师_29
-      - 🇩🇪_德国_youtube@资源分享师_30
-      - 🇬🇧_英国_youtube@资源分享师_31
-      - 🇸🇬_新加坡_youtube@资源分享师_32
-      - 🇩🇪_德国_youtube@资源分享师_33
-      - 🇵🇱_波兰_youtube@资源分享师_35
-      - youtube@资源分享师_36
-      - youtube@资源分享师_37
-      - 🇸🇪_瑞典_youtube@资源分享师_38
-      - 🇦🇱_阿尔巴尼亚_youtube@资源分享师_39
-      - 🇩🇪_德国_youtube@资源分享师_41
-      - 🇺🇸_美国_youtube@资源分享师_42
-      - youtube@资源分享师_43
-      - youtube@资源分享师_44
-      - 🇺🇸_美国_youtube@资源分享师_45
-      - youtube@资源分享师_46
-      - youtube@资源分享师_47
-      - 🇭🇰_香港_youtube@资源分享师_48
-      - youtube@资源分享师_49
-      - 🇺🇸_美国_youtube@资源分享师_51
-      - 🇩🇪_德国_youtube@资源分享师_52
-      - 🇷🇺_俄罗斯_youtube@资源分享师_53
-      - 🇺🇸_美国_youtube@资源分享师_54
-      - youtube@资源分享师_55
-      - youtube@资源分享师_56
-      - youtube@资源分享师_58
-      - 🇳🇱_荷兰_youtube@资源分享师_59
-      - 🇩🇪_德国_youtube@资源分享师_60
-      - 🇯🇵_日本_youtube@资源分享师_61
-      - youtube@资源分享师_62
-      - youtube@资源分享师_63
-      - 🇩🇪_德国_youtube@资源分享师_64
-      - youtube@资源分享师_65
-      - 🇺🇸_美国_youtube@资源分享师_66
-      - youtube@资源分享师_67
-      - 🇺🇸_美国_youtube@资源分享师_68
-      - youtube@资源分享师_69
-      - youtube@资源分享师_70
-      - youtube@资源分享师_71
-      - 🇯🇵_日本_youtube@资源分享师_72
-      - 🇷🇺_俄罗斯_youtube@资源分享师_73
-      - youtube@资源分享师_74
-      - 🇩🇪_德国_youtube@资源分享师_76
-      - youtube@资源分享师_77
-      - youtube@资源分享师_79
+      - 🇦🇱_阿尔巴尼亚_youtube@资源分享师_02
+      - 🇸🇬_新加坡_youtube@资源分享师_03
+      - 🇩🇪_德国_youtube@资源分享师_09
+      - 🇩🇪_德国_youtube@资源分享师_10
+      - 🇸🇬_新加坡_youtube@资源分享师_12
+      - 🇩🇪_德国_youtube@资源分享师_13
+      - 🇯🇵_日本_youtube@资源分享师_16
+      - 🇩🇪_德国_youtube@资源分享师_17
+      - 🇺🇸_美国_youtube@资源分享师_18
+      - 🇷🇺_俄罗斯_youtube@资源分享师_22
+      - 🇳🇱_荷兰_youtube@资源分享师_28
+      - 🇱🇹_立陶宛_youtube@资源分享师_29
+      - 🇸🇨_塞舌尔_youtube@资源分享师_33
+      - 🇬🇪_格鲁吉亚_youtube@资源分享师_46
+      - 🇺🇸_美国_youtube@资源分享师_52
+      - 🇩🇪_德国_youtube@资源分享师_54
+      - 🇸🇨_塞舌尔_youtube@资源分享师_59
+      - youtube@资源分享师_68
+      - 🇩🇪_德国_youtube@资源分享师_70
+      - 🇸🇨_塞舌尔_youtube@资源分享师_71
+      - 🇲🇾_马来西亚_youtube@资源分享师_75
+      - 🇹🇭_泰国_youtube@资源分享师_79
       - youtube@资源分享师_80
-      - youtube@资源分享师_81
-      - youtube@资源分享师_82
-      - youtube@资源分享师_84
-      - youtube@资源分享师_85
-      - 🇳🇱_荷兰_youtube@资源分享师_86
-      - 🇩🇪_德国_youtube@资源分享师_87
-      - youtube@资源分享师_89
-      - youtube@资源分享师_90
-      - youtube@资源分享师_92
-      - youtube@资源分享师_93
-      - 🇳🇱_荷兰_youtube@资源分享师_94
+      - 🇺🇸_美国_youtube@资源分享师_82
+      - 🇨🇱_智利_youtube@资源分享师_83
+      - 🇦🇪_阿拉伯联合酋长国_youtube@资源分享师_85
+      - 🇳🇱_荷兰_youtube@资源分享师_90
+      - 🇰🇿_哈萨克斯坦_youtube@资源分享师_91
+      - 🇪🇬_埃及_youtube@资源分享师_94
       - youtube@资源分享师_95
-      - youtube@资源分享师_97
+      - 🇷🇺_俄罗斯_youtube@资源分享师_96
       - youtube@资源分享师_99
       - youtube@资源分享师_100
-      - youtube@资源分享师_101
-      - youtube@资源分享师_102
-      - youtube@资源分享师_103
-      - youtube@资源分享师_104
-      - 🇪🇪_爱沙尼亚_youtube@资源分享师_105
-      - youtube@资源分享师_107
-      - youtube@资源分享师_109
+      - 🇧🇪_比利时_youtube@资源分享师_101
+      - 🇹🇼_台湾_youtube@资源分享师_102
+      - 🇸🇬_新加坡_youtube@资源分享师_103
+      - 🇸🇪_瑞典_youtube@资源分享师_104
+      - 🇺🇸_美国_youtube@资源分享师_105
+      - 🇳🇱_荷兰_youtube@资源分享师_106
+      - 🇪🇪_爱沙尼亚_youtube@资源分享师_107
+      - 🇺🇸_美国_youtube@资源分享师_108
+      - 🇷🇺_俄罗斯_youtube@资源分享师_109
       - youtube@资源分享师_110
-      - 🇩🇪_德国_youtube@资源分享师_111
-      - 🇷🇺_俄罗斯_youtube@资源分享师_114
-      - youtube@资源分享师_117
-      - 🇷🇺_俄罗斯_youtube@资源分享师_118
-      - 🇸🇨_塞舌尔_youtube@资源分享师_119
-      - 🇩🇪_德国_youtube@资源分享师_121
-      - 🇷🇺_俄罗斯_youtube@资源分享师_124
-      - youtube@资源分享师_126
-      - youtube@资源分享师_127
-      - youtube@资源分享师_129
-      - 🇫🇮_芬兰_youtube@资源分享师_130
-      - youtube@资源分享师_131
-      - youtube@资源分享师_132
-      - youtube@资源分享师_138
-      - youtube@资源分享师_141
-      - youtube@资源分享师_144
-      - 🇩🇪_德国_youtube@资源分享师_147
+      - 🇵🇭_菲律宾_youtube@资源分享师_111
+      - 🇷🇺_俄罗斯_youtube@资源分享师_112
+      - 🇪🇪_爱沙尼亚_youtube@资源分享师_113
+      - 🇩🇪_德国_youtube@资源分享师_114
+      - 🇷🇺_俄罗斯_youtube@资源分享师_115
+      - 🇩🇪_德国_youtube@资源分享师_116
+      - 🇮🇹_意大利_youtube@资源分享师_117
+      - youtube@资源分享师_119
+      - 🇺🇸_美国_youtube@资源分享师_120
+      - 🇺🇸_美国_youtube@资源分享师_121
+      - 🇦🇺_澳大利亚_youtube@资源分享师_123
+      - 🇺🇦_乌克兰_youtube@资源分享师_124
+      - 🇫🇷_法国_youtube@资源分享师_125
+      - 🇱🇻_拉脱维亚_youtube@资源分享师_126
+      - 🇷🇸_塞尔维亚_youtube@资源分享师_127
+      - 🇪🇪_爱沙尼亚_youtube@资源分享师_128
+      - 🇸🇬_新加坡_youtube@资源分享师_129
+      - 🇸🇬_新加坡_youtube@资源分享师_130
+      - 🇸🇬_新加坡_youtube@资源分享师_131
+      - 🇲🇽_墨西哥_youtube@资源分享师_132
+      - 🇸🇦_沙特阿拉伯_youtube@资源分享师_133
+      - 🇸🇬_新加坡_youtube@资源分享师_134
+      - 🇺🇸_美国_youtube@资源分享师_135
+      - 🇩🇪_德国_youtube@资源分享师_137
+      - 🇰🇷_韩国_youtube@资源分享师_138
+      - 🇩🇪_德国_youtube@资源分享师_139
+      - 🇩🇰_丹麦_youtube@资源分享师_140
+      - 🇩🇪_德国_youtube@资源分享师_141
+      - 🇩🇪_德国_youtube@资源分享师_142
+      - 🇫🇷_法国_youtube@资源分享师_143
+      - 🇺🇸_美国_youtube@资源分享师_144
+      - 🇺🇸_美国_youtube@资源分享师_145
+      - 🇯🇵_日本_youtube@资源分享师_146
+      - 🇯🇵_日本_youtube@资源分享师_147
+      - youtube@资源分享师_148
+      - 🇩🇪_德国_youtube@资源分享师_149
       - 🇺🇸_美国_youtube@资源分享师_150
-      - youtube@资源分享师_155
-      - youtube@资源分享师_156
-      - 🇮🇷_伊朗_youtube@资源分享师_157
-      - 🇰🇷_韩国_youtube@资源分享师_158
-      - youtube@资源分享师_162
-      - youtube@资源分享师_165
-      - 🇸🇨_塞舌尔_youtube@资源分享师_169
-      - 🇩🇪_德国_youtube@资源分享师_184
+      - 🇰🇷_韩国_youtube@资源分享师_151
+      - 🇰🇷_韩国_youtube@资源分享师_152
+      - 🇯🇵_日本_youtube@资源分享师_153
+      - 🇸🇬_新加坡_youtube@资源分享师_154
+      - 🇫🇷_法国_youtube@资源分享师_156
+      - 🇫🇮_芬兰_youtube@资源分享师_157
+      - 🇷🇺_俄罗斯_youtube@资源分享师_158
+      - 🇺🇸_美国_youtube@资源分享师_160
+      - 🇸🇪_瑞典_youtube@资源分享师_161
+      - 🇪🇪_爱沙尼亚_youtube@资源分享师_162
+      - 🇫🇷_法国_youtube@资源分享师_163
+      - 🇷🇺_俄罗斯_youtube@资源分享师_165
+      - 🇩🇪_德国_youtube@资源分享师_167
+      - 🇨🇾_塞浦路斯_youtube@资源分享师_168
+      - 🇳🇱_荷兰_youtube@资源分享师_171
+      - 🇮🇷_伊朗_youtube@资源分享师_172
+      - 🇩🇪_德国_youtube@资源分享师_174
+      - 🇬🇧_英国_youtube@资源分享师_175
+      - 🇬🇧_英国_youtube@资源分享师_176
+      - 🇵🇱_波兰_youtube@资源分享师_177
+      - 🇹🇷_土耳其_youtube@资源分享师_178
+      - 🇺🇸_美国_youtube@资源分享师_179
+      - 🇷🇺_俄罗斯_youtube@资源分享师_180
+      - 🇪🇪_爱沙尼亚_youtube@资源分享师_181
+      - 🇷🇺_俄罗斯_youtube@资源分享师_182
+      - 🇸🇨_塞舌尔_youtube@资源分享师_183
+      - 🇪🇪_爱沙尼亚_youtube@资源分享师_184
+      - 🇳🇱_荷兰_youtube@资源分享师_185
+      - 🇳🇱_荷兰_youtube@资源分享师_186
+      - 🇩🇪_德国_youtube@资源分享师_187
       - 🇩🇪_德国_youtube@资源分享师_188
-      - 🇷🇺_俄罗斯_youtube@资源分享师_201
-      - youtube@资源分享师_205
-      - youtube@资源分享师_209
-      - youtube@资源分享师_210
-      - youtube@资源分享师_217
-      - youtube@资源分享师_224
-      - youtube@资源分享师_229
-      - youtube@资源分享师_242
-      - youtube@资源分享师_248
-      - youtube@资源分享师_250
-      - 🇸🇨_塞舌尔_youtube@资源分享师_256
-      - youtube@资源分享师_259
-      - youtube@资源分享师_260
-      - youtube@资源分享师_263
-      - youtube@资源分享师_267
-      - youtube@资源分享师_268
-      - youtube@资源分享师_271
-      - 🇯🇵_日本_youtube@资源分享师_278
-      - youtube@资源分享师_285
-      - youtube@资源分享师_288
-      - youtube@资源分享师_290
-      - youtube@资源分享师_310
-      - 🇳🇱_荷兰_youtube@资源分享师_313
-      - youtube@资源分享师_316
-      - youtube@资源分享师_317
-      - youtube@资源分享师_322
-      - youtube@资源分享师_327
-      - youtube@资源分享师_330
-      - youtube@资源分享师_331
-      - youtube@资源分享师_332
-      - youtube@资源分享师_336
-      - youtube@资源分享师_337
-      - 🇩🇪_德国_youtube@资源分享师_338
-      - youtube@资源分享师_340
-      - youtube@资源分享师_342
-      - youtube@资源分享师_344
-      - 🇺🇸_美国_youtube@资源分享师_345
-      - 🇺🇸_美国_youtube@资源分享师_346
-      - 🇷🇺_俄罗斯_youtube@资源分享师_352
-      - youtube@资源分享师_354
-      - 🇪🇪_爱沙尼亚_youtube@资源分享师_355
-      - youtube@资源分享师_356
-      - 🇷🇺_俄罗斯_youtube@资源分享师_359
-      - youtube@资源分享师_363
-      - 🇹🇼_台湾_youtube@资源分享师_365
-      - 🇫🇮_芬兰_youtube@资源分享师_366
-      - 🇮🇷_伊朗_youtube@资源分享师_370
-      - 🇵🇱_波兰_youtube@资源分享师_371
+      - 🇩🇪_德国_youtube@资源分享师_189
+      - 🇮🇹_意大利_youtube@资源分享师_190
+      - 🇮🇹_意大利_youtube@资源分享师_191
+      - 🇮🇹_意大利_youtube@资源分享师_192
+      - 🇸🇪_瑞典_youtube@资源分享师_193
+      - 🇪🇪_爱沙尼亚_youtube@资源分享师_194
+      - 🇮🇹_意大利_youtube@资源分享师_195
+      - 🇪🇪_爱沙尼亚_youtube@资源分享师_196
+      - 🇪🇪_爱沙尼亚_youtube@资源分享师_197
+      - 🇮🇹_意大利_youtube@资源分享师_198
+      - 🇮🇹_意大利_youtube@资源分享师_199
+      - 🇮🇹_意大利_youtube@资源分享师_200
+      - 🇮🇹_意大利_youtube@资源分享师_201
+      - 🇮🇹_意大利_youtube@资源分享师_202
+      - 🇸🇨_塞舌尔_youtube@资源分享师_203
+      - 🇮🇹_意大利_youtube@资源分享师_204
+      - 🇷🇺_俄罗斯_youtube@资源分享师_205
+      - 🇸🇨_塞舌尔_youtube@资源分享师_206
+      - 🇩🇪_德国_youtube@资源分享师_207
   - name: 🍎 苹果服务
     type: select
     proxies:
       - 🚀 节点选择
       - 🎯 全球直连
       - 🇭🇰_香港_youtube@资源分享师_01
-      - 🇭🇰_香港_youtube@资源分享师_05
-      - 🇹🇼_台湾_youtube@资源分享师_06
-      - 🇹🇼_台湾_youtube@资源分享师_07
-      - 🇹🇼_台湾_youtube@资源分享师_09
-      - 🇹🇼_台湾_youtube@资源分享师_10
-      - 🇭🇰_香港_youtube@资源分享师_11
-      - 🇰🇷_韩国_youtube@资源分享师_16
-      - 🇯🇵_日本_youtube@资源分享师_18
-      - 🇹🇼_台湾_youtube@资源分享师_19
-      - 🇩🇪_德国_youtube@资源分享师_20
-      - 🇺🇸_美国_youtube@资源分享师_21
-      - 🇫🇷_法国_youtube@资源分享师_22
-      - 🇩🇪_德国_youtube@资源分享师_23
-      - 🇩🇪_德国_youtube@资源分享师_24
-      - 🇩🇪_德国_youtube@资源分享师_25
-      - 🇺🇸_美国_youtube@资源分享师_26
-      - 🇺🇸_美国_youtube@资源分享师_27
-      - 🇮🇶_伊拉克_youtube@资源分享师_28
-      - 🇩🇪_德国_youtube@资源分享师_29
-      - 🇩🇪_德国_youtube@资源分享师_30
-      - 🇬🇧_英国_youtube@资源分享师_31
-      - 🇸🇬_新加坡_youtube@资源分享师_32
-      - 🇩🇪_德国_youtube@资源分享师_33
-      - 🇵🇱_波兰_youtube@资源分享师_35
-      - youtube@资源分享师_36
-      - youtube@资源分享师_37
-      - 🇸🇪_瑞典_youtube@资源分享师_38
-      - 🇦🇱_阿尔巴尼亚_youtube@资源分享师_39
-      - 🇩🇪_德国_youtube@资源分享师_41
-      - 🇺🇸_美国_youtube@资源分享师_42
-      - youtube@资源分享师_43
-      - youtube@资源分享师_44
-      - 🇺🇸_美国_youtube@资源分享师_45
-      - youtube@资源分享师_46
-      - youtube@资源分享师_47
-      - 🇭🇰_香港_youtube@资源分享师_48
-      - youtube@资源分享师_49
-      - 🇺🇸_美国_youtube@资源分享师_51
-      - 🇩🇪_德国_youtube@资源分享师_52
-      - 🇷🇺_俄罗斯_youtube@资源分享师_53
-      - 🇺🇸_美国_youtube@资源分享师_54
-      - youtube@资源分享师_55
-      - youtube@资源分享师_56
-      - youtube@资源分享师_58
-      - 🇳🇱_荷兰_youtube@资源分享师_59
-      - 🇩🇪_德国_youtube@资源分享师_60
-      - 🇯🇵_日本_youtube@资源分享师_61
-      - youtube@资源分享师_62
-      - youtube@资源分享师_63
-      - 🇩🇪_德国_youtube@资源分享师_64
-      - youtube@资源分享师_65
-      - 🇺🇸_美国_youtube@资源分享师_66
-      - youtube@资源分享师_67
-      - 🇺🇸_美国_youtube@资源分享师_68
-      - youtube@资源分享师_69
-      - youtube@资源分享师_70
-      - youtube@资源分享师_71
-      - 🇯🇵_日本_youtube@资源分享师_72
-      - 🇷🇺_俄罗斯_youtube@资源分享师_73
-      - youtube@资源分享师_74
-      - 🇩🇪_德国_youtube@资源分享师_76
-      - youtube@资源分享师_77
-      - youtube@资源分享师_79
+      - 🇦🇱_阿尔巴尼亚_youtube@资源分享师_02
+      - 🇸🇬_新加坡_youtube@资源分享师_03
+      - 🇩🇪_德国_youtube@资源分享师_09
+      - 🇩🇪_德国_youtube@资源分享师_10
+      - 🇸🇬_新加坡_youtube@资源分享师_12
+      - 🇩🇪_德国_youtube@资源分享师_13
+      - 🇯🇵_日本_youtube@资源分享师_16
+      - 🇩🇪_德国_youtube@资源分享师_17
+      - 🇺🇸_美国_youtube@资源分享师_18
+      - 🇷🇺_俄罗斯_youtube@资源分享师_22
+      - 🇳🇱_荷兰_youtube@资源分享师_28
+      - 🇱🇹_立陶宛_youtube@资源分享师_29
+      - 🇸🇨_塞舌尔_youtube@资源分享师_33
+      - 🇬🇪_格鲁吉亚_youtube@资源分享师_46
+      - 🇺🇸_美国_youtube@资源分享师_52
+      - 🇩🇪_德国_youtube@资源分享师_54
+      - 🇸🇨_塞舌尔_youtube@资源分享师_59
+      - youtube@资源分享师_68
+      - 🇩🇪_德国_youtube@资源分享师_70
+      - 🇸🇨_塞舌尔_youtube@资源分享师_71
+      - 🇲🇾_马来西亚_youtube@资源分享师_75
+      - 🇹🇭_泰国_youtube@资源分享师_79
       - youtube@资源分享师_80
-      - youtube@资源分享师_81
-      - youtube@资源分享师_82
-      - youtube@资源分享师_84
-      - youtube@资源分享师_85
-      - 🇳🇱_荷兰_youtube@资源分享师_86
-      - 🇩🇪_德国_youtube@资源分享师_87
-      - youtube@资源分享师_89
-      - youtube@资源分享师_90
-      - youtube@资源分享师_92
-      - youtube@资源分享师_93
-      - 🇳🇱_荷兰_youtube@资源分享师_94
+      - 🇺🇸_美国_youtube@资源分享师_82
+      - 🇨🇱_智利_youtube@资源分享师_83
+      - 🇦🇪_阿拉伯联合酋长国_youtube@资源分享师_85
+      - 🇳🇱_荷兰_youtube@资源分享师_90
+      - 🇰🇿_哈萨克斯坦_youtube@资源分享师_91
+      - 🇪🇬_埃及_youtube@资源分享师_94
       - youtube@资源分享师_95
-      - youtube@资源分享师_97
+      - 🇷🇺_俄罗斯_youtube@资源分享师_96
       - youtube@资源分享师_99
       - youtube@资源分享师_100
-      - youtube@资源分享师_101
-      - youtube@资源分享师_102
-      - youtube@资源分享师_103
-      - youtube@资源分享师_104
-      - 🇪🇪_爱沙尼亚_youtube@资源分享师_105
-      - youtube@资源分享师_107
-      - youtube@资源分享师_109
+      - 🇧🇪_比利时_youtube@资源分享师_101
+      - 🇹🇼_台湾_youtube@资源分享师_102
+      - 🇸🇬_新加坡_youtube@资源分享师_103
+      - 🇸🇪_瑞典_youtube@资源分享师_104
+      - 🇺🇸_美国_youtube@资源分享师_105
+      - 🇳🇱_荷兰_youtube@资源分享师_106
+      - 🇪🇪_爱沙尼亚_youtube@资源分享师_107
+      - 🇺🇸_美国_youtube@资源分享师_108
+      - 🇷🇺_俄罗斯_youtube@资源分享师_109
       - youtube@资源分享师_110
-      - 🇩🇪_德国_youtube@资源分享师_111
-      - 🇷🇺_俄罗斯_youtube@资源分享师_114
-      - youtube@资源分享师_117
-      - 🇷🇺_俄罗斯_youtube@资源分享师_118
-      - 🇸🇨_塞舌尔_youtube@资源分享师_119
-      - 🇩🇪_德国_youtube@资源分享师_121
-      - 🇷🇺_俄罗斯_youtube@资源分享师_124
-      - youtube@资源分享师_126
-      - youtube@资源分享师_127
-      - youtube@资源分享师_129
-      - 🇫🇮_芬兰_youtube@资源分享师_130
-      - youtube@资源分享师_131
-      - youtube@资源分享师_132
-      - youtube@资源分享师_138
-      - youtube@资源分享师_141
-      - youtube@资源分享师_144
-      - 🇩🇪_德国_youtube@资源分享师_147
+      - 🇵🇭_菲律宾_youtube@资源分享师_111
+      - 🇷🇺_俄罗斯_youtube@资源分享师_112
+      - 🇪🇪_爱沙尼亚_youtube@资源分享师_113
+      - 🇩🇪_德国_youtube@资源分享师_114
+      - 🇷🇺_俄罗斯_youtube@资源分享师_115
+      - 🇩🇪_德国_youtube@资源分享师_116
+      - 🇮🇹_意大利_youtube@资源分享师_117
+      - youtube@资源分享师_119
+      - 🇺🇸_美国_youtube@资源分享师_120
+      - 🇺🇸_美国_youtube@资源分享师_121
+      - 🇦🇺_澳大利亚_youtube@资源分享师_123
+      - 🇺🇦_乌克兰_youtube@资源分享师_124
+      - 🇫🇷_法国_youtube@资源分享师_125
+      - 🇱🇻_拉脱维亚_youtube@资源分享师_126
+      - 🇷🇸_塞尔维亚_youtube@资源分享师_127
+      - 🇪🇪_爱沙尼亚_youtube@资源分享师_128
+      - 🇸🇬_新加坡_youtube@资源分享师_129
+      - 🇸🇬_新加坡_youtube@资源分享师_130
+      - 🇸🇬_新加坡_youtube@资源分享师_131
+      - 🇲🇽_墨西哥_youtube@资源分享师_132
+      - 🇸🇦_沙特阿拉伯_youtube@资源分享师_133
+      - 🇸🇬_新加坡_youtube@资源分享师_134
+      - 🇺🇸_美国_youtube@资源分享师_135
+      - 🇩🇪_德国_youtube@资源分享师_137
+      - 🇰🇷_韩国_youtube@资源分享师_138
+      - 🇩🇪_德国_youtube@资源分享师_139
+      - 🇩🇰_丹麦_youtube@资源分享师_140
+      - 🇩🇪_德国_youtube@资源分享师_141
+      - 🇩🇪_德国_youtube@资源分享师_142
+      - 🇫🇷_法国_youtube@资源分享师_143
+      - 🇺🇸_美国_youtube@资源分享师_144
+      - 🇺🇸_美国_youtube@资源分享师_145
+      - 🇯🇵_日本_youtube@资源分享师_146
+      - 🇯🇵_日本_youtube@资源分享师_147
+      - youtube@资源分享师_148
+      - 🇩🇪_德国_youtube@资源分享师_149
       - 🇺🇸_美国_youtube@资源分享师_150
-      - youtube@资源分享师_155
-      - youtube@资源分享师_156
-      - 🇮🇷_伊朗_youtube@资源分享师_157
-      - 🇰🇷_韩国_youtube@资源分享师_158
-      - youtube@资源分享师_162
-      - youtube@资源分享师_165
-      - 🇸🇨_塞舌尔_youtube@资源分享师_169
-      - 🇩🇪_德国_youtube@资源分享师_184
+      - 🇰🇷_韩国_youtube@资源分享师_151
+      - 🇰🇷_韩国_youtube@资源分享师_152
+      - 🇯🇵_日本_youtube@资源分享师_153
+      - 🇸🇬_新加坡_youtube@资源分享师_154
+      - 🇫🇷_法国_youtube@资源分享师_156
+      - 🇫🇮_芬兰_youtube@资源分享师_157
+      - 🇷🇺_俄罗斯_youtube@资源分享师_158
+      - 🇺🇸_美国_youtube@资源分享师_160
+      - 🇸🇪_瑞典_youtube@资源分享师_161
+      - 🇪🇪_爱沙尼亚_youtube@资源分享师_162
+      - 🇫🇷_法国_youtube@资源分享师_163
+      - 🇷🇺_俄罗斯_youtube@资源分享师_165
+      - 🇩🇪_德国_youtube@资源分享师_167
+      - 🇨🇾_塞浦路斯_youtube@资源分享师_168
+      - 🇳🇱_荷兰_youtube@资源分享师_171
+      - 🇮🇷_伊朗_youtube@资源分享师_172
+      - 🇩🇪_德国_youtube@资源分享师_174
+      - 🇬🇧_英国_youtube@资源分享师_175
+      - 🇬🇧_英国_youtube@资源分享师_176
+      - 🇵🇱_波兰_youtube@资源分享师_177
+      - 🇹🇷_土耳其_youtube@资源分享师_178
+      - 🇺🇸_美国_youtube@资源分享师_179
+      - 🇷🇺_俄罗斯_youtube@资源分享师_180
+      - 🇪🇪_爱沙尼亚_youtube@资源分享师_181
+      - 🇷🇺_俄罗斯_youtube@资源分享师_182
+      - 🇸🇨_塞舌尔_youtube@资源分享师_183
+      - 🇪🇪_爱沙尼亚_youtube@资源分享师_184
+      - 🇳🇱_荷兰_youtube@资源分享师_185
+      - 🇳🇱_荷兰_youtube@资源分享师_186
+      - 🇩🇪_德国_youtube@资源分享师_187
       - 🇩🇪_德国_youtube@资源分享师_188
-      - 🇷🇺_俄罗斯_youtube@资源分享师_201
-      - youtube@资源分享师_205
-      - youtube@资源分享师_209
-      - youtube@资源分享师_210
-      - youtube@资源分享师_217
-      - youtube@资源分享师_224
-      - youtube@资源分享师_229
-      - youtube@资源分享师_242
-      - youtube@资源分享师_248
-      - youtube@资源分享师_250
-      - 🇸🇨_塞舌尔_youtube@资源分享师_256
-      - youtube@资源分享师_259
-      - youtube@资源分享师_260
-      - youtube@资源分享师_263
-      - youtube@资源分享师_267
-      - youtube@资源分享师_268
-      - youtube@资源分享师_271
-      - 🇯🇵_日本_youtube@资源分享师_278
-      - youtube@资源分享师_285
-      - youtube@资源分享师_288
-      - youtube@资源分享师_290
-      - youtube@资源分享师_310
-      - 🇳🇱_荷兰_youtube@资源分享师_313
-      - youtube@资源分享师_316
-      - youtube@资源分享师_317
-      - youtube@资源分享师_322
-      - youtube@资源分享师_327
-      - youtube@资源分享师_330
-      - youtube@资源分享师_331
-      - youtube@资源分享师_332
-      - youtube@资源分享师_336
-      - youtube@资源分享师_337
-      - 🇩🇪_德国_youtube@资源分享师_338
-      - youtube@资源分享师_340
-      - youtube@资源分享师_342
-      - youtube@资源分享师_344
-      - 🇺🇸_美国_youtube@资源分享师_345
-      - 🇺🇸_美国_youtube@资源分享师_346
-      - 🇷🇺_俄罗斯_youtube@资源分享师_352
-      - youtube@资源分享师_354
-      - 🇪🇪_爱沙尼亚_youtube@资源分享师_355
-      - youtube@资源分享师_356
-      - 🇷🇺_俄罗斯_youtube@资源分享师_359
-      - youtube@资源分享师_363
-      - 🇹🇼_台湾_youtube@资源分享师_365
-      - 🇫🇮_芬兰_youtube@资源分享师_366
-      - 🇮🇷_伊朗_youtube@资源分享师_370
-      - 🇵🇱_波兰_youtube@资源分享师_371
+      - 🇩🇪_德国_youtube@资源分享师_189
+      - 🇮🇹_意大利_youtube@资源分享师_190
+      - 🇮🇹_意大利_youtube@资源分享师_191
+      - 🇮🇹_意大利_youtube@资源分享师_192
+      - 🇸🇪_瑞典_youtube@资源分享师_193
+      - 🇪🇪_爱沙尼亚_youtube@资源分享师_194
+      - 🇮🇹_意大利_youtube@资源分享师_195
+      - 🇪🇪_爱沙尼亚_youtube@资源分享师_196
+      - 🇪🇪_爱沙尼亚_youtube@资源分享师_197
+      - 🇮🇹_意大利_youtube@资源分享师_198
+      - 🇮🇹_意大利_youtube@资源分享师_199
+      - 🇮🇹_意大利_youtube@资源分享师_200
+      - 🇮🇹_意大利_youtube@资源分享师_201
+      - 🇮🇹_意大利_youtube@资源分享师_202
+      - 🇸🇨_塞舌尔_youtube@资源分享师_203
+      - 🇮🇹_意大利_youtube@资源分享师_204
+      - 🇷🇺_俄罗斯_youtube@资源分享师_205
+      - 🇸🇨_塞舌尔_youtube@资源分享师_206
+      - 🇩🇪_德国_youtube@资源分享师_207
   - name: 🎯 全球直连
     type: select
     proxies:
@@ -3683,168 +3034,136 @@ proxy-groups:
       - 🎯 全球直连
       - ♻️ 自动选择
       - 🇭🇰_香港_youtube@资源分享师_01
-      - 🇭🇰_香港_youtube@资源分享师_05
-      - 🇹🇼_台湾_youtube@资源分享师_06
-      - 🇹🇼_台湾_youtube@资源分享师_07
-      - 🇹🇼_台湾_youtube@资源分享师_09
-      - 🇹🇼_台湾_youtube@资源分享师_10
-      - 🇭🇰_香港_youtube@资源分享师_11
-      - 🇰🇷_韩国_youtube@资源分享师_16
-      - 🇯🇵_日本_youtube@资源分享师_18
-      - 🇹🇼_台湾_youtube@资源分享师_19
-      - 🇩🇪_德国_youtube@资源分享师_20
-      - 🇺🇸_美国_youtube@资源分享师_21
-      - 🇫🇷_法国_youtube@资源分享师_22
-      - 🇩🇪_德国_youtube@资源分享师_23
-      - 🇩🇪_德国_youtube@资源分享师_24
-      - 🇩🇪_德国_youtube@资源分享师_25
-      - 🇺🇸_美国_youtube@资源分享师_26
-      - 🇺🇸_美国_youtube@资源分享师_27
-      - 🇮🇶_伊拉克_youtube@资源分享师_28
-      - 🇩🇪_德国_youtube@资源分享师_29
-      - 🇩🇪_德国_youtube@资源分享师_30
-      - 🇬🇧_英国_youtube@资源分享师_31
-      - 🇸🇬_新加坡_youtube@资源分享师_32
-      - 🇩🇪_德国_youtube@资源分享师_33
-      - 🇵🇱_波兰_youtube@资源分享师_35
-      - youtube@资源分享师_36
-      - youtube@资源分享师_37
-      - 🇸🇪_瑞典_youtube@资源分享师_38
-      - 🇦🇱_阿尔巴尼亚_youtube@资源分享师_39
-      - 🇩🇪_德国_youtube@资源分享师_41
-      - 🇺🇸_美国_youtube@资源分享师_42
-      - youtube@资源分享师_43
-      - youtube@资源分享师_44
-      - 🇺🇸_美国_youtube@资源分享师_45
-      - youtube@资源分享师_46
-      - youtube@资源分享师_47
-      - 🇭🇰_香港_youtube@资源分享师_48
-      - youtube@资源分享师_49
-      - 🇺🇸_美国_youtube@资源分享师_51
-      - 🇩🇪_德国_youtube@资源分享师_52
-      - 🇷🇺_俄罗斯_youtube@资源分享师_53
-      - 🇺🇸_美国_youtube@资源分享师_54
-      - youtube@资源分享师_55
-      - youtube@资源分享师_56
-      - youtube@资源分享师_58
-      - 🇳🇱_荷兰_youtube@资源分享师_59
-      - 🇩🇪_德国_youtube@资源分享师_60
-      - 🇯🇵_日本_youtube@资源分享师_61
-      - youtube@资源分享师_62
-      - youtube@资源分享师_63
-      - 🇩🇪_德国_youtube@资源分享师_64
-      - youtube@资源分享师_65
-      - 🇺🇸_美国_youtube@资源分享师_66
-      - youtube@资源分享师_67
-      - 🇺🇸_美国_youtube@资源分享师_68
-      - youtube@资源分享师_69
-      - youtube@资源分享师_70
-      - youtube@资源分享师_71
-      - 🇯🇵_日本_youtube@资源分享师_72
-      - 🇷🇺_俄罗斯_youtube@资源分享师_73
-      - youtube@资源分享师_74
-      - 🇩🇪_德国_youtube@资源分享师_76
-      - youtube@资源分享师_77
-      - youtube@资源分享师_79
+      - 🇦🇱_阿尔巴尼亚_youtube@资源分享师_02
+      - 🇸🇬_新加坡_youtube@资源分享师_03
+      - 🇩🇪_德国_youtube@资源分享师_09
+      - 🇩🇪_德国_youtube@资源分享师_10
+      - 🇸🇬_新加坡_youtube@资源分享师_12
+      - 🇩🇪_德国_youtube@资源分享师_13
+      - 🇯🇵_日本_youtube@资源分享师_16
+      - 🇩🇪_德国_youtube@资源分享师_17
+      - 🇺🇸_美国_youtube@资源分享师_18
+      - 🇷🇺_俄罗斯_youtube@资源分享师_22
+      - 🇳🇱_荷兰_youtube@资源分享师_28
+      - 🇱🇹_立陶宛_youtube@资源分享师_29
+      - 🇸🇨_塞舌尔_youtube@资源分享师_33
+      - 🇬🇪_格鲁吉亚_youtube@资源分享师_46
+      - 🇺🇸_美国_youtube@资源分享师_52
+      - 🇩🇪_德国_youtube@资源分享师_54
+      - 🇸🇨_塞舌尔_youtube@资源分享师_59
+      - youtube@资源分享师_68
+      - 🇩🇪_德国_youtube@资源分享师_70
+      - 🇸🇨_塞舌尔_youtube@资源分享师_71
+      - 🇲🇾_马来西亚_youtube@资源分享师_75
+      - 🇹🇭_泰国_youtube@资源分享师_79
       - youtube@资源分享师_80
-      - youtube@资源分享师_81
-      - youtube@资源分享师_82
-      - youtube@资源分享师_84
-      - youtube@资源分享师_85
-      - 🇳🇱_荷兰_youtube@资源分享师_86
-      - 🇩🇪_德国_youtube@资源分享师_87
-      - youtube@资源分享师_89
-      - youtube@资源分享师_90
-      - youtube@资源分享师_92
-      - youtube@资源分享师_93
-      - 🇳🇱_荷兰_youtube@资源分享师_94
+      - 🇺🇸_美国_youtube@资源分享师_82
+      - 🇨🇱_智利_youtube@资源分享师_83
+      - 🇦🇪_阿拉伯联合酋长国_youtube@资源分享师_85
+      - 🇳🇱_荷兰_youtube@资源分享师_90
+      - 🇰🇿_哈萨克斯坦_youtube@资源分享师_91
+      - 🇪🇬_埃及_youtube@资源分享师_94
       - youtube@资源分享师_95
-      - youtube@资源分享师_97
+      - 🇷🇺_俄罗斯_youtube@资源分享师_96
       - youtube@资源分享师_99
       - youtube@资源分享师_100
-      - youtube@资源分享师_101
-      - youtube@资源分享师_102
-      - youtube@资源分享师_103
-      - youtube@资源分享师_104
-      - 🇪🇪_爱沙尼亚_youtube@资源分享师_105
-      - youtube@资源分享师_107
-      - youtube@资源分享师_109
+      - 🇧🇪_比利时_youtube@资源分享师_101
+      - 🇹🇼_台湾_youtube@资源分享师_102
+      - 🇸🇬_新加坡_youtube@资源分享师_103
+      - 🇸🇪_瑞典_youtube@资源分享师_104
+      - 🇺🇸_美国_youtube@资源分享师_105
+      - 🇳🇱_荷兰_youtube@资源分享师_106
+      - 🇪🇪_爱沙尼亚_youtube@资源分享师_107
+      - 🇺🇸_美国_youtube@资源分享师_108
+      - 🇷🇺_俄罗斯_youtube@资源分享师_109
       - youtube@资源分享师_110
-      - 🇩🇪_德国_youtube@资源分享师_111
-      - 🇷🇺_俄罗斯_youtube@资源分享师_114
-      - youtube@资源分享师_117
-      - 🇷🇺_俄罗斯_youtube@资源分享师_118
-      - 🇸🇨_塞舌尔_youtube@资源分享师_119
-      - 🇩🇪_德国_youtube@资源分享师_121
-      - 🇷🇺_俄罗斯_youtube@资源分享师_124
-      - youtube@资源分享师_126
-      - youtube@资源分享师_127
-      - youtube@资源分享师_129
-      - 🇫🇮_芬兰_youtube@资源分享师_130
-      - youtube@资源分享师_131
-      - youtube@资源分享师_132
-      - youtube@资源分享师_138
-      - youtube@资源分享师_141
-      - youtube@资源分享师_144
-      - 🇩🇪_德国_youtube@资源分享师_147
+      - 🇵🇭_菲律宾_youtube@资源分享师_111
+      - 🇷🇺_俄罗斯_youtube@资源分享师_112
+      - 🇪🇪_爱沙尼亚_youtube@资源分享师_113
+      - 🇩🇪_德国_youtube@资源分享师_114
+      - 🇷🇺_俄罗斯_youtube@资源分享师_115
+      - 🇩🇪_德国_youtube@资源分享师_116
+      - 🇮🇹_意大利_youtube@资源分享师_117
+      - youtube@资源分享师_119
+      - 🇺🇸_美国_youtube@资源分享师_120
+      - 🇺🇸_美国_youtube@资源分享师_121
+      - 🇦🇺_澳大利亚_youtube@资源分享师_123
+      - 🇺🇦_乌克兰_youtube@资源分享师_124
+      - 🇫🇷_法国_youtube@资源分享师_125
+      - 🇱🇻_拉脱维亚_youtube@资源分享师_126
+      - 🇷🇸_塞尔维亚_youtube@资源分享师_127
+      - 🇪🇪_爱沙尼亚_youtube@资源分享师_128
+      - 🇸🇬_新加坡_youtube@资源分享师_129
+      - 🇸🇬_新加坡_youtube@资源分享师_130
+      - 🇸🇬_新加坡_youtube@资源分享师_131
+      - 🇲🇽_墨西哥_youtube@资源分享师_132
+      - 🇸🇦_沙特阿拉伯_youtube@资源分享师_133
+      - 🇸🇬_新加坡_youtube@资源分享师_134
+      - 🇺🇸_美国_youtube@资源分享师_135
+      - 🇩🇪_德国_youtube@资源分享师_137
+      - 🇰🇷_韩国_youtube@资源分享师_138
+      - 🇩🇪_德国_youtube@资源分享师_139
+      - 🇩🇰_丹麦_youtube@资源分享师_140
+      - 🇩🇪_德国_youtube@资源分享师_141
+      - 🇩🇪_德国_youtube@资源分享师_142
+      - 🇫🇷_法国_youtube@资源分享师_143
+      - 🇺🇸_美国_youtube@资源分享师_144
+      - 🇺🇸_美国_youtube@资源分享师_145
+      - 🇯🇵_日本_youtube@资源分享师_146
+      - 🇯🇵_日本_youtube@资源分享师_147
+      - youtube@资源分享师_148
+      - 🇩🇪_德国_youtube@资源分享师_149
       - 🇺🇸_美国_youtube@资源分享师_150
-      - youtube@资源分享师_155
-      - youtube@资源分享师_156
-      - 🇮🇷_伊朗_youtube@资源分享师_157
-      - 🇰🇷_韩国_youtube@资源分享师_158
-      - youtube@资源分享师_162
-      - youtube@资源分享师_165
-      - 🇸🇨_塞舌尔_youtube@资源分享师_169
-      - 🇩🇪_德国_youtube@资源分享师_184
+      - 🇰🇷_韩国_youtube@资源分享师_151
+      - 🇰🇷_韩国_youtube@资源分享师_152
+      - 🇯🇵_日本_youtube@资源分享师_153
+      - 🇸🇬_新加坡_youtube@资源分享师_154
+      - 🇫🇷_法国_youtube@资源分享师_156
+      - 🇫🇮_芬兰_youtube@资源分享师_157
+      - 🇷🇺_俄罗斯_youtube@资源分享师_158
+      - 🇺🇸_美国_youtube@资源分享师_160
+      - 🇸🇪_瑞典_youtube@资源分享师_161
+      - 🇪🇪_爱沙尼亚_youtube@资源分享师_162
+      - 🇫🇷_法国_youtube@资源分享师_163
+      - 🇷🇺_俄罗斯_youtube@资源分享师_165
+      - 🇩🇪_德国_youtube@资源分享师_167
+      - 🇨🇾_塞浦路斯_youtube@资源分享师_168
+      - 🇳🇱_荷兰_youtube@资源分享师_171
+      - 🇮🇷_伊朗_youtube@资源分享师_172
+      - 🇩🇪_德国_youtube@资源分享师_174
+      - 🇬🇧_英国_youtube@资源分享师_175
+      - 🇬🇧_英国_youtube@资源分享师_176
+      - 🇵🇱_波兰_youtube@资源分享师_177
+      - 🇹🇷_土耳其_youtube@资源分享师_178
+      - 🇺🇸_美国_youtube@资源分享师_179
+      - 🇷🇺_俄罗斯_youtube@资源分享师_180
+      - 🇪🇪_爱沙尼亚_youtube@资源分享师_181
+      - 🇷🇺_俄罗斯_youtube@资源分享师_182
+      - 🇸🇨_塞舌尔_youtube@资源分享师_183
+      - 🇪🇪_爱沙尼亚_youtube@资源分享师_184
+      - 🇳🇱_荷兰_youtube@资源分享师_185
+      - 🇳🇱_荷兰_youtube@资源分享师_186
+      - 🇩🇪_德国_youtube@资源分享师_187
       - 🇩🇪_德国_youtube@资源分享师_188
-      - 🇷🇺_俄罗斯_youtube@资源分享师_201
-      - youtube@资源分享师_205
-      - youtube@资源分享师_209
-      - youtube@资源分享师_210
-      - youtube@资源分享师_217
-      - youtube@资源分享师_224
-      - youtube@资源分享师_229
-      - youtube@资源分享师_242
-      - youtube@资源分享师_248
-      - youtube@资源分享师_250
-      - 🇸🇨_塞舌尔_youtube@资源分享师_256
-      - youtube@资源分享师_259
-      - youtube@资源分享师_260
-      - youtube@资源分享师_263
-      - youtube@资源分享师_267
-      - youtube@资源分享师_268
-      - youtube@资源分享师_271
-      - 🇯🇵_日本_youtube@资源分享师_278
-      - youtube@资源分享师_285
-      - youtube@资源分享师_288
-      - youtube@资源分享师_290
-      - youtube@资源分享师_310
-      - 🇳🇱_荷兰_youtube@资源分享师_313
-      - youtube@资源分享师_316
-      - youtube@资源分享师_317
-      - youtube@资源分享师_322
-      - youtube@资源分享师_327
-      - youtube@资源分享师_330
-      - youtube@资源分享师_331
-      - youtube@资源分享师_332
-      - youtube@资源分享师_336
-      - youtube@资源分享师_337
-      - 🇩🇪_德国_youtube@资源分享师_338
-      - youtube@资源分享师_340
-      - youtube@资源分享师_342
-      - youtube@资源分享师_344
-      - 🇺🇸_美国_youtube@资源分享师_345
-      - 🇺🇸_美国_youtube@资源分享师_346
-      - 🇷🇺_俄罗斯_youtube@资源分享师_352
-      - youtube@资源分享师_354
-      - 🇪🇪_爱沙尼亚_youtube@资源分享师_355
-      - youtube@资源分享师_356
-      - 🇷🇺_俄罗斯_youtube@资源分享师_359
-      - youtube@资源分享师_363
-      - 🇹🇼_台湾_youtube@资源分享师_365
-      - 🇫🇮_芬兰_youtube@资源分享师_366
-      - 🇮🇷_伊朗_youtube@资源分享师_370
-      - 🇵🇱_波兰_youtube@资源分享师_371
+      - 🇩🇪_德国_youtube@资源分享师_189
+      - 🇮🇹_意大利_youtube@资源分享师_190
+      - 🇮🇹_意大利_youtube@资源分享师_191
+      - 🇮🇹_意大利_youtube@资源分享师_192
+      - 🇸🇪_瑞典_youtube@资源分享师_193
+      - 🇪🇪_爱沙尼亚_youtube@资源分享师_194
+      - 🇮🇹_意大利_youtube@资源分享师_195
+      - 🇪🇪_爱沙尼亚_youtube@资源分享师_196
+      - 🇪🇪_爱沙尼亚_youtube@资源分享师_197
+      - 🇮🇹_意大利_youtube@资源分享师_198
+      - 🇮🇹_意大利_youtube@资源分享师_199
+      - 🇮🇹_意大利_youtube@资源分享师_200
+      - 🇮🇹_意大利_youtube@资源分享师_201
+      - 🇮🇹_意大利_youtube@资源分享师_202
+      - 🇸🇨_塞舌尔_youtube@资源分享师_203
+      - 🇮🇹_意大利_youtube@资源分享师_204
+      - 🇷🇺_俄罗斯_youtube@资源分享师_205
+      - 🇸🇨_塞舌尔_youtube@资源分享师_206
+      - 🇩🇪_德国_youtube@资源分享师_207
 rule-providers:
   LocalAreaNetwork:
     type: http
